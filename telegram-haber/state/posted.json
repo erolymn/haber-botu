@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"bfede3a712c92a3c",
-"dac7e6dc915e5e3f",
-"2320874767f3a027",
 "a66a08338bae1353",
 "179d5aeaa80d0984",
 "338a3300df470da8",
@@ -2999,28 +2996,12 @@
 "705c6af12da642f1",
 "36acdf3d8ed6b7e5",
 "b53ea42fe5e036a5",
-"d1cf86be23c5f6ff"
+"d1cf86be23c5f6ff",
+"b0ed7db9382d28b7",
+"e6be32bbcd36684f",
+"16da4dcb07c0124f"
 ],
 "imzalar": [
-[
-"her",
-"itibariyle",
-"katliam",
-"yerde"
-],
-[
-"beysehir",
-"denetim",
-"yapildi"
-],
-[
-"arasinda",
-"aym",
-"imzalandi",
-"isbirligi",
-"protokolu",
-"tihek"
-],
 [
 "agza",
 "getiren",
@@ -8835,15 +8816,48 @@
 "yarali",
 "yeri",
 "zincirleme"
+],
+[
+"ankara",
+"ayinin",
+"baslatildi",
+"bassavcilik",
+"boz",
+"gecti",
+"harekete",
+"iliskin",
+"sorusturma",
+"vurulmasina"
+],
+[
+"ataturk",
+"bustunu",
+"calip",
+"calistilar",
+"hurdaciya",
+"satmaya",
+"supheli",
+"tutuklandi"
+],
+[
+"abd",
+"cuma",
+"dolara",
+"efsane",
+"harcamalar",
+"milyar",
+"online",
+"rekoru",
+"ulasti"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-28T20:12:00+00:00",
 "Sonsöz (Ankara)": "2026-11-28T17:03:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-11-28T17:34:43+00:00",
-"Sözcü Son Dakika": "2026-11-28T20:35:58+00:00",
-"Yeni Şafak Yerel": "2026-11-28T20:38:37+00:00",
+"Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
+"Sözcü Son Dakika": "2026-11-28T21:25:42+00:00",
+"Yeni Şafak Yerel": "2026-11-28T21:36:43+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-28T18:36:41+00:00",
 "@islamasalya": "2026-11-28T18:46:44+00:00",
