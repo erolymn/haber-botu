@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"eecc5730f75776a9",
-"4ad38c698f76f240",
 "06d0b971e3c56916",
 "551657a4deebdd9c",
 "e336bb31a9550456",
@@ -2999,29 +2997,11 @@
 "16da4dcb07c0124f",
 "1da4747c30db5c01",
 "c0e594ebd0a86428",
-"35e5b247e7cadb1b"
+"35e5b247e7cadb1b",
+"03f022cc1fc35c74",
+"5254439e2121aaed"
 ],
 "imzalar": [
-[
-"araclar",
-"boyle",
-"cokertti",
-"dustu",
-"icine",
-"saganak",
-"yolu"
-],
-[
-"755",
-"bin",
-"cekeni",
-"edene",
-"ihbar",
-"kopya",
-"lira",
-"milyon",
-"verilecek"
-],
 [
 "belli",
 "calhanoglu",
@@ -8840,10 +8820,35 @@
 "operasyonu",
 "reyhanli",
 "sahte"
+],
+[
+"baskani",
+"duran",
+"etmeliyiz",
+"guclerimizi",
+"iletisim",
+"karsi",
+"seferber",
+"soykirima",
+"tum"
+],
+[
+"alindi",
+"cocuklarini",
+"eden",
+"esenyurt",
+"gozaltina",
+"gundem",
+"kiz",
+"medyada",
+"olmustu",
+"sahis",
+"sosyal",
+"taciz"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-28T20:12:00+00:00",
+"Haber Global": "2026-11-28T21:42:00+00:00",
 "Sonsöz (Ankara)": "2026-11-28T22:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
@@ -8853,7 +8858,7 @@
 "Olay (Bursa)": "2026-11-28T18:36:41+00:00",
 "@islamasalya": "2026-11-28T18:46:44+00:00",
 "Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
-"İstanbul Gazetesi": "2026-11-28T12:29:00+00:00",
+"İstanbul Gazetesi": "2026-11-28T20:47:00+00:00",
 "Kandilli Rasathanesi": "2026-11-27T02:44:09+00:00"
 }
 }
