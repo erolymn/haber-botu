@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"651294f0168f8d06",
-"2e97e461daf9b82b",
-"133697fc80384e7f",
 "3d8f085a71af4269",
 "75dcb227cf6980ae",
 "1090b41b0f5ddeff",
@@ -2999,41 +2996,12 @@
 "d734703c0ad46400",
 "adce26fd17d4da38",
 "73dc2df6b49e19d6",
-"678f4b94c9372a41"
+"678f4b94c9372a41",
+"f48463380a9439bd",
+"8aad925c56c00b1d",
+"acfde95235ba3eeb"
 ],
 "imzalar": [
-[
-"akin",
-"bolgeye",
-"cekilince",
-"cikti",
-"koy",
-"ortaya",
-"sakli",
-"sular",
-"vatandaslar"
-],
-[
-"bevvab",
-"cevad",
-"kassam",
-"komutan",
-"muhammed",
-"sehit",
-"tugaylari",
-"videosunu",
-"yayinladi"
-],
-[
-"aldi",
-"dereceye",
-"gazi",
-"girenler",
-"maratonu",
-"nda",
-"odullerini",
-"yari"
-],
 [
 "birden",
 "mustafa",
@@ -8863,19 +8831,49 @@
 "rakam",
 "ucrette",
 "zam"
+],
+[
+"coman",
+"islam",
+"kingsley",
+"secti"
+],
+[
+"belli",
+"buyuk",
+"derbi",
+"durumu",
+"guncel",
+"heyecan",
+"lig",
+"oncesi",
+"puan",
+"super",
+"zirvede"
+],
+[
+"abonelikler",
+"app",
+"bazi",
+"disinda",
+"fiyatlara",
+"kapsam",
+"store",
+"yuzde",
+"zam"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T21:13:00+00:00",
+"Haber Global": "2026-11-29T22:07:00+00:00",
 "Sonsöz (Ankara)": "2026-11-29T22:31:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T22:18:15+00:00",
+"Sözcü Son Dakika": "2026-11-29T23:37:44+00:00",
 "Yeni Şafak Yerel": "2026-11-29T21:39:43+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
-"Yeni Asır (İzmir)": "2026-11-29T22:39:19+00:00",
+"Yeni Asır (İzmir)": "2026-11-29T22:52:04+00:00",
 "İstanbul Gazetesi": "2026-11-29T20:43:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
