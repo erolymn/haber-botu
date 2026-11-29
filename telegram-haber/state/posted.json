@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a2d293b89af3cea5",
-"9e47d10f1fa1aaf6",
-"ae449c1ac0a88eb7",
 "fc797a7b6f9940b4",
 "b0e232fe41b6e1d2",
 "11a6e4d462433044",
@@ -2999,31 +2996,12 @@
 "900b38e4f745e5de",
 "eb7cb9967f12461b",
 "cbad5aa1d7510d4e",
-"a8071924c9da11e1"
+"a8071924c9da11e1",
+"64a766c774ce3ad9",
+"e1146881b665674f",
+"9ed9c0285e1f6214"
 ],
 "imzalar": [
-[
-"gorev",
-"hurkus",
-"planlama",
-"tamamlandi",
-"yazilimi"
-],
-[
-"ask",
-"erdi",
-"sona",
-"yillik"
-],
-[
-"ayni",
-"bulustu",
-"bursa",
-"dunyasinin",
-"gencleri",
-"sofrada",
-"turk"
-],
 [
 "altinda",
 "depo",
@@ -8862,15 +8840,43 @@
 "fenerbahce",
 "galibiyetini",
 "macta"
+],
+[
+"akturkoglu",
+"algilanmasin",
+"belozoglu",
+"destek",
+"gibi",
+"kerem",
+"ndan",
+"problemmis"
+],
+[
+"ataman",
+"ergin",
+"ikinci",
+"karakterimizi",
+"kazanan",
+"sahaya",
+"yansittik",
+"yarida"
+],
+[
+"destek",
+"filistin",
+"israil",
+"protestosu",
+"viyana",
+"yuruduler"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T18:18:00+00:00",
+"Haber Global": "2026-11-29T19:40:00+00:00",
 "Sonsöz (Ankara)": "2026-11-29T18:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T18:34:41+00:00",
-"Yeni Şafak Yerel": "2026-11-29T18:37:29+00:00",
+"Sözcü Son Dakika": "2026-11-29T19:42:35+00:00",
+"Yeni Şafak Yerel": "2026-11-29T19:43:14+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
