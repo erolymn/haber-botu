@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8c05fbaa1f16ef1b",
-"75d53dab81fbb138",
-"cb957d21fc55d3e1",
 "03ddf5b46235c66a",
 "3c1ba93317add67e",
 "e80f02a3481463f7",
@@ -2999,44 +2996,12 @@
 "ff6306d793831ec5",
 "71f3624a71d27c0a",
 "f01c8705216cc0c3",
-"74e47fe41efd2a9f"
+"74e47fe41efd2a9f",
+"e30cbbcc12ad7084",
+"562ea2cde30f7fcb",
+"7a16f5d4007c47e1"
 ],
 "imzalar": [
-[
-"artik",
-"dunyasini",
-"karar",
-"konusulan",
-"modeli",
-"otomobil",
-"sarsan",
-"satilamayacak",
-"suv"
-],
-[
-"begeni",
-"demet",
-"imajiyla",
-"olay",
-"ozdemir",
-"pozlari",
-"roma",
-"topladi",
-"yeni",
-"yine"
-],
-[
-"ara",
-"dersbasi",
-"erdi",
-"milyon",
-"ogrenci",
-"sona",
-"tatil",
-"yapacak",
-"yarin",
-"yeniden"
-],
 [
 "dustu",
 "finans",
@@ -8850,19 +8815,55 @@
 "devretmeye",
 "hazirim",
 "kulubumuzu"
+],
+[
+"belediyespor",
+"fatsa",
+"liderligini",
+"malatya",
+"surdurdu",
+"yesilyurtspor"
+],
+[
+"edildi",
+"hangi",
+"ilan",
+"illerde",
+"kar",
+"kasim",
+"okul",
+"okullar",
+"pazartesi",
+"tatil",
+"tatili",
+"yarin"
+],
+[
+"basladi",
+"bilinen",
+"hasat",
+"iklimiyle",
+"ilk",
+"karadeniz",
+"kiyisinda",
+"muz",
+"soguk",
+"ulkede",
+"uretimi",
+"yapildi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T15:36:00+00:00",
+"Haber Global": "2026-11-29T15:46:00+00:00",
 "Sonsöz (Ankara)": "2026-11-29T15:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T14:36:39+00:00",
+"Sözcü Son Dakika": "2026-11-29T16:42:20+00:00",
 "Yeni Şafak Yerel": "2026-11-29T15:43:12+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T14:39:32+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
-"Yeni Asır (İzmir)": "2026-11-29T13:25:25+00:00",
+"Yeni Asır (İzmir)": "2026-11-29T16:40:21+00:00",
 "İstanbul Gazetesi": "2026-11-29T13:13:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
