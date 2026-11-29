@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b4b2ade0ccc22c56",
-"0d1dfd69ff4ff317",
-"77f83e0d4b44dfc1",
 "889412e2664967ff",
 "c4c77673c6045025",
 "c79b77d702a3aa87",
@@ -2999,49 +2996,12 @@
 "052430c5ccbe26ef",
 "0666aa21ff773c19",
 "92835dda5db9ad12",
-"fb9163c7990b9618"
+"fb9163c7990b9618",
+"bfe20258540afbcb",
+"b270a7dffe8ead1f",
+"0526b5f8c289edc1"
 ],
 "imzalar": [
-[
-"altina",
-"anlari",
-"ayni",
-"bilmeyen",
-"birlikte",
-"bitmek",
-"emanet",
-"ettiklerimizi",
-"finca",
-"gecirdigimiz",
-"gunleri",
-"guzel",
-"icten",
-"kahkahalarini",
-"ozluyorum",
-"paylastigimiz",
-"seslerini",
-"sofrada",
-"sohbetlerini",
-"topragin"
-],
-[
-"alinan",
-"gozaltina",
-"kirikkale",
-"operasyonu",
-"supheli",
-"tutuklandi",
-"uyusturucu"
-],
-[
-"anlara",
-"atasehir",
-"deki",
-"dustu",
-"gokdelenlere",
-"kamerada",
-"yildirim"
-],
 [
 "deprem",
 "iran",
@@ -8840,15 +8800,49 @@
 "icazet",
 "kutahya",
 "sevinci"
+],
+[
+"komsudan",
+"nukleer",
+"plani",
+"santral",
+"trakya"
+],
+[
+"alirken",
+"aralik",
+"arsa",
+"basliyor",
+"dikkat",
+"donem",
+"dukkan",
+"guvenli",
+"nedir",
+"odeme",
+"sistemi",
+"tapuda",
+"yeni"
+],
+[
+"araca",
+"kocaeli",
+"kostu",
+"mudahale",
+"ornek",
+"otobus",
+"soforunden",
+"tupleriyle",
+"yanan",
+"yangin"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T09:38:00+00:00",
+"Haber Global": "2026-11-29T10:35:00+00:00",
 "Sonsöz (Ankara)": "2026-11-29T09:41:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T08:42:24+00:00",
-"Yeni Şafak Yerel": "2026-11-29T09:42:59+00:00",
+"Sözcü Son Dakika": "2026-11-29T10:37:41+00:00",
+"Yeni Şafak Yerel": "2026-11-29T10:41:22+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T08:29:30+00:00",
 "@islamasalya": "2026-11-29T04:14:28+00:00",
