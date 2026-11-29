@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"889412e2664967ff",
-"c4c77673c6045025",
-"c79b77d702a3aa87",
 "6fd50b35682e381a",
 "11895c25a53be2fb",
 "3d3f2e44023ce145",
@@ -2999,33 +2996,12 @@
 "fb9163c7990b9618",
 "bfe20258540afbcb",
 "b270a7dffe8ead1f",
-"0526b5f8c289edc1"
+"0526b5f8c289edc1",
+"cbb7f12356669318",
+"97e36c9e432b89c4",
+"afd9376e20b8c6e0"
 ],
 "imzalar": [
-[
-"deprem",
-"iran",
-"korkutan",
-"sinirinda",
-"turkiye"
-],
-[
-"binada",
-"cocuk",
-"gaziosmanpasa",
-"katli",
-"kurtarilamadi",
-"yangin",
-"yasindaki"
-],
-[
-"aracli",
-"kaza",
-"olu",
-"sayida",
-"yarali",
-"zincirleme"
-],
 [
 "bahcesinde",
 "hastane",
@@ -8834,6 +8810,30 @@
 "tupleriyle",
 "yanan",
 "yangin"
+],
+[
+"alacaklar",
+"arac",
+"bakanliktan",
+"dikkat",
+"dolandiricilik",
+"ikinci",
+"uyarisi"
+],
+[
+"deplasmaninda",
+"kayserispor",
+"keciorengucu",
+"liderlik",
+"pesinde",
+"taraftari"
+],
+[
+"artarak",
+"devam",
+"ediyor",
+"kervani",
+"sehitler"
 ]
 ],
 "son_tarih": {
@@ -8842,12 +8842,12 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T10:37:41+00:00",
-"Yeni Şafak Yerel": "2026-11-29T10:41:22+00:00",
+"Yeni Şafak Yerel": "2026-11-29T11:38:47+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T08:29:30+00:00",
-"@islamasalya": "2026-11-29T04:14:28+00:00",
+"@islamasalya": "2026-11-29T11:39:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
-"İstanbul Gazetesi": "2026-11-29T08:40:00+00:00",
+"İstanbul Gazetesi": "2026-11-29T11:34:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
 }
