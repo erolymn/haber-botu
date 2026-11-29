@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"0b0a419cfdae6258",
-"363ab9a70b00ba27",
-"bb4da9feeda5bc5c",
 "70061a4b8a08b1b5",
 "2c8ade14f6dd1f04",
 "0ecef9b7cb35d897",
@@ -2999,34 +2996,12 @@
 "0dee395a742122a0",
 "db615726394d587f",
 "2e687b22c7fb4716",
-"eda723babc49a2cc"
+"eda723babc49a2cc",
+"ee943ea78244e29d",
+"96d2fd9a51e6623b",
+"ec51dd33fb671df8"
 ],
 "imzalar": [
-[
-"arsenal",
-"buldu",
-"galibiyet",
-"karsisinda",
-"newcastle",
-"serisi",
-"united"
-],
-[
-"altina",
-"kaldirim",
-"kameralara",
-"sakladilar",
-"taslarinin",
-"uyusturucuyu",
-"yakalandilar"
-],
-[
-"dustu",
-"fenerbahce",
-"gerisine",
-"liderin",
-"puan"
-],
 [
 "aliyoruz",
 "baskani",
@@ -8842,6 +8817,36 @@
 "erdogan",
 "geldi",
 "kadem"
+],
+[
+"acildi",
+"bin",
+"cami",
+"hayirseverin",
+"ibadete",
+"kahramanmaras",
+"katkisiyla",
+"tamamlanan"
+],
+[
+"acikladi",
+"biraktigini",
+"fernando",
+"futbolu",
+"muslera"
+],
+[
+"arac",
+"atan",
+"boyasi",
+"degisecek",
+"ilgilendiren",
+"karar",
+"otomobil",
+"sahiplerini",
+"sifir",
+"yenisiyle",
+"yil"
 ]
 ],
 "son_tarih": {
@@ -8849,13 +8854,13 @@
 "Sonsöz (Ankara)": "2026-11-29T07:39:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T06:37:26+00:00",
-"Yeni Şafak Yerel": "2026-11-29T07:39:39+00:00",
+"Sözcü Son Dakika": "2026-11-29T08:42:24+00:00",
+"Yeni Şafak Yerel": "2026-11-29T08:36:21+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T07:41:50+00:00",
 "@islamasalya": "2026-11-29T04:14:28+00:00",
 "Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
-"İstanbul Gazetesi": "2026-11-29T06:36:00+00:00",
+"İstanbul Gazetesi": "2026-11-29T08:40:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
 }
