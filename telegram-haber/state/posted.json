@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"2f95bb5d5378c180",
-"856964413328409c",
-"0cc8d05d098c0ec5",
 "11978cb4d67a75b2",
 "eb43e3ec2b598107",
 "574be1faa3b7d98a",
@@ -2999,39 +2996,12 @@
 "afd9376e20b8c6e0",
 "725978a18adab120",
 "bb3601efe8f68ff4",
-"20722f6f5f66b9a0"
+"20722f6f5f66b9a0",
+"3a0ad08d4f9ce8ed",
+"8d94b8ed9d1e2c3e",
+"a2d48e7f82610048"
 ],
 "imzalar": [
-[
-"aci",
-"dusen",
-"isci",
-"kattan",
-"kazasi",
-"sanliurfa",
-"uncu"
-],
-[
-"aksam",
-"bitiyor",
-"bursa",
-"bursaspor",
-"cosmak",
-"hasret",
-"konugu",
-"lazim",
-"sivasspor"
-],
-[
-"girmeyen",
-"internete",
-"japonya",
-"nostalji",
-"ruzg",
-"tanitildi",
-"telefon",
-"yeni"
-],
 [
 "bakanligi",
 "ceza",
@@ -8840,6 +8810,35 @@
 "haftada",
 "kis",
 "yeni"
+],
+[
+"baskanlari",
+"bildiri",
+"mikta",
+"nci",
+"ndan",
+"ortak",
+"parlamento",
+"toplantisi"
+],
+[
+"ben",
+"buradayim",
+"burak",
+"dan",
+"gitmiyorum",
+"istifa",
+"tepkilerine",
+"yanit",
+"yilmaz"
+],
+[
+"cikarildi",
+"erzurumspor",
+"fenerbahce",
+"kadrosundan",
+"maci",
+"soku"
 ]
 ],
 "son_tarih": {
@@ -8847,10 +8846,10 @@
 "Sonsöz (Ankara)": "2026-11-29T09:41:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T12:42:44+00:00",
-"Yeni Şafak Yerel": "2026-11-29T11:38:47+00:00",
+"Sözcü Son Dakika": "2026-11-29T13:36:33+00:00",
+"Yeni Şafak Yerel": "2026-11-29T13:42:12+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-29T12:42:54+00:00",
+"Olay (Bursa)": "2026-11-29T13:26:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-29T12:42:44+00:00",
 "İstanbul Gazetesi": "2026-11-29T11:34:00+00:00",
