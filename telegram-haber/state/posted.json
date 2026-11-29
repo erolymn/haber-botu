@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a9c9bb43a3b74323",
-"4ec74bffe81ad31c",
-"8fd578a56bfca424",
 "8c05fbaa1f16ef1b",
 "75d53dab81fbb138",
 "cb957d21fc55d3e1",
@@ -2999,35 +2996,12 @@
 "8db1896ca7f9268e",
 "37755d621c63ce50",
 "1503f928447938e2",
-"ff6306d793831ec5"
+"ff6306d793831ec5",
+"71f3624a71d27c0a",
+"f01c8705216cc0c3",
+"74e47fe41efd2a9f"
 ],
 "imzalar": [
-[
-"basinda",
-"bogusuyor",
-"hemsire",
-"karisi",
-"saglik",
-"simdi",
-"sorunlariyla",
-"terk"
-],
-[
-"aciklandi",
-"buldu",
-"dev",
-"ikramiye",
-"loto",
-"sahibini",
-"sayisal",
-"sonuclari"
-],
-[
-"ecza",
-"izmir",
-"operasyonu",
-"sentetik"
-],
 [
 "artik",
 "dunyasini",
@@ -8846,15 +8820,45 @@
 "oyunculara",
 "seslendi",
 "uykum"
+],
+[
+"ambulans",
+"can",
+"carpisip",
+"devrildi",
+"duzce",
+"otomobille",
+"pazari",
+"yasandi"
+],
+[
+"100",
+"arasina",
+"basari",
+"buyuk",
+"dunyanin",
+"fizikcilerden",
+"girdiler",
+"iyi",
+"kadin",
+"turk"
+],
+[
+"balcik",
+"baskani",
+"corum",
+"devretmeye",
+"hazirim",
+"kulubumuzu"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T13:22:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T14:36:00+00:00",
+"Haber Global": "2026-11-29T15:36:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T15:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T14:36:39+00:00",
-"Yeni Şafak Yerel": "2026-11-29T13:42:12+00:00",
+"Yeni Şafak Yerel": "2026-11-29T15:43:12+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T14:39:32+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
