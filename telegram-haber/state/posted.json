@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"4e1f26bd842ed634",
-"c7f37cda474e8f2a",
-"d1e25c0caedbf8d2",
 "06432738a4ea304c",
 "48435016e1732776",
 "03fa35d9397b171b",
@@ -2999,36 +2996,12 @@
 "40590652b820da82",
 "d995d550518ae4fe",
 "e100ada7b446249a",
-"9c4258471244c6a1"
+"9c4258471244c6a1",
+"0906b535122c6d71",
+"6bf2661029dee13a",
+"1e194fe4e4c8df63"
 ],
 "imzalar": [
-[
-"bayern",
-"borussia",
-"bundesliga",
-"dortmund",
-"gecerek",
-"lider",
-"munih"
-],
-[
-"fenerbahce",
-"galatasaray",
-"hemen",
-"paylasti",
-"yenildi"
-],
-[
-"alindi",
-"beykoz",
-"bicakli",
-"gozaltina",
-"iett",
-"istanbul",
-"otobusunde",
-"supheli",
-"tehdit"
-],
 [
 "belozoglu",
 "elestiri",
@@ -8844,6 +8817,35 @@
 "pas",
 "ucagin",
 "vazgectigi"
+],
+[
+"avcilar",
+"dondu",
+"faciadan",
+"motosiklet",
+"savruldu",
+"surucusu",
+"yola"
+],
+[
+"emlak",
+"gecikme",
+"gun",
+"odemeyene",
+"uygulanacak",
+"vergisinde",
+"yarin",
+"zammi"
+],
+[
+"antrenmanlara",
+"cikacak",
+"fenerbahce",
+"genc",
+"getirdi",
+"gizlice",
+"istanbul",
+"oyuncuyu"
 ]
 ],
 "son_tarih": {
@@ -8851,13 +8853,13 @@
 "Sonsöz (Ankara)": "2026-11-29T03:01:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T05:41:43+00:00",
-"Yeni Şafak Yerel": "2026-11-29T05:39:23+00:00",
+"Sözcü Son Dakika": "2026-11-29T06:37:26+00:00",
+"Yeni Şafak Yerel": "2026-11-29T06:41:13+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T02:15:45+00:00",
 "@islamasalya": "2026-11-29T04:14:28+00:00",
 "Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
-"İstanbul Gazetesi": "2026-11-28T20:47:00+00:00",
+"İstanbul Gazetesi": "2026-11-29T06:36:00+00:00",
 "Kandilli Rasathanesi": "2026-11-27T02:44:09+00:00"
 }
 }
