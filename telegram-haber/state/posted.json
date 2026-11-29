@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"92c1d34776a67585",
-"12a4402801479599",
 "e52903c9921f5ae0",
 "c6253a016af19873",
 "1c07b8a0b4f5187b",
@@ -2999,29 +2997,11 @@
 "54186ef8a2f49bb5",
 "aa1bcc9197b9c250",
 "0378e4be3a528ad0",
-"e966bd13369a9f5c"
+"e966bd13369a9f5c",
+"88e303a3b8cd8cbe",
+"fed71f4f343ab197"
 ],
 "imzalar": [
-[
-"beklemedigi",
-"cikmiyor",
-"dua",
-"etmeden",
-"gorenler",
-"kimsenin",
-"manzara",
-"pide",
-"salonunda"
-],
-[
-"bursa",
-"deki",
-"ekibinden",
-"lig",
-"seri",
-"sonu",
-"super"
-],
 [
 "anlatim",
 "canli",
@@ -8854,11 +8834,26 @@
 "teknosab",
 "togg",
 "yeni"
+],
+[
+"geliyor",
+"kullanicilari",
+"ozellik",
+"sevindirecek",
+"ten",
+"yeni"
+],
+[
+"den",
+"iddiasi",
+"saldiri",
+"siber",
+"turkiye"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-28T21:42:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T01:51:00+00:00",
+"Haber Global": "2026-11-29T03:34:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T03:01:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T02:10:06+00:00",
