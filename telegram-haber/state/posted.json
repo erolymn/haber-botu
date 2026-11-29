@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"756135c0e1ed8c99",
-"8e913472bb496b81",
-"20ec1a7b540952c9",
 "b4b2ade0ccc22c56",
 "0d1dfd69ff4ff317",
 "77f83e0d4b44dfc1",
@@ -2999,46 +2996,12 @@
 "ec51dd33fb671df8",
 "a80a81589e597775",
 "90e81d8cc8610a1d",
-"052430c5ccbe26ef"
+"052430c5ccbe26ef",
+"0666aa21ff773c19",
+"92835dda5db9ad12",
+"fb9163c7990b9618"
 ],
 "imzalar": [
-[
-"almanya",
-"bayern",
-"borussia",
-"degistirdi",
-"dortmund",
-"liderlik",
-"munih",
-"sahibi",
-"takildi",
-"yeni",
-"zirvenin"
-],
-[
-"aci",
-"astsubay",
-"cavus",
-"duyurdu",
-"gergun",
-"kazasi",
-"msb",
-"sehit",
-"silah",
-"sonucu",
-"yalin"
-],
-[
-"arda",
-"celta",
-"dondu",
-"geri",
-"guler",
-"karsisinda",
-"madrid",
-"real",
-"vigo"
-],
 [
 "altina",
 "anlari",
@@ -8849,15 +8812,43 @@
 "ortaya",
 "sular",
 "yeniden"
+],
+[
+"antalya",
+"bayiltti",
+"dehset",
+"getiren",
+"kadini",
+"kurye",
+"siparis",
+"yumrukla"
+],
+[
+"atasehir",
+"ele",
+"gecirildi",
+"kilo",
+"komurluge",
+"madde",
+"operasyonu",
+"uyusturucu",
+"yaklasik"
+],
+[
+"126",
+"hafiz",
+"icazet",
+"kutahya",
+"sevinci"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T08:35:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T08:26:00+00:00",
+"Haber Global": "2026-11-29T09:38:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T09:41:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T08:42:24+00:00",
-"Yeni Şafak Yerel": "2026-11-29T08:36:21+00:00",
+"Yeni Şafak Yerel": "2026-11-29T09:42:59+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T08:29:30+00:00",
 "@islamasalya": "2026-11-29T04:14:28+00:00",
