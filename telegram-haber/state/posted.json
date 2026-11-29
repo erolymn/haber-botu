@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"76c335a955a1684e",
-"a82b4c76dbc3d367",
-"9f9df2166d8b322a",
 "a9c9bb43a3b74323",
 "4ec74bffe81ad31c",
 "8fd578a56bfca424",
@@ -2999,32 +2996,12 @@
 "a2d48e7f82610048",
 "7d574d6d0a0e4c0e",
 "ee604421425edf30",
-"8db1896ca7f9268e"
+"8db1896ca7f9268e",
+"37755d621c63ce50",
+"1503f928447938e2",
+"ff6306d793831ec5"
 ],
 "imzalar": [
-[
-"adaya",
-"birakilan",
-"duzine",
-"felaket",
-"koyun",
-"yasatti",
-"yil"
-],
-[
-"ceza",
-"edilen",
-"iptal",
-"milyon",
-"siparise"
-],
-[
-"istanbul",
-"korkutan",
-"olu",
-"yangin",
-"yaralilar"
-],
 [
 "basinda",
 "bogusuyor",
@@ -8838,17 +8815,48 @@
 "izmir",
 "kafilesi",
 "trabzonspor"
+],
+[
+"bagimliliginin",
+"bile",
+"dinlenirken",
+"isareti",
+"musunuz",
+"rahatlayamiyor",
+"stres"
+],
+[
+"acikalin",
+"birsel",
+"dan",
+"gulse",
+"peker",
+"sari",
+"sozler",
+"yilan",
+"zehir",
+"zemberek"
+],
+[
+"bolunuyor",
+"diger",
+"edin",
+"infaz",
+"kocami",
+"oyunculara",
+"seslendi",
+"uykum"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-29T13:22:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T09:41:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T14:36:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T13:36:33+00:00",
+"Sözcü Son Dakika": "2026-11-29T14:36:39+00:00",
 "Yeni Şafak Yerel": "2026-11-29T13:42:12+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-29T13:26:52+00:00",
+"Olay (Bursa)": "2026-11-29T14:39:32+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-29T13:25:25+00:00",
 "İstanbul Gazetesi": "2026-11-29T13:13:00+00:00",
