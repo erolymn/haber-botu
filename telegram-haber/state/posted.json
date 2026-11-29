@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e52903c9921f5ae0",
-"c6253a016af19873",
-"1c07b8a0b4f5187b",
 "a8307aa8c31d49d0",
 "0add774ea94cea7c",
 "7da479ca26d640d4",
@@ -2999,40 +2996,12 @@
 "0378e4be3a528ad0",
 "e966bd13369a9f5c",
 "88e303a3b8cd8cbe",
-"fed71f4f343ab197"
+"fed71f4f343ab197",
+"58cde150c9536886",
+"c836edd3dff68ee1",
+"40590652b820da82"
 ],
 "imzalar": [
-[
-"anlatim",
-"canli",
-"fenerbahce",
-"kocaelispor",
-"maci"
-],
-[
-"buruk",
-"cephesinden",
-"mac",
-"okan",
-"olay",
-"paylasim",
-"sert",
-"sonu",
-"sozler",
-"tff"
-],
-[
-"catalca",
-"dolu",
-"dondu",
-"gok",
-"gole",
-"gurultulu",
-"istanbul",
-"saganak",
-"yagdi",
-"yollar"
-],
 [
 "bulundu",
 "cesedi",
@@ -8849,18 +8818,48 @@
 "saldiri",
 "siber",
 "turkiye"
+],
+[
+"bitmiyor",
+"siyonizmin",
+"zulmu"
+],
+[
+"aclik",
+"asgari",
+"cikisi",
+"den",
+"emekliye",
+"ilgilendiren",
+"maas",
+"mhp",
+"milyonlari",
+"sarti",
+"siniri",
+"ucrete",
+"zam"
+],
+[
+"bakanlik",
+"gecti",
+"harekete",
+"iscilere",
+"maaslarini",
+"odemedigi",
+"savurdu",
+"tehdit"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T03:34:00+00:00",
+"Haber Global": "2026-11-29T04:38:00+00:00",
 "Sonsöz (Ankara)": "2026-11-29T03:01:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T02:10:06+00:00",
-"Yeni Şafak Yerel": "2026-11-29T01:00:00+00:00",
+"Yeni Şafak Yerel": "2026-11-29T04:41:48+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T02:15:45+00:00",
-"@islamasalya": "2026-11-28T18:46:44+00:00",
+"@islamasalya": "2026-11-29T04:14:28+00:00",
 "Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
 "İstanbul Gazetesi": "2026-11-28T20:47:00+00:00",
 "Kandilli Rasathanesi": "2026-11-27T02:44:09+00:00"
