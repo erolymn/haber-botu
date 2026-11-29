@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"335bd4b7408212f8",
-"94963acfe2f51947",
-"3e877e71b48f2170",
 "e5b30f87f44a8e2e",
 "613ce1ed6c83a9c1",
 "4f326611977b37b3",
@@ -2999,29 +2996,12 @@
 "5254439e2121aaed",
 "2f9bd1763cd733c2",
 "d69c1cb4fc99b861",
-"f97d8abd5ece7cc6"
+"f97d8abd5ece7cc6",
+"c7b76b44e7e0820c",
+"1e3b8dab0c681fa3",
+"54186ef8a2f49bb5"
 ],
 "imzalar": [
-[
-"atamasina",
-"dan",
-"galatasaray",
-"sert",
-"tepki"
-],
-[
-"acisi",
-"gazze",
-"nin",
-"tarifsiz"
-],
-[
-"dan",
-"galatasaray",
-"galibiyet",
-"ust",
-"uste"
-],
 [
 "akmaya",
 "basladi",
@@ -8846,15 +8826,37 @@
 "mahallede",
 "polisleri",
 "yangin"
+],
+[
+"geliyor",
+"mesai",
+"polise"
+],
+[
+"arasindaydi",
+"birakti",
+"efsaneleri",
+"futbolu",
+"galatasaray",
+"gozyaslariyla"
+],
+[
+"ayni",
+"evin",
+"komurluk",
+"mahallede",
+"nevsehir",
+"odunlugunda",
+"yangin"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-28T21:42:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T00:32:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T01:31:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T00:36:16+00:00",
-"Yeni Şafak Yerel": "2026-11-28T21:51:11+00:00",
+"Sözcü Son Dakika": "2026-11-29T01:00:05+00:00",
+"Yeni Şafak Yerel": "2026-11-29T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-28T18:36:41+00:00",
 "@islamasalya": "2026-11-28T18:46:44+00:00",
