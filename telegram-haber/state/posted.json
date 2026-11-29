@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"06432738a4ea304c",
-"48435016e1732776",
-"03fa35d9397b171b",
-"238d5050e44b87d5",
 "0b0a419cfdae6258",
 "363ab9a70b00ba27",
 "bb4da9feeda5bc5c",
@@ -2999,46 +2995,13 @@
 "9c4258471244c6a1",
 "0906b535122c6d71",
 "6bf2661029dee13a",
-"1e194fe4e4c8df63"
+"1e194fe4e4c8df63",
+"0dee395a742122a0",
+"db615726394d587f",
+"2e687b22c7fb4716",
+"eda723babc49a2cc"
 ],
 "imzalar": [
-[
-"belozoglu",
-"elestiri",
-"emre",
-"faul",
-"gecildi",
-"ndan",
-"net"
-],
-[
-"bin",
-"bulanlari",
-"diyorsunuz",
-"elestirdi",
-"fiyati",
-"hasadi",
-"ozay",
-"pahali",
-"parfume",
-"tugba",
-"veriyorsunuz",
-"yapti",
-"yuksek",
-"zeytin",
-"zeytinyagina"
-],
-[
-"hayatini",
-"kaybetti",
-"kisinin",
-"mantari",
-"ormandan",
-"suruyor",
-"tedavisi",
-"topladigi",
-"yedi"
-],
 [
 "arsenal",
 "buldu",
@@ -8846,20 +8809,53 @@
 "gizlice",
 "istanbul",
 "oyuncuyu"
+],
+[
+"baglama",
+"basladilar",
+"bingol",
+"cocukluk",
+"gerceklestirmek",
+"hayallerini",
+"kursuna"
+],
+[
+"ayrilamazsin",
+"belki",
+"dinleyen",
+"eskisehir",
+"ibrahim",
+"polisinden",
+"sen",
+"sesle",
+"surucuye",
+"tatlises",
+"trafik",
+"unutulmaz",
+"uyari",
+"yuksek"
+],
+[
+"araya",
+"cumhurbaskani",
+"ekibiyle",
+"erdogan",
+"geldi",
+"kadem"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-29T05:30:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T03:01:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T07:39:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T06:37:26+00:00",
-"Yeni Şafak Yerel": "2026-11-29T06:41:13+00:00",
+"Yeni Şafak Yerel": "2026-11-29T07:39:39+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-29T02:15:45+00:00",
+"Olay (Bursa)": "2026-11-29T07:41:50+00:00",
 "@islamasalya": "2026-11-29T04:14:28+00:00",
 "Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
 "İstanbul Gazetesi": "2026-11-29T06:36:00+00:00",
-"Kandilli Rasathanesi": "2026-11-27T02:44:09+00:00"
+"Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
 }
