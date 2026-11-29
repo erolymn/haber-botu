@@ -1,6 +1,5 @@
 {
 "gonderilen": [
-"3d8f085a71af4269",
 "75dcb227cf6980ae",
 "1090b41b0f5ddeff",
 "8f549dfcd99dfa3e",
@@ -2999,15 +2998,10 @@
 "678f4b94c9372a41",
 "f48463380a9439bd",
 "8aad925c56c00b1d",
-"acfde95235ba3eeb"
+"acfde95235ba3eeb",
+"6079ba5fbd611c88"
 ],
 "imzalar": [
-[
-"birden",
-"mustafa",
-"sarigul",
-"suclama"
-],
 [
 "baskani",
 "cop31",
@@ -8861,6 +8855,13 @@
 "store",
 "yuzde",
 "zam"
+],
+[
+"icinde",
+"kaza",
+"malatya",
+"tunel",
+"yarali"
 ]
 ],
 "son_tarih": {
@@ -8869,7 +8870,7 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T23:37:44+00:00",
-"Yeni Şafak Yerel": "2026-11-29T21:39:43+00:00",
+"Yeni Şafak Yerel": "2026-11-29T21:55:56+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
