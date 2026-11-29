@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6fd50b35682e381a",
-"11895c25a53be2fb",
-"3d3f2e44023ce145",
 "2f95bb5d5378c180",
 "856964413328409c",
 "0cc8d05d098c0ec5",
@@ -2999,33 +2996,12 @@
 "0526b5f8c289edc1",
 "cbb7f12356669318",
 "97e36c9e432b89c4",
-"afd9376e20b8c6e0"
+"afd9376e20b8c6e0",
+"725978a18adab120",
+"bb3601efe8f68ff4",
+"20722f6f5f66b9a0"
 ],
 "imzalar": [
-[
-"bahcesinde",
-"hastane",
-"kavga",
-"kisi",
-"konya",
-"silahli",
-"yaralandi"
-],
-[
-"manipulasyon",
-"olarak",
-"tera",
-"yabanci",
-"yapti"
-],
-[
-"baskinlari",
-"heyelan",
-"saganak",
-"trabzon",
-"yagis",
-"yasandi"
-],
 [
 "aci",
 "dusen",
@@ -8834,6 +8810,36 @@
 "ediyor",
 "kervani",
 "sehitler"
+],
+[
+"basvurusu",
+"hakki",
+"izmir",
+"izmirim",
+"kart",
+"kimlere",
+"nasil",
+"ucretsiz",
+"ulasim",
+"veriliyor",
+"yapilir"
+],
+[
+"dere",
+"istanbul",
+"kalan",
+"kisi",
+"kurtarildi",
+"mahsur",
+"tasti"
+],
+[
+"bursa",
+"donacagiz",
+"geldi",
+"haftada",
+"kis",
+"yeni"
 ]
 ],
 "son_tarih": {
@@ -8841,12 +8847,12 @@
 "Sonsöz (Ankara)": "2026-11-29T09:41:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T10:37:41+00:00",
+"Sözcü Son Dakika": "2026-11-29T12:42:44+00:00",
 "Yeni Şafak Yerel": "2026-11-29T11:38:47+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-29T08:29:30+00:00",
+"Olay (Bursa)": "2026-11-29T12:42:54+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
-"Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
+"Yeni Asır (İzmir)": "2026-11-29T12:42:44+00:00",
 "İstanbul Gazetesi": "2026-11-29T11:34:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
