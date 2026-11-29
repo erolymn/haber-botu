@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"4afd93ba4f9a93a6",
-"0401cd6f5abb28cd",
-"d6c6d508fa9273da",
 "cdbf3c8afb35da94",
 "3311e97c7cf9cbe0",
 "55154bb5a31f3d40",
@@ -2999,32 +2996,12 @@
 "9ed9c0285e1f6214",
 "4b1da8179e6e69a1",
 "dda06c89e14046c7",
-"e86dce78d5b4c07b"
+"e86dce78d5b4c07b",
+"b292b23adc009459",
+"93576631e3948584",
+"d734703c0ad46400"
 ],
 "imzalar": [
-[
-"besiktas",
-"canli",
-"konyaspor",
-"tumosan"
-],
-[
-"akinci",
-"bayraktar",
-"bulustu",
-"denizle",
-"milli",
-"orka",
-"torpido"
-],
-[
-"birikimlerimizi",
-"fon",
-"geri",
-"isyani",
-"magdurlarinin",
-"verin"
-],
 [
 "bayginlik",
 "boca",
@@ -8867,15 +8844,47 @@
 "ormanda",
 "saat",
 "yasindaki"
+],
+[
+"balikesir",
+"firtina",
+"karaya",
+"tekne",
+"vurdu"
+],
+[
+"basbakanliga",
+"blok",
+"daki",
+"edebilir",
+"ispanya",
+"onde",
+"pedro",
+"sag",
+"sanchez",
+"secimde",
+"veda"
+],
+[
+"acildi",
+"blok",
+"goturuyor",
+"ispanya",
+"onde",
+"sag",
+"sandiklarin",
+"secimleri",
+"secimlerinde",
+"yuzde"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T19:40:00+00:00",
+"Haber Global": "2026-11-29T21:13:00+00:00",
 "Sonsöz (Ankara)": "2026-11-29T18:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T20:41:52+00:00",
-"Yeni Şafak Yerel": "2026-11-29T20:31:51+00:00",
+"Sözcü Son Dakika": "2026-11-29T21:30:07+00:00",
+"Yeni Şafak Yerel": "2026-11-29T21:39:43+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
