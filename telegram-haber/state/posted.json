@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e5b30f87f44a8e2e",
-"613ce1ed6c83a9c1",
-"4f326611977b37b3",
 "92c1d34776a67585",
 "12a4402801479599",
 "e52903c9921f5ae0",
@@ -2999,37 +2996,12 @@
 "f97d8abd5ece7cc6",
 "c7b76b44e7e0820c",
 "1e3b8dab0c681fa3",
-"54186ef8a2f49bb5"
+"54186ef8a2f49bb5",
+"aa1bcc9197b9c250",
+"0378e4be3a528ad0",
+"e966bd13369a9f5c"
 ],
 "imzalar": [
-[
-"akmaya",
-"basladi",
-"ceza",
-"degirmendere",
-"isletmeye",
-"kesildi",
-"kipkirmizi",
-"rize"
-],
-[
-"buruk",
-"galatasaray",
-"okan",
-"rekor",
-"tan",
-"tarihi"
-],
-[
-"dinlenir",
-"hafta",
-"huzur",
-"izmir",
-"kafa",
-"nerede",
-"rotalari",
-"sonu"
-],
 [
 "beklemedigi",
 "cikmiyor",
@@ -8848,17 +8820,51 @@
 "nevsehir",
 "odunlugunda",
 "yangin"
+],
+[
+"artti",
+"bakan",
+"basvurular",
+"gecen",
+"gore",
+"hayat",
+"memisoglu",
+"merkezlerine",
+"saglikli",
+"yila",
+"yuzde"
+],
+[
+"bedeni",
+"bulundu",
+"cansiz",
+"cikan",
+"donmez",
+"evde",
+"faruk",
+"yangin"
+],
+[
+"bursa",
+"dan",
+"geldi",
+"mujde",
+"ona",
+"sira",
+"teknosab",
+"togg",
+"yeni"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-28T21:42:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T01:31:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T01:51:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T01:00:05+00:00",
+"Sözcü Son Dakika": "2026-11-29T02:10:06+00:00",
 "Yeni Şafak Yerel": "2026-11-29T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-28T18:36:41+00:00",
+"Olay (Bursa)": "2026-11-29T02:15:45+00:00",
 "@islamasalya": "2026-11-28T18:46:44+00:00",
 "Yeni Asır (İzmir)": "2026-11-28T22:01:37+00:00",
 "İstanbul Gazetesi": "2026-11-28T20:47:00+00:00",
