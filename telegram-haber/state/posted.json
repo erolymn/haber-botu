@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"cdbf3c8afb35da94",
-"3311e97c7cf9cbe0",
-"55154bb5a31f3d40",
 "651294f0168f8d06",
 "2e97e461daf9b82b",
 "133697fc80384e7f",
@@ -2999,50 +2996,12 @@
 "e86dce78d5b4c07b",
 "b292b23adc009459",
 "93576631e3948584",
-"d734703c0ad46400"
+"d734703c0ad46400",
+"adce26fd17d4da38",
+"73dc2df6b49e19d6",
+"678f4b94c9372a41"
 ],
 "imzalar": [
-[
-"bayginlik",
-"boca",
-"canli",
-"gecirdi",
-"juniors",
-"leandro",
-"paredes",
-"yayinda",
-"yildizi"
-],
-[
-"aclik",
-"allah",
-"altinda",
-"cennet",
-"direnen",
-"edilen",
-"eylesin",
-"kabul",
-"kusatma",
-"makamlarini",
-"rahmet",
-"refah",
-"sabirla",
-"sehadetlerini",
-"sehitler",
-"sessizligine",
-"terk",
-"tunellerinde",
-"ummetin"
-],
-[
-"anlari",
-"kamerada",
-"kardelen",
-"kazasi",
-"korkunc",
-"makinesi",
-"yasindaki"
-],
 [
 "akin",
 "bolgeye",
@@ -8876,19 +8835,47 @@
 "secimleri",
 "secimlerinde",
 "yuzde"
+],
+[
+"avrupa",
+"dunya",
+"gidemeyecek",
+"kupasi",
+"ucuncusu",
+"yunanistan"
+],
+[
+"gencler",
+"ruh",
+"sagligi",
+"yapay",
+"yoneliyor",
+"zekaya"
+],
+[
+"2027",
+"asgari",
+"bekledigi",
+"degisti",
+"gundemde",
+"hesaplar",
+"milyonlarin",
+"rakam",
+"ucrette",
+"zam"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-29T21:13:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T18:21:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T22:31:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T21:30:07+00:00",
+"Sözcü Son Dakika": "2026-11-29T22:18:15+00:00",
 "Yeni Şafak Yerel": "2026-11-29T21:39:43+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
-"Yeni Asır (İzmir)": "2026-11-29T17:41:26+00:00",
+"Yeni Asır (İzmir)": "2026-11-29T22:39:19+00:00",
 "İstanbul Gazetesi": "2026-11-29T20:43:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
