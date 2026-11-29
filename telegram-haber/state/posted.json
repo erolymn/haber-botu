@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a8307aa8c31d49d0",
-"0add774ea94cea7c",
-"7da479ca26d640d4",
 "4e1f26bd842ed634",
 "c7f37cda474e8f2a",
 "d1e25c0caedbf8d2",
@@ -2999,41 +2996,12 @@
 "fed71f4f343ab197",
 "58cde150c9536886",
 "c836edd3dff68ee1",
-"40590652b820da82"
+"40590652b820da82",
+"d995d550518ae4fe",
+"e100ada7b446249a",
+"9c4258471244c6a1"
 ],
 "imzalar": [
-[
-"bulundu",
-"cesedi",
-"denizde",
-"erkek",
-"kadikoy"
-],
-[
-"ateskes",
-"baskani",
-"gazze",
-"gorustu",
-"hamas",
-"heyetiyle",
-"ihlalleri",
-"istanbul",
-"kalin",
-"masada",
-"mit",
-"vardi"
-],
-[
-"kassam",
-"kavilestirdi",
-"mucadele",
-"ruhunu",
-"tekrar",
-"tugaylari",
-"video",
-"yayimladi",
-"yeni"
-],
 [
 "bayern",
 "borussia",
@@ -8848,15 +8816,43 @@
 "odemedigi",
 "savurdu",
 "tehdit"
+],
+[
+"kanli",
+"kayseri",
+"rezidansta",
+"saldiri"
+],
+[
+"adalar",
+"edildi",
+"ege",
+"gestas",
+"ido",
+"iptal",
+"marmara",
+"seferleri"
+],
+[
+"abd",
+"anlar",
+"buyuk",
+"deprem",
+"gecin",
+"inisten",
+"oluyor",
+"pas",
+"ucagin",
+"vazgectigi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T04:38:00+00:00",
+"Haber Global": "2026-11-29T05:30:00+00:00",
 "Sonsöz (Ankara)": "2026-11-29T03:01:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T02:10:06+00:00",
-"Yeni Şafak Yerel": "2026-11-29T04:41:48+00:00",
+"Sözcü Son Dakika": "2026-11-29T05:41:43+00:00",
+"Yeni Şafak Yerel": "2026-11-29T05:39:23+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T02:15:45+00:00",
 "@islamasalya": "2026-11-29T04:14:28+00:00",
