@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"477752488de57504",
-"1cdca9f19ff492e8",
-"f0b4dae5268ff914",
 "a2d293b89af3cea5",
 "9e47d10f1fa1aaf6",
 "ae449c1ac0a88eb7",
@@ -2999,36 +2996,12 @@
 "ce0465951cc343ca",
 "679349127f2f04e8",
 "1a7d61407b90b03d",
-"900b38e4f745e5de"
+"900b38e4f745e5de",
+"eb7cb9967f12461b",
+"cbad5aa1d7510d4e",
+"a8071924c9da11e1"
 ],
 "imzalar": [
-[
-"basliyor",
-"belli",
-"borsa",
-"haftasi",
-"istanbul",
-"odeme",
-"sirketin",
-"takvimi",
-"temettu"
-],
-[
-"gulumsetti",
-"samimi",
-"sohbeti",
-"tilki",
-"tunceli",
-"vatandasin"
-],
-[
-"alman",
-"aston",
-"galatasaray",
-"hakem",
-"macina",
-"villa"
-],
 [
 "gorev",
 "hurkus",
@@ -8865,11 +8838,35 @@
 "ovgu",
 "oynamaktan",
 "takim"
+],
+[
+"izlanda",
+"milli",
+"rahat",
+"takim",
+"yendi"
+],
+[
+"baslangic",
+"belozoglu",
+"emre",
+"fenerbahce",
+"gol",
+"kadikoy",
+"ndan",
+"puanlik",
+"yagdirdi"
+],
+[
+"aldi",
+"fenerbahce",
+"galibiyetini",
+"macta"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T15:46:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T15:40:00+00:00",
+"Haber Global": "2026-11-29T18:18:00+00:00",
+"Sonsöz (Ankara)": "2026-11-29T18:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
 "Sözcü Son Dakika": "2026-11-29T18:34:41+00:00",
@@ -8878,7 +8875,7 @@
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-29T17:41:26+00:00",
-"İstanbul Gazetesi": "2026-11-29T13:13:00+00:00",
+"İstanbul Gazetesi": "2026-11-29T18:26:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
 }
