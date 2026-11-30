@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"088f79b584738c3d",
-"cb31226cd51e126d",
-"7f67da0d46d92d15",
 "ff9aa043445ec761",
 "304befdc0d726956",
 "dd3190b7dad64f1b",
@@ -2999,30 +2996,12 @@
 "2768fbd40e9a4db5",
 "5553e2c43ef48d34",
 "d3c3a9e16033b402",
-"ae58e260b0632d05"
+"ae58e260b0632d05",
+"10747ce85497a38c",
+"c6593dfff9b32453",
+"60d3e24cf69734b3"
 ],
 "imzalar": [
-[
-"calinmaz",
-"cihadin",
-"kapisi"
-],
-[
-"ara",
-"futbolcudan",
-"karar",
-"kariyerine",
-"milli",
-"verdi",
-"yasinda"
-],
-[
-"belcika",
-"durdu",
-"genelinde",
-"hayat",
-"ulke"
-],
 [
 "buyuk",
 "gazze",
@@ -8852,19 +8831,53 @@
 "yogun",
 "yolda",
 "yolunda"
+],
+[
+"arasinda",
+"durumu",
+"fark",
+"galatasaray",
+"guncel",
+"guncellendi",
+"indi",
+"lig",
+"puan",
+"super",
+"trabzonspor"
+],
+[
+"artik",
+"asistanlar",
+"beklemeden",
+"dijital",
+"geciyor",
+"harekete",
+"komut",
+"neden"
+],
+[
+"342",
+"degeri",
+"dolarlik",
+"futbolunun",
+"kadar",
+"marka",
+"milyon",
+"soru",
+"turk"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-30T21:26:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T19:37:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T22:38:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T21:38:56+00:00",
+"Sözcü Son Dakika": "2026-11-30T22:45:51+00:00",
 "Yeni Şafak Yerel": "2026-11-30T21:45:20+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T19:32:34+00:00",
 "@islamasalya": "2026-11-30T17:54:59+00:00",
-"Yeni Asır (İzmir)": "2026-11-30T16:32:12+00:00",
+"Yeni Asır (İzmir)": "2026-11-30T22:33:19+00:00",
 "İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
 }
