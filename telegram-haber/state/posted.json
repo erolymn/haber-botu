@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"105f172b2d0c7a5d",
-"3301895ffa34fe03",
-"00ad784a36d4dd6c",
 "704fd51dd26742b5",
 "d147d5c837c89b4b",
 "bbe13b2738c4b7f1",
@@ -2999,37 +2996,12 @@
 "d14276b3dff2e6c1",
 "98f35f6eb27e1cc6",
 "80cfc617c0c3f100",
-"23b9413da041c102"
+"23b9413da041c102",
+"f8ffe47cb2387b3b",
+"4013dc3e1742177d",
+"5697c75a58c82f1b"
 ],
 "imzalar": [
-[
-"aciklamasi",
-"amed",
-"diagne",
-"geldi",
-"krizi",
-"kulupten",
-"suruyor"
-],
-[
-"2124553896731287715",
-"com",
-"https",
-"isra",
-"kmk",
-"status",
-"tvwqlxtt3yz852n"
-],
-[
-"anlatimi",
-"canli",
-"eyupspor",
-"hafta",
-"lig",
-"maci",
-"super",
-"trabzonspor"
-],
 [
 "bakan",
 "cop31",
@@ -8856,15 +8828,38 @@
 "prim",
 "silinecek",
 "vatandasin"
+],
+[
+"alaska",
+"buyuklugunde",
+"deprem",
+"tsunami",
+"uyarisi",
+"yapildi"
+],
+[
+"araclarda",
+"artti",
+"ikinci",
+"vites"
+],
+[
+"hakkinda",
+"harika",
+"ispanya",
+"nchez",
+"secimi",
+"sonrasi",
+"trump"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-30T03:34:00+00:00",
 "Sonsöz (Ankara)": "2026-11-30T03:02:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-30T03:15:18+00:00",
-"Yeni Şafak Yerel": "2026-11-30T01:00:00+00:00",
+"Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
+"Sözcü Son Dakika": "2026-11-30T04:41:01+00:00",
+"Yeni Şafak Yerel": "2026-11-30T04:43:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
