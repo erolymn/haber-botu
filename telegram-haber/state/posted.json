@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"704fd51dd26742b5",
-"d147d5c837c89b4b",
-"bbe13b2738c4b7f1",
 "f56c20f2410ae642",
 "e72484b9121f5e3f",
 "8e02a12dfe010ec5",
@@ -2999,41 +2996,12 @@
 "23b9413da041c102",
 "f8ffe47cb2387b3b",
 "4013dc3e1742177d",
-"5697c75a58c82f1b"
+"5697c75a58c82f1b",
+"d150fa026378290e",
+"af8a34b6568a3aed",
+"6dfff328796ee949"
 ],
 "imzalar": [
-[
-"bakan",
-"cop31",
-"dan",
-"elestiri",
-"erdi",
-"iklim",
-"kurum",
-"olarak",
-"saglanamamasina",
-"sona",
-"tarihin",
-"uzlasi",
-"uzun",
-"zirvesi"
-],
-[
-"bursa",
-"cocuktan",
-"daki",
-"kaybolan",
-"ormanda"
-],
-[
-"arac",
-"buyukbas",
-"carpti",
-"hayvanlara",
-"kacan",
-"tirdan",
-"yarali"
-],
 [
 "aciklarinda",
 "baglantili",
@@ -8851,11 +8819,30 @@
 "secimi",
 "sonrasi",
 "trump"
+],
+[
+"atik",
+"kuslara",
+"rulolar",
+"yemlik"
+],
+[
+"adalari",
+"aleut",
+"deprem",
+"nda"
+],
+[
+"beyaza",
+"burundu",
+"meteoroloji",
+"sarikamis",
+"uyarmisti"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T03:34:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T03:02:00+00:00",
+"Haber Global": "2026-11-30T04:30:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T04:17:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
 "Sözcü Son Dakika": "2026-11-30T04:41:01+00:00",
@@ -8863,7 +8850,7 @@
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
-"Yeni Asır (İzmir)": "2026-11-29T22:52:04+00:00",
+"Yeni Asır (İzmir)": "2026-11-30T03:50:14+00:00",
 "İstanbul Gazetesi": "2026-11-29T20:43:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
