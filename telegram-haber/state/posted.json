@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"99865cb5a87ac34e",
-"45ab26c7b79ef4c4",
-"3e39248fde518f9e",
 "d2d4c708c1d5c4fa",
 "932e326778c54b20",
 "31ae740b3fe640a2",
@@ -2999,39 +2996,12 @@
 "898437c63cf9ea8a",
 "67c339627da24068",
 "472fd6d37678213e",
-"e9a7cff77980697e"
+"e9a7cff77980697e",
+"592cc1d3a1e2c6bb",
+"56ed5b55036797c2",
+"68242b9a95bccc89"
 ],
 "imzalar": [
-[
-"boyu",
-"bursa",
-"duyuru",
-"geldi",
-"gun",
-"kapali",
-"olacak",
-"yeni"
-],
-[
-"alanlar",
-"artik",
-"beyne",
-"dusunecek",
-"evine",
-"kadar",
-"kez",
-"mandalina",
-"portakal",
-"ulasiyor"
-],
-[
-"barcelona",
-"deplasmaninda",
-"euroleague",
-"fenerbahce",
-"tarfin",
-"yarin"
-],
 [
 "avm",
 "cezasi",
@@ -8861,15 +8831,46 @@
 "maci",
 "super",
 "trabzonspor"
+],
+[
+"cip",
+"dan",
+"guvenlik",
+"hamlesi",
+"kacakciligina",
+"karsi",
+"nvidia",
+"yeni"
+],
+[
+"damga",
+"goztepe",
+"kaldi",
+"macina",
+"salah",
+"sasti",
+"vuran"
+],
+[
+"aldilar",
+"ayri",
+"birden",
+"her",
+"parcalamak",
+"parcasi",
+"satilacak",
+"satin",
+"ucagi",
+"yolcu"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-30T12:40:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T16:27:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T17:30:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T16:44:13+00:00",
-"Yeni Şafak Yerel": "2026-11-30T14:45:51+00:00",
+"Sözcü Son Dakika": "2026-11-30T17:42:03+00:00",
+"Yeni Şafak Yerel": "2026-11-30T17:41:41+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T15:41:17+00:00",
 "@islamasalya": "2026-11-30T14:57:16+00:00",
