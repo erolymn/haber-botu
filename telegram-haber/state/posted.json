@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"efe388e81be3f8df",
-"b49f85c6eaa8ae96",
-"a9245ae79a4408bb",
 "657eb0ec165ef0da",
 "bf74cc541f67c3e5",
 "7ed86b5c717d4768",
@@ -2999,38 +2996,12 @@
 "8fd08f72997917e0",
 "a7220098f49e0355",
 "729a320e285ca06e",
-"06dce218968566cc"
+"06dce218968566cc",
+"87433e005d9d0b98",
+"0070ebe40f247b41",
+"09322c082212257d"
 ],
 "imzalar": [
-[
-"aciklama",
-"alarm",
-"aslan",
-"geldi",
-"istanbul",
-"kacan",
-"kimin",
-"muhtardan"
-],
-[
-"alimi",
-"bin",
-"erbas",
-"gazete",
-"jandarma",
-"resmi",
-"uzman",
-"yapacak",
-"yayimlandi"
-],
-[
-"batti",
-"gemisi",
-"libya",
-"rus",
-"saldirida",
-"savas"
-],
 [
 "2027",
 "asabilir",
@@ -8858,15 +8829,47 @@
 "ucusunu",
 "yapti",
 "yerli"
+],
+[
+"bakan",
+"bin",
+"duyurdu",
+"ilgilendiren",
+"imar",
+"karari",
+"kisiyi",
+"kurum",
+"tuzla"
+],
+[
+"derbisinde",
+"galatasaray",
+"gunun",
+"ilk",
+"kazanan"
+],
+[
+"cikti",
+"daki",
+"devasa",
+"faylar",
+"gecti",
+"harekete",
+"hatay",
+"nedeni",
+"ortaya",
+"uyarisi",
+"uzmanindan",
+"yariklarin"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-30T12:40:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T07:45:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T13:25:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T12:37:44+00:00",
-"Yeni Şafak Yerel": "2026-11-30T12:41:18+00:00",
+"Sözcü Son Dakika": "2026-11-30T13:42:27+00:00",
+"Yeni Şafak Yerel": "2026-11-30T13:43:55+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T11:42:35+00:00",
 "@islamasalya": "2026-11-30T10:34:09+00:00",
