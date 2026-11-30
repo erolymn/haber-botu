@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7d767f4364ee44c6",
-"9339450bbe7be9de",
-"9d0abbb5d00c9784",
 "105f172b2d0c7a5d",
 "3301895ffa34fe03",
 "00ad784a36d4dd6c",
@@ -2999,37 +2996,12 @@
 "90c78fc6b5591ee4",
 "684068645f737578",
 "dfcb5ba67c46f27c",
-"d14276b3dff2e6c1"
+"d14276b3dff2e6c1",
+"98f35f6eb27e1cc6",
+"80cfc617c0c3f100",
+"23b9413da041c102"
 ],
 "imzalar": [
-[
-"bezzecchi",
-"grand",
-"kazandi",
-"marquez",
-"motogp",
-"portekiz",
-"prix",
-"sampiyon",
-"sinde"
-],
-[
-"adali",
-"hakem",
-"serdal",
-"talebimiz",
-"yabanci"
-],
-[
-"biraz",
-"dan",
-"italiano",
-"itirafi",
-"konyaspor",
-"korktum",
-"maci",
-"tumosan"
-],
 [
 "aciklamasi",
 "amed",
@@ -8851,14 +8823,47 @@
 "motorinin",
 "vergi",
 "zammi"
+],
+[
+"aliskanlik",
+"bozuyor",
+"dikkat",
+"erteleyenler",
+"olabilir",
+"sagliginizi",
+"surekli"
+],
+[
+"700",
+"altin",
+"altinin",
+"chartered",
+"dolara",
+"dusurdu",
+"payini",
+"portfoy",
+"standard",
+"yaklasirken"
+],
+[
+"borcu",
+"duzenleme",
+"geliyor",
+"gss",
+"gundemine",
+"meclis",
+"milyonlarca",
+"prim",
+"silinecek",
+"vatandasin"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T02:18:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T02:40:00+00:00",
+"Haber Global": "2026-11-30T03:34:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T03:02:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-30T02:43:37+00:00",
+"Sözcü Son Dakika": "2026-11-30T03:15:18+00:00",
 "Yeni Şafak Yerel": "2026-11-30T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
