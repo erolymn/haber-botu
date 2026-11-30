@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ff9aa043445ec761",
-"304befdc0d726956",
-"dd3190b7dad64f1b",
 "4fee57d9ebb59e1f",
 "9e709f44b9f30200",
 "6aacea6c07fdfc60",
@@ -2999,35 +2996,12 @@
 "ae58e260b0632d05",
 "10747ce85497a38c",
 "c6593dfff9b32453",
-"60d3e24cf69734b3"
+"60d3e24cf69734b3",
+"5ea2267fcd9fc51d",
+"2b00db97a1ff24ce",
+"12fc24e880136bb4"
 ],
 "imzalar": [
-[
-"buyuk",
-"gazze",
-"itibariyle",
-"katliam",
-"yasaniyor",
-"yine"
-],
-[
-"dan",
-"federasyona",
-"galatasaray",
-"mac",
-"surpriz",
-"talep",
-"tekrarlansin"
-],
-[
-"ayri",
-"ele",
-"gecirilenler",
-"jandarmadan",
-"operasyonu",
-"sasirtti",
-"uyusturucu"
-],
 [
 "bile",
 "kapatiyorlar",
@@ -8865,14 +8839,41 @@
 "milyon",
 "soru",
 "turk"
+],
+[
+"adana",
+"devrildi",
+"motosiklet",
+"olu",
+"yarali"
+],
+[
+"aliniyor",
+"bilimde",
+"dergi",
+"dev",
+"kara",
+"listeye",
+"skandali",
+"yapay",
+"zeka"
+],
+[
+"bayramoglu",
+"deniz",
+"ece",
+"hapsi",
+"imza",
+"uner",
+"yukumlulugu"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T21:26:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T22:38:00+00:00",
+"Haber Global": "2026-11-30T21:54:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T23:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T22:45:51+00:00",
+"Sözcü Son Dakika": "2026-11-30T23:27:57+00:00",
 "Yeni Şafak Yerel": "2026-11-30T21:45:20+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T19:32:34+00:00",
