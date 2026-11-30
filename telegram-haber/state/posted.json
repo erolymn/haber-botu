@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"0a26b6259fdf5c95",
-"5a932fbeb15a9eaf",
-"1ccd7a92c651f133",
 "99865cb5a87ac34e",
 "45ab26c7b79ef4c4",
 "3e39248fde518f9e",
@@ -2999,36 +2996,12 @@
 "236819faba138ae0",
 "66bb540132416d5a",
 "379e90652af136f6",
-"898437c63cf9ea8a"
+"898437c63cf9ea8a",
+"67c339627da24068",
+"472fd6d37678213e",
+"e9a7cff77980697e"
 ],
 "imzalar": [
-[
-"istanbul",
-"operasyon",
-"orgutune",
-"suc",
-"yonelik"
-],
-[
-"1170",
-"alimi",
-"bakanligi",
-"basvuru",
-"icisleri",
-"neler",
-"personel",
-"sartlari",
-"sozlesmeli",
-"yapacak"
-],
-[
-"aciklama",
-"alarmi",
-"aslan",
-"istanbul",
-"valilikten",
-"yeni"
-],
 [
 "boyu",
 "bursa",
@@ -8858,19 +8831,49 @@
 "sahin",
 "varim",
 "ziyaret"
+],
+[
+"belediyesi",
+"caycuma",
+"colak",
+"hami",
+"mandirali",
+"tanju",
+"ziyaret"
+],
+[
+"den",
+"ege",
+"geliyor",
+"illere",
+"kar",
+"meteoroloji",
+"pes",
+"pese",
+"uyarilar"
+],
+[
+"anlatimi",
+"canli",
+"goztepe",
+"hafta",
+"lig",
+"maci",
+"super",
+"trabzonspor"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-30T12:40:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T14:37:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T16:27:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T13:42:27+00:00",
+"Sözcü Son Dakika": "2026-11-30T16:44:13+00:00",
 "Yeni Şafak Yerel": "2026-11-30T14:45:51+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T15:41:17+00:00",
 "@islamasalya": "2026-11-30T14:57:16+00:00",
-"Yeni Asır (İzmir)": "2026-11-30T15:35:17+00:00",
+"Yeni Asır (İzmir)": "2026-11-30T16:32:12+00:00",
 "İstanbul Gazetesi": "2026-11-30T09:14:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
