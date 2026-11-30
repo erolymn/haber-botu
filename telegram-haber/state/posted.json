@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"68aeabea2c19ccd2",
-"a68e46cb26ef852c",
-"1a49e577f250e640",
 "b6e7e63d3ddcf78e",
 "7f1d989cc1e54bff",
 "c69401f0bc2b3fd2",
@@ -2999,35 +2996,12 @@
 "3ac226e2116783f5",
 "eb621b6bad81e58a",
 "d92ceabc7394a86e",
-"c45035c3d38ab72c"
+"c45035c3d38ab72c",
+"2468f6eaf8e9c706",
+"74134136ef477cf3",
+"ce984ffe0d00a9ad"
 ],
 "imzalar": [
-[
-"abd",
-"aciklama",
-"geriliminde",
-"iran",
-"onemli",
-"tan",
-"trump"
-],
-[
-"aynasidir",
-"futbol",
-"ulkenin"
-],
-[
-"aracin",
-"devrilen",
-"feci",
-"hafif",
-"kamerada",
-"kaza",
-"sakarya",
-"ticari",
-"tir",
-"uzerine"
-],
 [
 "aciklarinda",
 "bodrum",
@@ -8832,10 +8806,37 @@
 "tekirdag",
 "vahset",
 "yol"
+],
+[
+"canakkale",
+"dustu",
+"ilk",
+"kari",
+"mevsimin"
+],
+[
+"dakikalik",
+"dakikaya",
+"dusecek",
+"geliyor",
+"ici",
+"istanbul",
+"sehir",
+"tuneli",
+"uzun",
+"yol"
+],
+[
+"alejandro",
+"besiktas",
+"derbisinin",
+"galatasaray",
+"muniz",
+"ruiz"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T07:42:00+00:00",
+"Haber Global": "2026-11-30T09:06:00+00:00",
 "Sonsöz (Ankara)": "2026-11-30T07:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
@@ -8844,8 +8845,8 @@
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T09:34:05+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
-"Yeni Asır (İzmir)": "2026-11-30T03:50:14+00:00",
-"İstanbul Gazetesi": "2026-11-30T05:38:00+00:00",
+"Yeni Asır (İzmir)": "2026-11-30T09:03:14+00:00",
+"İstanbul Gazetesi": "2026-11-30T09:14:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
 }
