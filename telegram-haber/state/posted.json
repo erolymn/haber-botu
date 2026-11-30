@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"1bd984a199c5f6fa",
-"e9007e168fd50158",
-"4527ddfdb387e200",
 "68c6a1b2a23a69a2",
 "2aefbd1830b39969",
 "d9f97c82f8a19c79",
@@ -2999,43 +2996,12 @@
 "d873cce139d215ec",
 "fa7b94d402321139",
 "a83f6424d8d60e96",
-"763d7484bfda76da"
+"763d7484bfda76da",
+"916e1d4a9e3e27e4",
+"b0b389c723228da0",
+"fd20f2a4944263e0"
 ],
 "imzalar": [
-[
-"aksa",
-"fotograflarini",
-"gazze",
-"kassam",
-"komutanlarinin",
-"kuzeyindeki",
-"nin",
-"savasi",
-"sehit",
-"seridi",
-"sirasinda",
-"tufani",
-"tugaylari",
-"yayimladi"
-],
-[
-"artik",
-"belli",
-"iett",
-"olmayacak",
-"otobusleri",
-"renk",
-"sari",
-"yeni"
-],
-[
-"alarmi",
-"bursa",
-"geliyor",
-"lodos",
-"siddetli",
-"ucacagiz"
-],
 [
 "basvurdu",
 "conceicao",
@@ -8852,17 +8818,45 @@
 "galatasaray",
 "sakatlik",
 "sok"
+],
+[
+"bursalilar",
+"dikkat",
+"edildi",
+"hepsi",
+"iptal"
+],
+[
+"aciklama",
+"bulunmadigini",
+"cte",
+"den",
+"diplomasina",
+"duyurdu",
+"egitim",
+"iliskin",
+"imamoglu",
+"kaydi",
+"nun"
+],
+[
+"cikiyor",
+"euroleague",
+"forma",
+"onerisi",
+"takima",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T12:40:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T17:30:00+00:00",
+"Haber Global": "2026-11-30T19:39:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T19:37:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
 "Sözcü Son Dakika": "2026-11-30T19:34:17+00:00",
 "Yeni Şafak Yerel": "2026-11-30T19:40:14+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-30T15:41:17+00:00",
+"Olay (Bursa)": "2026-11-30T19:32:34+00:00",
 "@islamasalya": "2026-11-30T17:54:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-30T16:32:12+00:00",
 "İstanbul Gazetesi": "2026-11-30T17:30:00+00:00",
