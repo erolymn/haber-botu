@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"761e958bd7859673",
-"54f66beb04b5bce3",
-"185d803bde9017bf",
 "088f79b584738c3d",
 "cb31226cd51e126d",
 "7f67da0d46d92d15",
@@ -2999,38 +2996,12 @@
 "fd20f2a4944263e0",
 "37d294f9680737fb",
 "c9b78278c12f17ec",
-"2768fbd40e9a4db5"
+"2768fbd40e9a4db5",
+"5553e2c43ef48d34",
+"d3c3a9e16033b402",
+"ae58e260b0632d05"
 ],
 "imzalar": [
-[
-"170",
-"alimi",
-"bakan",
-"bin",
-"ciftci",
-"duyurdu",
-"personel",
-"yapilacak"
-],
-[
-"arama",
-"aslan",
-"calismalarina",
-"geldi",
-"kostumuyle",
-"sariyer"
-],
-[
-"bursa",
-"donuyor",
-"dort",
-"hafta",
-"hava",
-"icinde",
-"mevsim",
-"tersine",
-"yasanacak"
-],
 [
 "calinmaz",
 "cihadin",
@@ -8850,15 +8821,46 @@
 "kazanabilirdik",
 "onu",
 "yapsak"
+],
+[
+"galatasaray",
+"gelmek",
+"istiyoruz",
+"italiano",
+"seviyesine",
+"vincenzo"
+],
+[
+"aci",
+"besiktas",
+"galatasaray",
+"geciren",
+"kalp",
+"krizi",
+"maci",
+"oncesi",
+"taraftardan"
+],
+[
+"kaldi",
+"kar",
+"kara",
+"kars",
+"susuz",
+"tirlar",
+"yagisi",
+"yogun",
+"yolda",
+"yolunda"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T20:42:00+00:00",
+"Haber Global": "2026-11-30T21:26:00+00:00",
 "Sonsöz (Ankara)": "2026-11-30T19:37:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T19:34:17+00:00",
-"Yeni Şafak Yerel": "2026-11-30T20:44:13+00:00",
+"Sözcü Son Dakika": "2026-11-30T21:38:56+00:00",
+"Yeni Şafak Yerel": "2026-11-30T21:45:20+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T19:32:34+00:00",
 "@islamasalya": "2026-11-30T17:54:59+00:00",
