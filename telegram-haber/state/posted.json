@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7a8fd7bf3ecdf6ba",
-"4077ba4efd364bae",
-"64c8ebf9e5dd7c87",
 "b5393c432bed6ba9",
 "970a15cf0e307b8e",
 "f816ac4c549d1a34",
@@ -2999,31 +2996,12 @@
 "0972e4b3303bfa7c",
 "6b5b3013a0824d2f",
 "db8400be2aee35c0",
-"433a39e5149dae98"
+"433a39e5149dae98",
+"6ad03433d6a36e0b",
+"701214de97662095",
+"3ac226e2116783f5"
 ],
 "imzalar": [
-[
-"alevlere",
-"bag",
-"evi",
-"tekirdag",
-"teslim"
-],
-[
-"bursaspor",
-"costu",
-"durduramiyor",
-"kere",
-"kimse",
-"stari",
-"super"
-],
-[
-"alcaraz",
-"carlos",
-"italya",
-"sampiyon"
-],
 [
 "edildi",
 "egitime",
@@ -8818,6 +8796,41 @@
 "odemelerinde",
 "temizlik",
 "vergisi"
+],
+[
+"100",
+"144",
+"avrupa",
+"ayda",
+"dayaniyor",
+"dugumluk",
+"kapida",
+"kuyruk",
+"mucize",
+"oluyor",
+"tam",
+"tamamlaniyor",
+"yil"
+],
+[
+"atti",
+"donem",
+"fark",
+"ilk",
+"macinda",
+"mestan",
+"turgutluspor",
+"yeni",
+"zeynep"
+],
+[
+"arkadasina",
+"bursa",
+"daki",
+"dehset",
+"evde",
+"kursun",
+"yagdirdi"
 ]
 ],
 "son_tarih": {
@@ -8825,10 +8838,10 @@
 "Sonsöz (Ankara)": "2026-11-30T07:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T06:45:22+00:00",
-"Yeni Şafak Yerel": "2026-11-30T07:42:03+00:00",
+"Sözcü Son Dakika": "2026-11-30T08:39:16+00:00",
+"Yeni Şafak Yerel": "2026-11-30T08:45:04+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-29T18:32:52+00:00",
+"Olay (Bursa)": "2026-11-30T08:45:19+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-30T03:50:14+00:00",
 "İstanbul Gazetesi": "2026-11-30T05:38:00+00:00",
