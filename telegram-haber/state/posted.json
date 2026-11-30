@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"30465e5d67ae414a",
-"6fbd95ad8e338e49",
-"d54e8be5e033058b",
 "7f1dc71b0527ebcc",
 "c689a263ac4f3959",
 "01d4babe9d3dc17f",
@@ -2999,41 +2996,12 @@
 "ce984ffe0d00a9ad",
 "1ae3da49572d7ff8",
 "dbd27b6c8840b559",
-"4721aa308257367a"
+"4721aa308257367a",
+"66d9f2d2196d5ca1",
+"3bef16ee378796e1",
+"8fd08f72997917e0"
 ],
 "imzalar": [
-[
-"alindi",
-"apartman",
-"dan",
-"hava",
-"hedef",
-"iha",
-"market",
-"rusya",
-"saldirisi",
-"ukrayna"
-],
-[
-"avrupa",
-"savas"
-],
-[
-"alinmasi",
-"bakan",
-"bingazi",
-"bolunmuslugun",
-"hedef",
-"koyuyor",
-"libya",
-"limani",
-"nin",
-"ortaya",
-"savunma",
-"tehlikesini",
-"vekili",
-"zubi"
-],
 [
 "gece",
 "kazasi",
@@ -8857,17 +8825,45 @@
 "seviyelerde",
 "tek",
 "verilerini"
+],
+[
+"hesap",
+"kadar",
+"kibris",
+"metrekupluk",
+"neden",
+"onemli",
+"trilyon"
+],
+[
+"baskani",
+"basketbol",
+"bitti",
+"bursaspor",
+"ettim",
+"gorevlerimden",
+"istifa",
+"sezgin",
+"tum"
+],
+[
+"binlerce",
+"gazze",
+"ilk",
+"kisiye",
+"umut",
+"yil"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T09:06:00+00:00",
+"Haber Global": "2026-11-30T11:41:00+00:00",
 "Sonsöz (Ankara)": "2026-11-30T07:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T09:40:33+00:00",
+"Sözcü Son Dakika": "2026-11-30T11:43:44+00:00",
 "Yeni Şafak Yerel": "2026-11-30T10:45:19+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-30T10:42:36+00:00",
+"Olay (Bursa)": "2026-11-30T11:42:35+00:00",
 "@islamasalya": "2026-11-30T10:34:09+00:00",
 "Yeni Asır (İzmir)": "2026-11-30T09:03:14+00:00",
 "İstanbul Gazetesi": "2026-11-30T09:14:00+00:00",
