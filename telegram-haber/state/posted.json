@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"4a206e8f8ad2dbb5",
-"a83310b91238e38c",
-"0194bc952ec5141a",
 "1bd984a199c5f6fa",
 "e9007e168fd50158",
 "4527ddfdb387e200",
@@ -2999,40 +2996,12 @@
 "4b15dafc2c686e88",
 "4ea8550f18d95dce",
 "ff8ee66724b0b6ad",
-"d873cce139d215ec"
+"d873cce139d215ec",
+"fa7b94d402321139",
+"a83f6424d8d60e96",
+"763d7484bfda76da"
 ],
 "imzalar": [
-[
-"gazze",
-"isgalci",
-"israil",
-"itibariyle",
-"vuruyor"
-],
-[
-"baskani",
-"dan",
-"enflasyonda",
-"faiz",
-"haritasi",
-"karahan",
-"kritik",
-"mesajlar",
-"rezervler",
-"tcmb",
-"yol"
-],
-[
-"borc",
-"bursa",
-"cikti",
-"dosyasi",
-"ilan",
-"milyonluk",
-"ortaya",
-"sgk",
-"tek"
-],
 [
 "aksa",
 "fotograflarini",
@@ -8859,6 +8828,30 @@
 "ozcan",
 "salih",
 "yilmaz"
+],
+[
+"derbi",
+"istanbul",
+"oncesi",
+"trafik",
+"ulasti",
+"yogunlugu",
+"yuzde"
+],
+[
+"aciklamasi",
+"ceza",
+"imamoglu",
+"nden",
+"tevkifevleri"
+],
+[
+"derbiye",
+"devam",
+"edemedi",
+"galatasaray",
+"sakatlik",
+"sok"
 ]
 ],
 "son_tarih": {
@@ -8866,13 +8859,13 @@
 "Sonsöz (Ankara)": "2026-11-30T17:30:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T18:25:27+00:00",
-"Yeni Şafak Yerel": "2026-11-30T18:35:35+00:00",
+"Sözcü Son Dakika": "2026-11-30T19:34:17+00:00",
+"Yeni Şafak Yerel": "2026-11-30T19:40:14+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T15:41:17+00:00",
 "@islamasalya": "2026-11-30T17:54:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-30T16:32:12+00:00",
-"İstanbul Gazetesi": "2026-11-30T09:14:00+00:00",
+"İstanbul Gazetesi": "2026-11-30T17:30:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
 }
 }
