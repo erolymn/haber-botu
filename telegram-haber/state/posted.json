@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"75dcb227cf6980ae",
-"1090b41b0f5ddeff",
-"8f549dfcd99dfa3e",
 "4b5f1dafa1f66aac",
 "f12b0c445d3da1de",
 "649fd941eca52a8a",
@@ -2999,41 +2996,12 @@
 "f48463380a9439bd",
 "8aad925c56c00b1d",
 "acfde95235ba3eeb",
-"6079ba5fbd611c88"
+"6079ba5fbd611c88",
+"42aea519cd8f53ae",
+"b1fc3bcb17519e9a",
+"fdf9535b2d0a7392"
 ],
 "imzalar": [
-[
-"baskani",
-"cop31",
-"dan",
-"engellediler",
-"kelimeye",
-"kurum",
-"mesaji",
-"murat",
-"muzakere",
-"sureci",
-"takilip"
-],
-[
-"darbe",
-"ele",
-"gecirildi",
-"icki",
-"kacak",
-"malzeme",
-"sayida",
-"uretimine"
-],
-[
-"birden",
-"galatasaray",
-"iki",
-"imza",
-"karar",
-"ocakta",
-"verildi"
-],
 [
 "aciklandi",
 "bulacaginiz",
@@ -8862,14 +8830,41 @@
 "malatya",
 "tunel",
 "yarali"
+],
+[
+"bodrum",
+"bulundu",
+"calismasiyla",
+"ekiplerin",
+"kadin",
+"kayip",
+"yasli"
+],
+[
+"bicakli",
+"kavga",
+"sinop",
+"yarali"
+],
+[
+"cikti",
+"donemi",
+"erdi",
+"ispanya",
+"merkez",
+"sag",
+"sanchez",
+"sandiktan",
+"sona",
+"yillik"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-29T22:07:00+00:00",
-"Sonsöz (Ankara)": "2026-11-29T22:31:00+00:00",
+"Haber Global": "2026-11-30T00:29:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T00:12:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-29T23:37:44+00:00",
+"Sözcü Son Dakika": "2026-11-30T00:42:28+00:00",
 "Yeni Şafak Yerel": "2026-11-29T21:55:56+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
