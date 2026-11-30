@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d25f2f0738da24f7",
-"9dfedd993c6d8684",
-"3ef9ce626471625e",
 "141a9f5acdff9e76",
 "ea96c02e78930d37",
 "6396909b08400a4c",
@@ -2999,36 +2996,12 @@
 "09322c082212257d",
 "a98e63653d546784",
 "f76b8a7dd312819f",
-"871cb04b981dfbeb"
+"871cb04b981dfbeb",
+"da67262752518ca0",
+"81c2b6dd3e28559f",
+"236819faba138ae0"
 ],
 "imzalar": [
-[
-"arda",
-"dan",
-"guler",
-"karar",
-"mourinho",
-"uzecek"
-],
-[
-"ara",
-"demokratlara",
-"fiyati",
-"iran",
-"secim",
-"sonrasi",
-"suclamasi",
-"tan",
-"trump",
-"yakit"
-],
-[
-"birbirine",
-"bursa",
-"girdi",
-"takimlar",
-"yaralilar"
-],
 [
 "baskani",
 "belediye",
@@ -8851,19 +8824,48 @@
 "duvarina",
 "istinat",
 "otomobil"
+],
+[
+"dev",
+"dogayla",
+"dunyanin",
+"gozu",
+"ice",
+"izmir",
+"olacak",
+"organizasyon"
+],
+[
+"harflere",
+"katiyor",
+"ruhunu",
+"sanatin",
+"ulucanlar"
+],
+[
+"bisiklet",
+"cocuga",
+"dondu",
+"kabusa",
+"kopek",
+"sahipsiz",
+"saldirdi",
+"sivas",
+"turu",
+"yasindaki"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-30T12:40:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T13:25:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T14:37:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
 "Sözcü Son Dakika": "2026-11-30T13:42:27+00:00",
-"Yeni Şafak Yerel": "2026-11-30T14:41:12+00:00",
+"Yeni Şafak Yerel": "2026-11-30T14:45:51+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T14:43:22+00:00",
 "@islamasalya": "2026-11-30T14:34:52+00:00",
-"Yeni Asır (İzmir)": "2026-11-30T09:03:14+00:00",
+"Yeni Asır (İzmir)": "2026-11-30T14:31:44+00:00",
 "İstanbul Gazetesi": "2026-11-30T09:14:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
 }
