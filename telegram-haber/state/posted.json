@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b345dea1897a8589",
-"d614036a1208a259",
-"de1525d80a5e9a3e",
 "d63ea24eb99a20fd",
 "ddd893d3e81335b2",
 "af14a2ef6b165dc6",
@@ -2999,40 +2996,12 @@
 "6dfff328796ee949",
 "c5d5363ff8eddc89",
 "1db7c68cf62a6fc2",
-"4988f36a2f7be7ca"
+"4988f36a2f7be7ca",
+"a7dfd659ec7344c2",
+"6ace9af616d5a459",
+"0972e4b3303bfa7c"
 ],
 "imzalar": [
-[
-"acikladi",
-"beraber",
-"edward",
-"efsanesi",
-"hayrani",
-"hollywood",
-"norton",
-"ogluyla",
-"oldugu",
-"turk",
-"yildizi"
-],
-[
-"evlendi",
-"kadak",
-"kumas",
-"murat",
-"orhan",
-"partili",
-"rumeysa"
-],
-[
-"altinda",
-"cocuk",
-"kalan",
-"karma",
-"makinesinin",
-"tarlada",
-"yem"
-],
 [
 "acti",
 "agri",
@@ -8831,15 +8800,45 @@
 "karar",
 "resmen",
 "ulkeye"
+],
+[
+"besiktas",
+"derbi",
+"galatasaray",
+"iste",
+"kadrosunda",
+"leri",
+"muhtemel",
+"olacak",
+"osimhen",
+"victor"
+],
+[
+"dalga",
+"fon",
+"gozaltinda",
+"kisi",
+"operasyon",
+"sorusturmasinda",
+"yeni"
+],
+[
+"alindi",
+"fon",
+"gelisme",
+"gozaltina",
+"sorusturmasinda",
+"supheli",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T04:30:00+00:00",
+"Haber Global": "2026-11-30T06:39:00+00:00",
 "Sonsöz (Ankara)": "2026-11-30T04:17:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-11-30T05:44:15+00:00",
-"Yeni Şafak Yerel": "2026-11-30T05:30:08+00:00",
+"Sözcü Son Dakika": "2026-11-30T06:45:22+00:00",
+"Yeni Şafak Yerel": "2026-11-30T06:45:27+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
 "@islamasalya": "2026-11-29T11:39:59+00:00",
