@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"c14949324e58dbd2",
-"c45ba11374f9a9e5",
-"8a735a2444f0e6ba",
 "7d767f4364ee44c6",
 "9339450bbe7be9de",
 "9d0abbb5d00c9784",
@@ -2999,33 +2996,12 @@
 "fdf9535b2d0a7392",
 "0800963649f89667",
 "5137543efb609989",
-"90c78fc6b5591ee4"
+"90c78fc6b5591ee4",
+"684068645f737578",
+"dfcb5ba67c46f27c",
+"d14276b3dff2e6c1"
 ],
 "imzalar": [
-[
-"dikkatle",
-"izleyin",
-"lutfen",
-"videoyu"
-],
-[
-"bursaspor",
-"dakikada",
-"dan",
-"gol"
-],
-[
-"aldigi",
-"basina",
-"harcayip",
-"hayalet",
-"kasabada",
-"satin",
-"servet",
-"tek",
-"yasiyor",
-"yillardir"
-],
 [
 "bezzecchi",
 "grand",
@@ -8848,14 +8824,41 @@
 "kayseri",
 "motosikletli",
 "otomobil"
+],
+[
+"cin",
+"edecek",
+"jong",
+"kim",
+"kore",
+"kuzey",
+"lideri",
+"ziyaret"
+],
+[
+"bicakli",
+"genc",
+"hayatini",
+"kavga",
+"kaybetti",
+"seydisehir",
+"yasindaki"
+],
+[
+"akaryakita",
+"asacak",
+"litresi",
+"motorinin",
+"vergi",
+"zammi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T01:31:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T01:14:00+00:00",
+"Haber Global": "2026-11-30T02:18:00+00:00",
+"Sonsöz (Ankara)": "2026-11-30T02:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-28T21:04:47+00:00",
-"Sözcü Son Dakika": "2026-11-30T00:42:28+00:00",
+"Sözcü Son Dakika": "2026-11-30T02:43:37+00:00",
 "Yeni Şafak Yerel": "2026-11-30T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-29T18:32:52+00:00",
