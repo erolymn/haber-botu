@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b6e7e63d3ddcf78e",
-"7f1d989cc1e54bff",
-"c69401f0bc2b3fd2",
 "30465e5d67ae414a",
 "6fbd95ad8e338e49",
 "d54e8be5e033058b",
@@ -2999,31 +2996,12 @@
 "c45035c3d38ab72c",
 "2468f6eaf8e9c706",
 "74134136ef477cf3",
-"ce984ffe0d00a9ad"
+"ce984ffe0d00a9ad",
+"1ae3da49572d7ff8",
+"dbd27b6c8840b559",
+"4721aa308257367a"
 ],
 "imzalar": [
-[
-"aciklarinda",
-"bodrum",
-"buyuklugunde",
-"deprem"
-],
-[
-"buyuklugunde",
-"denizi",
-"deprem",
-"ege",
-"nde"
-],
-[
-"derece",
-"dusecek",
-"firtina",
-"geliyor",
-"istanbul",
-"saganak",
-"sicaklik"
-],
 [
 "alindi",
 "apartman",
@@ -8833,6 +8811,52 @@
 "galatasaray",
 "muniz",
 "ruiz"
+],
+[
+"adamlari",
+"araya",
+"bab",
+"binlerce",
+"bircok",
+"cagrisi",
+"cezayir",
+"den",
+"fecrin",
+"gazze",
+"getirdi",
+"islam",
+"kentinde",
+"mumini",
+"namazinda",
+"nin",
+"sabah",
+"suriye",
+"ulasan",
+"ulkesine",
+"yayilarak"
+],
+[
+"cevrildi",
+"ekonomisinde",
+"gozler",
+"gun",
+"kritik",
+"turkiye",
+"yarina"
+],
+[
+"aydir",
+"ayi",
+"bakan",
+"degerlendirdi",
+"ekim",
+"haneli",
+"isikhan",
+"issizlik",
+"orani",
+"seviyelerde",
+"tek",
+"verilerini"
 ]
 ],
 "son_tarih": {
@@ -8841,10 +8865,10 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
 "Sözcü Son Dakika": "2026-11-30T09:40:33+00:00",
-"Yeni Şafak Yerel": "2026-11-30T09:44:51+00:00",
+"Yeni Şafak Yerel": "2026-11-30T10:45:19+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-11-30T09:34:05+00:00",
-"@islamasalya": "2026-11-29T11:39:59+00:00",
+"Olay (Bursa)": "2026-11-30T10:42:36+00:00",
+"@islamasalya": "2026-11-30T10:34:09+00:00",
 "Yeni Asır (İzmir)": "2026-11-30T09:03:14+00:00",
 "İstanbul Gazetesi": "2026-11-30T09:14:00+00:00",
 "Kandilli Rasathanesi": "2026-11-29T06:49:27+00:00"
