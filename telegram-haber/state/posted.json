@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"68c6a1b2a23a69a2",
-"2aefbd1830b39969",
-"d9f97c82f8a19c79",
 "761e958bd7859673",
 "54f66beb04b5bce3",
 "185d803bde9017bf",
@@ -2999,31 +2996,12 @@
 "763d7484bfda76da",
 "916e1d4a9e3e27e4",
 "b0b389c723228da0",
-"fd20f2a4944263e0"
+"fd20f2a4944263e0",
+"37d294f9680737fb",
+"c9b78278c12f17ec",
+"2768fbd40e9a4db5"
 ],
 "imzalar": [
-[
-"basvurdu",
-"conceicao",
-"fenerbahce",
-"fifa",
-"gorusen"
-],
-[
-"bomba",
-"bos",
-"cikti",
-"sanilan",
-"valiz"
-],
-[
-"carpisti",
-"fatih",
-"iett",
-"otobusu",
-"tramvay",
-"yaralilar"
-],
 [
 "170",
 "alimi",
@@ -8846,20 +8824,46 @@
 "onerisi",
 "takima",
 "yeni"
+],
+[
+"arac",
+"atti",
+"cikan",
+"esenyurt",
+"kontrolden",
+"takla",
+"yarali"
+],
+[
+"dusan",
+"karsi",
+"oynadik",
+"sampiyona",
+"vlahovic"
+],
+[
+"carpici",
+"dan",
+"derbi",
+"italiano",
+"itirafi",
+"kazanabilirdik",
+"onu",
+"yapsak"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-11-30T19:39:00+00:00",
+"Haber Global": "2026-11-30T20:42:00+00:00",
 "Sonsöz (Ankara)": "2026-11-30T19:37:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
 "Sözcü Son Dakika": "2026-11-30T19:34:17+00:00",
-"Yeni Şafak Yerel": "2026-11-30T19:40:14+00:00",
+"Yeni Şafak Yerel": "2026-11-30T20:44:13+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T19:32:34+00:00",
 "@islamasalya": "2026-11-30T17:54:59+00:00",
 "Yeni Asır (İzmir)": "2026-11-30T16:32:12+00:00",
-"İstanbul Gazetesi": "2026-11-30T17:30:00+00:00",
+"İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
 }
 }
