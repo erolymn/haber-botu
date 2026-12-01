@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"5cafa2af89432b3f",
-"9eb347192f849125",
-"12c072d847e1ee23",
 "9a2a3d85c20cf5d0",
 "38b76664a2d0fccc",
 "964cdb56f4103219",
@@ -2999,33 +2996,12 @@
 "37bb4eb2baff3eea",
 "9e02727fac35b94c",
 "996f462f28b68432",
-"fbaebb77c828b959"
+"fbaebb77c828b959",
+"5b5b5f00af2ce7e7",
+"6385891e6b130b52",
+"d8618038048a777c"
 ],
 "imzalar": [
-[
-"gazze",
-"her",
-"itibariyla",
-"nin",
-"vedalar",
-"yasaniyor",
-"yerinde"
-],
-[
-"carpti",
-"hafriyat",
-"kamyonuna",
-"otomobil",
-"yarali"
-],
-[
-"disinda",
-"getirildi",
-"kisi",
-"turkiye",
-"yakalanan",
-"yurt"
-],
 [
 "ebu",
 "guvenlik",
@@ -8871,20 +8847,52 @@
 "sokuldu",
 "turk",
 "yayinci"
+],
+[
+"bin",
+"devrede",
+"dondurucu",
+"istanbul",
+"karsi",
+"kisi",
+"otellere",
+"soguga",
+"valilik",
+"yerlestirildi"
+],
+[
+"800",
+"bursa",
+"kalinligi",
+"kar",
+"mahallesinde",
+"nin",
+"rakimli",
+"santimetre"
+],
+[
+"arac",
+"carpisti",
+"hafif",
+"kastamonu",
+"pikap",
+"sayida",
+"ticari",
+"yarali"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-01T18:43:00+00:00",
+"Haber Global": "2026-12-01T19:37:00+00:00",
 "Sonsöz (Ankara)": "2026-12-01T15:38:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
 "Sözcü Son Dakika": "2026-12-01T18:47:12+00:00",
-"Yeni Şafak Yerel": "2026-12-01T17:59:22+00:00",
+"Yeni Şafak Yerel": "2026-12-01T19:35:10+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T17:48:58+00:00",
 "@islamasalya": "2026-12-01T17:04:23+00:00",
 "Yeni Asır (İzmir)": "2026-12-01T15:38:47+00:00",
-"İstanbul Gazetesi": "2026-12-01T16:48:00+00:00",
+"İstanbul Gazetesi": "2026-12-01T19:36:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
 }
 }
