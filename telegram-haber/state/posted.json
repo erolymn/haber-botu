@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"cf0de1426f79e416",
-"ca9cdc57f8f669d6",
-"08332d8981a16706",
 "9c791765a3721225",
 "d1a669ea79617205",
 "7668d9f95578fe93",
@@ -2999,31 +2996,12 @@
 "aa878685d17fefee",
 "84f53e0011e62221",
 "ccde125c38103fe0",
-"34c49f39c1f318ee"
+"34c49f39c1f318ee",
+"a502ecbe3cb74322",
+"720659eda393b762",
+"2a4f79e5e0132a6d"
 ],
 "imzalar": [
-[
-"bismil",
-"carpisti",
-"diyarbakir",
-"iki",
-"kara",
-"otomobil",
-"yarali",
-"yolunda"
-],
-[
-"avrupa",
-"cop31",
-"geldi",
-"kriz"
-],
-[
-"ankara",
-"gozalti",
-"kacakcilik",
-"operasyonlari"
-],
 [
 "ankara",
 "gozaltinda",
@@ -8857,15 +8835,40 @@
 "burada",
 "bursa",
 "sigarayi"
+],
+[
+"abd",
+"duzenledi",
+"karayipler",
+"olu",
+"saldiri",
+"sayida",
+"tekneye"
+],
+[
+"abd",
+"karayipler",
+"kisi",
+"tekneyi",
+"vurdu"
+],
+[
+"bozcaada",
+"canakkale",
+"etkili",
+"firtina",
+"gokceada",
+"gundur",
+"ulasim"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-01T05:38:00+00:00",
-"Sonsöz (Ankara)": "2026-12-01T09:45:00+00:00",
+"Haber Global": "2026-12-01T10:36:00+00:00",
+"Sonsöz (Ankara)": "2026-12-01T10:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
 "Sözcü Son Dakika": "2026-12-01T10:38:57+00:00",
-"Yeni Şafak Yerel": "2026-12-01T10:46:33+00:00",
+"Yeni Şafak Yerel": "2026-12-01T10:48:11+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T10:48:11+00:00",
 "@islamasalya": "2026-12-01T09:39:24+00:00",
