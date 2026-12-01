@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"97ee09d0755cc3c8",
-"cbd6b4d4bde2ba56",
-"3eca2665a9d2e0af",
 "16711ca1478c74e8",
 "996ed5ce0c440995",
 "c83005d84bd721d1",
@@ -2999,42 +2996,12 @@
 "d46fb7e76d066818",
 "9fa47cdb8bfd64f9",
 "84f6612a3d25438c",
-"b52c36b6001fe0df"
+"b52c36b6001fe0df",
+"d71ffef9497b42a0",
+"924a2434defe26c0",
+"01d5feb42bd960f6"
 ],
 "imzalar": [
-[
-"ankara",
-"avm",
-"coktu",
-"dustu",
-"icine",
-"kamyonet",
-"otoparkinda",
-"yol"
-],
-[
-"750",
-"bin",
-"boyunca",
-"durmadan",
-"euro",
-"gumus",
-"hafta",
-"hic",
-"odeyip",
-"parlatiyorlar"
-],
-[
-"betul",
-"cikti",
-"fatma",
-"gerekcesi",
-"kaya",
-"nin",
-"ortaya",
-"sayan",
-"tahliye"
-],
 [
 "altan",
 "erkekli",
@@ -8877,15 +8844,50 @@
 "olacagiz",
 "tan",
 "yanlarinda"
+],
+[
+"acti",
+"agzini",
+"aralik",
+"bankalar",
+"belli",
+"bin",
+"bitmeden",
+"emekliye",
+"firsat",
+"kesenin",
+"lik",
+"tarifesi",
+"yil"
+],
+[
+"galatasaray",
+"gozune",
+"kestirdi",
+"olmustu",
+"psg",
+"sezon",
+"transfer",
+"yildizini"
+],
+[
+"abd",
+"alarmi",
+"istihbarat",
+"nato",
+"nun",
+"paket",
+"supheli",
+"ussunde"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-01T20:43:00+00:00",
+"Haber Global": "2026-12-01T21:34:00+00:00",
 "Sonsöz (Ankara)": "2026-12-01T19:06:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T19:02:30+00:00",
-"Sözcü Son Dakika": "2026-12-01T20:41:29+00:00",
-"Yeni Şafak Yerel": "2026-12-01T20:35:39+00:00",
+"Sözcü Son Dakika": "2026-12-01T21:44:28+00:00",
+"Yeni Şafak Yerel": "2026-12-01T21:46:54+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T17:48:58+00:00",
 "@islamasalya": "2026-12-01T17:04:23+00:00",
