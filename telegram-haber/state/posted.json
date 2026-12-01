@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"82e966670e4b2df1",
-"38b21504f2fe1e83",
-"41801a76849abf00",
 "59d69ca83e40b2ee",
 "24701ee32506fbcf",
 "bdf59fb278cce835",
@@ -2999,35 +2996,12 @@
 "a5d453b7279d6796",
 "39fc7bc839faf173",
 "d2dcb42c423b9431",
-"69bd2f09cdb7a13c"
+"69bd2f09cdb7a13c",
+"5e50000f19a4fa18",
+"9c69719e4c793a84",
+"217b1e3342e59b2f"
 ],
 "imzalar": [
-[
-"feci",
-"kaza",
-"olu",
-"tarsus"
-],
-[
-"borsasinda",
-"nasdaq",
-"new",
-"rallisi",
-"yapay",
-"york",
-"yukseldi",
-"yuzde",
-"zeka"
-],
-[
-"basti",
-"bursa",
-"dan",
-"manzaralari",
-"resmen",
-"saganak",
-"sehri"
-],
 [
 "alevler",
 "binanin",
@@ -8860,6 +8834,35 @@
 "spk",
 "suc",
 "yaptirim"
+],
+[
+"gazze",
+"isgalci",
+"israil",
+"itibariyle",
+"vuruyor"
+],
+[
+"cig",
+"dev",
+"gozaltinda",
+"koftecilerin",
+"meydan",
+"sahibi",
+"savasi",
+"zincirin"
+],
+[
+"aralik",
+"belli",
+"gunku",
+"hakemleri",
+"kupasi",
+"maclarin",
+"nda",
+"persembe",
+"turkiye",
+"ziraat"
 ]
 ],
 "son_tarih": {
@@ -8867,11 +8870,11 @@
 "Sonsöz (Ankara)": "2026-12-01T06:46:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T07:46:40+00:00",
-"Yeni Şafak Yerel": "2026-12-01T07:43:38+00:00",
+"Sözcü Son Dakika": "2026-12-01T08:43:28+00:00",
+"Yeni Şafak Yerel": "2026-12-01T08:47:06+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T07:39:16+00:00",
-"@islamasalya": "2026-11-30T17:54:59+00:00",
+"@islamasalya": "2026-12-01T08:05:59+00:00",
 "Yeni Asır (İzmir)": "2026-12-01T05:29:47+00:00",
 "İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
