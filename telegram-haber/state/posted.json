@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8595eadde1dbf340",
-"dea23b4550fe5edb",
-"d1e87694b689a116",
 "82e966670e4b2df1",
 "38b21504f2fe1e83",
 "41801a76849abf00",
@@ -2999,35 +2996,12 @@
 "0dc3a1e7ab642c16",
 "ae34337ba1051dd1",
 "fd8bf82885e15b78",
-"a5d453b7279d6796"
+"a5d453b7279d6796",
+"39fc7bc839faf173",
+"d2dcb42c423b9431",
+"69bd2f09cdb7a13c"
 ],
 "imzalar": [
-[
-"belirlendi",
-"degerleme",
-"olarak",
-"orani",
-"yeniden",
-"yuzde"
-],
-[
-"balikesir",
-"cadde",
-"cevirdi",
-"gole",
-"saganak",
-"sokaklari"
-],
-[
-"algisina",
-"bakis",
-"baskisi",
-"farkli",
-"guzellik",
-"kadem",
-"kusursuzluk",
-"zirvesinde"
-],
 [
 "feci",
 "kaza",
@@ -8855,6 +8829,37 @@
 "kar",
 "tonajli",
 "yagisi"
+],
+[
+"bursa",
+"cezaevine",
+"dehset",
+"gonderildi",
+"sacmisti"
+],
+[
+"bogazi",
+"brent",
+"cikti",
+"dolara",
+"etkili",
+"hurmuz",
+"ndaki",
+"petrolun",
+"saldirilar",
+"varili"
+],
+[
+"101",
+"dan",
+"duyurusu",
+"hissede",
+"iptali",
+"kisiye",
+"lisans",
+"spk",
+"suc",
+"yaptirim"
 ]
 ],
 "son_tarih": {
@@ -8862,10 +8867,10 @@
 "Sonsöz (Ankara)": "2026-12-01T06:46:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T06:42:06+00:00",
-"Yeni Şafak Yerel": "2026-12-01T06:47:23+00:00",
+"Sözcü Son Dakika": "2026-12-01T07:46:40+00:00",
+"Yeni Şafak Yerel": "2026-12-01T07:43:38+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-01T02:17:06+00:00",
+"Olay (Bursa)": "2026-12-01T07:39:16+00:00",
 "@islamasalya": "2026-11-30T17:54:59+00:00",
 "Yeni Asır (İzmir)": "2026-12-01T05:29:47+00:00",
 "İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
