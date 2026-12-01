@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"4e615431d7ee9dc3",
-"88ae5640bd2d7833",
-"2f33b7a7afe6ca5b",
 "5cafa2af89432b3f",
 "9eb347192f849125",
 "12c072d847e1ee23",
@@ -2999,41 +2996,12 @@
 "0682bbbd7f9a51e6",
 "df50868f8a0ac54f",
 "27b570c7d72b201b",
-"37bb4eb2baff3eea"
+"37bb4eb2baff3eea",
+"9e02727fac35b94c",
+"996f462f28b68432",
+"fbaebb77c828b959"
 ],
 "imzalar": [
-[
-"arda",
-"belozoglu",
-"emre",
-"ilki",
-"ligi",
-"nde",
-"sampiyonlar",
-"turan",
-"yasatacak"
-],
-[
-"ayriliga",
-"degil",
-"fenerbahceliler",
-"gelisme",
-"hazir",
-"taraftari",
-"uzecek"
-],
-[
-"arizalandi",
-"cephede",
-"dort",
-"farkli",
-"iznik",
-"kulesi",
-"saat",
-"teki",
-"yine",
-"zaman"
-],
 [
 "gazze",
 "her",
@@ -8870,15 +8838,48 @@
 "oda",
 "tan",
 "ziyaret"
+],
+[
+"bulgaristan",
+"dan",
+"karari",
+"karsi",
+"mucadele",
+"orgutlerine",
+"ortak",
+"suc",
+"turkiye",
+"yunanistan"
+],
+[
+"futbol",
+"kadin",
+"kamerun",
+"kaybetti",
+"mili",
+"takimi"
+],
+[
+"besiktas",
+"derbisinde",
+"futbolunda",
+"galatasaray",
+"gorulmemis",
+"kameralari",
+"kurulus",
+"olay",
+"sokuldu",
+"turk",
+"yayinci"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-01T16:48:00+00:00",
+"Haber Global": "2026-12-01T18:43:00+00:00",
 "Sonsöz (Ankara)": "2026-12-01T15:38:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T16:46:00+00:00",
-"Yeni Şafak Yerel": "2026-12-01T17:48:41+00:00",
+"Sözcü Son Dakika": "2026-12-01T18:47:12+00:00",
+"Yeni Şafak Yerel": "2026-12-01T17:59:22+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T17:48:58+00:00",
 "@islamasalya": "2026-12-01T17:04:23+00:00",
