@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"9e709f44b9f30200",
-"6aacea6c07fdfc60",
-"8fff6b400b633539",
 "3d088170b9f51570",
 "180f4ef201d218ce",
 "f32acd11e1be8fd1",
@@ -2999,43 +2996,12 @@
 "5ea2267fcd9fc51d",
 "2b00db97a1ff24ce",
 "12fc24e880136bb4",
-"ff00f01d0d701891"
+"ff00f01d0d701891",
+"44603a6997fb5eed",
+"7b9b01d7f2331648",
+"e63292530f7f4b7e"
 ],
 "imzalar": [
-[
-"bitiyor",
-"buzlanma",
-"cikacaklar",
-"derece",
-"dikkat",
-"gunler",
-"istanbul",
-"kalma",
-"sabah",
-"suruculer",
-"uyarisi",
-"valiliginden",
-"yazdan",
-"yola"
-],
-[
-"aciklamalarinda",
-"cumhurbaskani",
-"erdi",
-"erdogan",
-"gozler",
-"kabine",
-"sona",
-"toplantisi"
-],
-[
-"diri",
-"gazze",
-"muslumanlar",
-"rab",
-"yaniyor",
-"yardim"
-],
 [
 "adami",
 "cinayetinde",
@@ -8863,15 +8829,39 @@
 "kar",
 "kars",
 "kirklareli"
+],
+[
+"bile",
+"gercek",
+"sahtesi"
+],
+[
+"blokta",
+"iki",
+"isci",
+"iskelelerde",
+"kalan",
+"kurtarildi",
+"mahsur"
+],
+[
+"arac",
+"hafif",
+"selimpasa",
+"silivri",
+"surucu",
+"ticari",
+"yandi",
+"yaralandi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-11-30T21:54:00+00:00",
-"Sonsöz (Ankara)": "2026-11-30T23:21:00+00:00",
+"Sonsöz (Ankara)": "2026-12-01T01:26:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-11-30T04:37:54+00:00",
-"Sözcü Son Dakika": "2026-12-01T00:31:55+00:00",
-"Yeni Şafak Yerel": "2026-11-30T21:45:20+00:00",
+"Sözcü Son Dakika": "2026-12-01T01:21:46+00:00",
+"Yeni Şafak Yerel": "2026-12-01T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-11-30T19:32:34+00:00",
 "@islamasalya": "2026-11-30T17:54:59+00:00",
