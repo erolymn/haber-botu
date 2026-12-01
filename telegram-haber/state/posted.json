@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"63f32cfe66e264c3",
-"15321d41a5939774",
-"5329e693dc634265",
 "39551bc33b7c47ee",
 "0f7183c77bf4f545",
 "29a07a3a22261752",
@@ -2999,36 +2996,12 @@
 "be943f94f880acc8",
 "3c19654e9b15344c",
 "8ec14e6aae769e8b",
-"07e9e49c0c705053"
+"07e9e49c0c705053",
+"fd9514965e4182f2",
+"26dbc9314225934c",
+"6db485f2d8a6a38f"
 ],
 "imzalar": [
-[
-"belediyesi",
-"gozalti",
-"kartal",
-"operasyon"
-],
-[
-"atilla",
-"burkan",
-"emaneti",
-"kareler",
-"kizinin",
-"sarildi",
-"tan",
-"tas",
-"torunlarina",
-"yurek"
-],
-[
-"alindi",
-"belediyesi",
-"gozaltina",
-"kartal",
-"rusvet",
-"sorusturmasi",
-"supheli"
-],
 [
 "basortusuz",
 "cezasi",
@@ -8851,6 +8824,43 @@
 "nin",
 "odulleri",
 "umraniye"
+],
+[
+"fransa",
+"gosterdi",
+"macron",
+"sert",
+"sozleri",
+"tartisma",
+"tepki",
+"trump",
+"yaratti"
+],
+[
+"baldizina",
+"cekip",
+"donduran",
+"esini",
+"fotografini",
+"gonderdi",
+"izmir",
+"kan",
+"oldurdu",
+"savci",
+"soyledi",
+"sozu",
+"vahsette"
+],
+[
+"egitim",
+"eyalette",
+"grip",
+"hizla",
+"iran",
+"karari",
+"salgini",
+"uzaktan",
+"yayiliyor"
 ]
 ],
 "son_tarih": {
@@ -8858,12 +8868,12 @@
 "Sonsöz (Ankara)": "2026-12-01T11:48:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T13:44:36+00:00",
-"Yeni Şafak Yerel": "2026-12-01T13:47:37+00:00",
+"Sözcü Son Dakika": "2026-12-01T14:43:25+00:00",
+"Yeni Şafak Yerel": "2026-12-01T14:46:47+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T10:48:11+00:00",
 "@islamasalya": "2026-12-01T13:40:43+00:00",
-"Yeni Asır (İzmir)": "2026-12-01T05:29:47+00:00",
+"Yeni Asır (İzmir)": "2026-12-01T14:45:37+00:00",
 "İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
 }
