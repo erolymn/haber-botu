@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fa5e1e58678958e4",
-"4e81af9016ed84c6",
-"8515e7b87ff75201",
 "f52c40867f39a8f5",
 "d7258f98f53c3349",
 "0f7e7690751d812b",
@@ -2999,33 +2996,12 @@
 "6db485f2d8a6a38f",
 "5369449fe5a540a8",
 "c136a14deaabfd0f",
-"faf634b17c524d6c"
+"faf634b17c524d6c",
+"c01079f5a47ae209",
+"f84949fbe38d9b20",
+"27bf35dc0bb2fdd2"
 ],
 "imzalar": [
-[
-"gazze",
-"gece"
-],
-[
-"aslan",
-"bilmecesi",
-"cikti",
-"kedi",
-"olduruldu",
-"sariyer"
-],
-[
-"800",
-"aracta",
-"artti",
-"bin",
-"gelisme",
-"limit",
-"lira",
-"otv",
-"siz",
-"yeni"
-],
 [
 "adalet",
 "bakanligi",
@@ -8865,14 +8841,50 @@
 "sayilari",
 "teslim",
 "ulasti"
+],
+[
+"2027",
+"ayliklar",
+"hesaplandi",
+"iste",
+"maaslari",
+"memur",
+"meslek",
+"ocak",
+"yeni",
+"yeniden"
+],
+[
+"196",
+"alan",
+"bin",
+"davasinda",
+"deki",
+"gormustu",
+"hektar",
+"izmir",
+"karar",
+"orman",
+"yangini",
+"zarar"
+],
+[
+"agzinda",
+"buyuk",
+"degisim",
+"dokuz",
+"futbolcu",
+"liverpool",
+"tam",
+"topun"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-01T10:36:00+00:00",
-"Sonsöz (Ankara)": "2026-12-01T11:48:00+00:00",
+"Haber Global": "2026-12-01T15:35:00+00:00",
+"Sonsöz (Ankara)": "2026-12-01T15:38:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T15:44:41+00:00",
+"Sözcü Son Dakika": "2026-12-01T15:48:00+00:00",
 "Yeni Şafak Yerel": "2026-12-01T15:44:34+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T10:48:11+00:00",
