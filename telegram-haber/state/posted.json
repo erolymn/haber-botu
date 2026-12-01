@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"23344033099af53d",
-"ae69245c8dd6719d",
-"6ae8118064e22c70",
 "6e927c74bf5e9715",
 "eeba0ce2b91a95cf",
 "24f7095b7db6d7c4",
@@ -2999,47 +2996,12 @@
 "2a4f79e5e0132a6d",
 "9042b77c8ea9ff70",
 "75c93c014ff741a8",
-"720a30876b2841ba"
+"720a30876b2841ba",
+"7f512105b84f2f12",
+"4ef5b4a0c90ff69f",
+"be943f94f880acc8"
 ],
 "imzalar": [
-[
-"bilim",
-"carpici",
-"gezegen",
-"gizemli",
-"gunes",
-"ikinci",
-"insanlarindan",
-"nde",
-"sistemi"
-],
-[
-"cikti",
-"doku",
-"gelisme",
-"gulistan",
-"ifadesi",
-"ortaya",
-"para",
-"polisin",
-"sorusturmasinda",
-"tutuklu",
-"vermisler",
-"yeni",
-"zarflarla"
-],
-[
-"500",
-"arac",
-"asti",
-"bine",
-"bini",
-"dayandi",
-"elektrikli",
-"noktasi",
-"sarj",
-"sayisi"
-],
 [
 "aslan",
 "cikti",
@@ -8870,6 +8832,31 @@
 "suruculere",
 "yardim",
 "yolda"
+],
+[
+"kahhar"
+],
+[
+"alarak",
+"burc",
+"destegini",
+"gozunden",
+"itibaren",
+"sadece",
+"turnayi",
+"vuruyor",
+"yarindan",
+"yildizlarin"
+],
+[
+"ekipleri",
+"halindeki",
+"itfaiye",
+"kesan",
+"otomobilde",
+"park",
+"sondurdu",
+"yangin"
 ]
 ],
 "son_tarih": {
@@ -8877,11 +8864,11 @@
 "Sonsöz (Ankara)": "2026-12-01T11:48:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T10:38:57+00:00",
-"Yeni Şafak Yerel": "2026-12-01T11:47:34+00:00",
+"Sözcü Son Dakika": "2026-12-01T12:44:32+00:00",
+"Yeni Şafak Yerel": "2026-12-01T12:47:23+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T10:48:11+00:00",
-"@islamasalya": "2026-12-01T11:38:34+00:00",
+"@islamasalya": "2026-12-01T12:11:36+00:00",
 "Yeni Asır (İzmir)": "2026-12-01T05:29:47+00:00",
 "İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
