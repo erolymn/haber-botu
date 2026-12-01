@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"39551bc33b7c47ee",
-"0f7183c77bf4f545",
-"29a07a3a22261752",
 "fa5e1e58678958e4",
 "4e81af9016ed84c6",
 "8515e7b87ff75201",
@@ -2999,38 +2996,12 @@
 "07e9e49c0c705053",
 "fd9514965e4182f2",
 "26dbc9314225934c",
-"6db485f2d8a6a38f"
+"6db485f2d8a6a38f",
+"5369449fe5a540a8",
+"c136a14deaabfd0f",
+"faf634b17c524d6c"
 ],
 "imzalar": [
-[
-"basortusuz",
-"cezasi",
-"kirbac",
-"konser",
-"sarkiciya",
-"veren"
-],
-[
-"acip",
-"alo",
-"aradiginda",
-"demeyin",
-"numara",
-"sakin",
-"uyarisi"
-],
-[
-"balik",
-"basladi",
-"haftada",
-"iki",
-"isim",
-"kez",
-"onerdi",
-"sezonu",
-"tuketim",
-"uzman"
-],
 [
 "gazze",
 "gece"
@@ -8861,6 +8832,39 @@
 "salgini",
 "uzaktan",
 "yayiliyor"
+],
+[
+"2027",
+"basvuru",
+"ekrani",
+"kac",
+"kaymakamlik",
+"nasil",
+"sinavi",
+"ucreti",
+"yapilir"
+],
+[
+"adeta",
+"aksam",
+"dayandi",
+"istanbul",
+"kilitlendi",
+"saatlerinde",
+"trafik",
+"yogunluk",
+"yuzde"
+],
+[
+"aldilar",
+"ayda",
+"gemilerini",
+"pes",
+"pese",
+"savas",
+"sayilari",
+"teslim",
+"ulasti"
 ]
 ],
 "son_tarih": {
@@ -8868,12 +8872,12 @@
 "Sonsöz (Ankara)": "2026-12-01T11:48:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T14:43:25+00:00",
-"Yeni Şafak Yerel": "2026-12-01T14:46:47+00:00",
+"Sözcü Son Dakika": "2026-12-01T15:44:41+00:00",
+"Yeni Şafak Yerel": "2026-12-01T15:44:34+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T10:48:11+00:00",
 "@islamasalya": "2026-12-01T13:40:43+00:00",
-"Yeni Asır (İzmir)": "2026-12-01T14:45:37+00:00",
+"Yeni Asır (İzmir)": "2026-12-01T15:38:47+00:00",
 "İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
 }
