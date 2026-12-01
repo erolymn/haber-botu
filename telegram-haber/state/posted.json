@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6e927c74bf5e9715",
-"eeba0ce2b91a95cf",
-"24f7095b7db6d7c4",
 "63f32cfe66e264c3",
 "15321d41a5939774",
 "5329e693dc634265",
@@ -2999,43 +2996,12 @@
 "720a30876b2841ba",
 "7f512105b84f2f12",
 "4ef5b4a0c90ff69f",
-"be943f94f880acc8"
+"be943f94f880acc8",
+"3c19654e9b15344c",
+"8ec14e6aae769e8b",
+"07e9e49c0c705053"
 ],
 "imzalar": [
-[
-"aslan",
-"cikti",
-"edilen",
-"goruntusu",
-"hayvanin",
-"oldugu",
-"ortaya",
-"sariyer",
-"yeni"
-],
-[
-"2026",
-"duygusal",
-"gunu",
-"guzel",
-"kasim",
-"kisa",
-"mesajlar",
-"mesajlari",
-"ogretmenler",
-"resimli",
-"uzun",
-"yeni"
-],
-[
-"basliyor",
-"devri",
-"donem",
-"fis",
-"kagit",
-"kapaniyor",
-"yeni"
-],
 [
 "belediyesi",
 "gozalti",
@@ -8857,6 +8823,34 @@
 "park",
 "sondurdu",
 "yangin"
+],
+[
+"buyuk",
+"guzel",
+"iman",
+"rabbi",
+"sahidiz",
+"teslimiyet"
+],
+[
+"biraktilar",
+"degisti",
+"galatasaray",
+"geride",
+"istanbul",
+"iyi",
+"liseleri",
+"lisesi"
+],
+[
+"altin",
+"basarisi",
+"cifte",
+"karinca",
+"nde",
+"nin",
+"odulleri",
+"umraniye"
 ]
 ],
 "son_tarih": {
@@ -8864,11 +8858,11 @@
 "Sonsöz (Ankara)": "2026-12-01T11:48:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T05:31:46+00:00",
-"Sözcü Son Dakika": "2026-12-01T12:44:32+00:00",
-"Yeni Şafak Yerel": "2026-12-01T12:47:23+00:00",
+"Sözcü Son Dakika": "2026-12-01T13:44:36+00:00",
+"Yeni Şafak Yerel": "2026-12-01T13:47:37+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-01T10:48:11+00:00",
-"@islamasalya": "2026-12-01T12:11:36+00:00",
+"@islamasalya": "2026-12-01T13:40:43+00:00",
 "Yeni Asır (İzmir)": "2026-12-01T05:29:47+00:00",
 "İstanbul Gazetesi": "2026-11-30T20:42:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
