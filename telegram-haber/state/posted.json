@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e01765a6f3f9a722",
-"754de9d8b8f5b57c",
-"ce0f10eaed5f3cbb",
 "0c7492fd573e571c",
 "51faca6c77857422",
 "ccb200c2149dae54",
@@ -2999,33 +2996,12 @@
 "4e77d231350c09bd",
 "ea68dcee98a6c134",
 "a49f9bfdc0ef32a2",
-"b294674bf719e5a2"
+"b294674bf719e5a2",
+"7285852756aa5c77",
+"d103733c12299e14",
+"b4c8e4c6d229f529"
 ],
 "imzalar": [
-[
-"bursa",
-"hamile",
-"kaza",
-"korkunc",
-"yarali"
-],
-[
-"cumhurbaskani",
-"erdogan",
-"kadina",
-"siddet",
-"vicdansizliktir"
-],
-[
-"gazze",
-"kalmayin",
-"olun",
-"onlarin",
-"paylasarak",
-"sesi",
-"sessiz",
-"videoyu"
-],
 [
 "ambulansiyla",
 "darende",
@@ -8827,18 +8803,44 @@
 "sociedad",
 "topun",
 "video"
+],
+[
+"athpajjmody0nwi0",
+"com",
+"https",
+"instagram",
+"islamasalya",
+"lqvp",
+"www"
+],
+[
+"aranan",
+"fuhus",
+"hukumlu",
+"kirikkale",
+"sucundan",
+"yakalandi"
+],
+[
+"chelsea",
+"dakikada",
+"derbisinde",
+"dondu",
+"geri",
+"inanilmaz",
+"londra"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-02T20:42:00+00:00",
-"Sonsöz (Ankara)": "2026-12-02T20:44:00+00:00",
+"Sonsöz (Ankara)": "2026-12-02T21:47:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
-"Sözcü Son Dakika": "2026-12-02T19:51:25+00:00",
+"Sözcü Son Dakika": "2026-12-02T21:50:37+00:00",
 "Yeni Şafak Yerel": "2026-12-02T20:46:30+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T14:49:44+00:00",
-"@islamasalya": "2026-12-02T19:02:22+00:00",
+"@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
 "İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
 "Kandilli Rasathanesi": "2026-12-02T16:42:17+00:00"
