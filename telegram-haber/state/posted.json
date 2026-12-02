@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"635b4d897403ac25",
-"ec4c61417934a8d5",
-"b6a95a64abbe3790",
 "785e61cf7ccf879a",
 "cb44df0682e9677f",
 "d65785cbd2904f99",
@@ -2999,38 +2996,12 @@
 "a308429bdb36f143",
 "d84ac5503393feff",
 "acbe8ff31638cd74",
-"ac42225a22865059"
+"ac42225a22865059",
+"509683cbd37637f1",
+"0f419b001a97febd",
+"4c98ae6bc868dfe8"
 ],
 "imzalar": [
-[
-"asmaya",
-"boyun",
-"devam",
-"egmedi",
-"galatasaray",
-"gazze",
-"pankarti",
-"tehdide"
-],
-[
-"baskisina",
-"dan",
-"destek",
-"filistin",
-"galatasaray",
-"israil",
-"ragmen"
-],
-[
-"baliklari",
-"deniz",
-"gorenleri",
-"milas",
-"sasirtan",
-"tarlalarda",
-"uretim",
-"yetisiyor"
-],
 [
 "aramayla",
 "baglandi",
@@ -8870,14 +8841,44 @@
 "nin",
 "projesinde",
 "yasatilmali"
+],
+[
+"bircok",
+"duyurdu",
+"edildi",
+"ilimizde",
+"okullar",
+"pes",
+"pese",
+"tatil",
+"valilikler"
+],
+[
+"artti",
+"dolandiriciligi",
+"geldi",
+"halka",
+"uyari",
+"valilikten",
+"whatsapp"
+],
+[
+"150",
+"buffett",
+"dolarlik",
+"kalacak",
+"kime",
+"milyar",
+"serveti",
+"warren"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T02:14:00+00:00",
-"Sonsöz (Ankara)": "2026-12-02T00:00:00+00:00",
+"Haber Global": "2026-12-02T03:28:00+00:00",
+"Sonsöz (Ankara)": "2026-12-02T03:46:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T19:02:30+00:00",
-"Sözcü Son Dakika": "2026-12-02T02:06:09+00:00",
+"Sözcü Son Dakika": "2026-12-02T03:45:29+00:00",
 "Yeni Şafak Yerel": "2026-12-02T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T02:15:16+00:00",
