@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fdc92958c8899be3",
-"a92f0cfcdc5db258",
-"334d519dfea7ff14",
 "52d671edb87b06dd",
 "e82101814505763c",
 "48587d72e5d9e902",
@@ -2999,46 +2996,12 @@
 "b4c8e4c6d229f529",
 "5a067f63d916b4d3",
 "537d0ca74ca95686",
-"08e107cec82a3dff"
+"08e107cec82a3dff",
+"b6cb41e3fca17a49",
+"5d8d1562c3bc8786",
+"604e9964ac547162"
 ],
 "imzalar": [
-[
-"baloya",
-"damga",
-"derici",
-"irem",
-"maskeli",
-"sevgilisiyle",
-"vurdu"
-],
-[
-"erdogan",
-"kadina",
-"karsi",
-"mucadelenin",
-"sancaktarligini",
-"siddetle",
-"surdurecegim",
-"yapmayi"
-],
-[
-"adim",
-"atmadi",
-"azeez",
-"bin",
-"cezaya",
-"cocuklar",
-"den",
-"dolarlik",
-"durus",
-"filistinli",
-"geri",
-"nfl",
-"ragmen",
-"shaair",
-"tarihi",
-"yildizi"
-],
 [
 "batum",
 "besiktas",
@@ -8832,14 +8795,38 @@
 "nuri",
 "otogari",
 "vekili"
+],
+[
+"aralik",
+"bulusma",
+"kadin",
+"kadinlar",
+"kalecik",
+"zirvede"
+],
+[
+"alindi",
+"cafer",
+"gozaltina",
+"hakan",
+"kursad",
+"mahiroglu",
+"oguz",
+"sorusturmasinda"
+],
+[
+"alabora",
+"izmir",
+"olu",
+"tekne"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T21:45:00+00:00",
-"Sonsöz (Ankara)": "2026-12-02T21:47:00+00:00",
+"Haber Global": "2026-12-02T22:44:00+00:00",
+"Sonsöz (Ankara)": "2026-12-02T22:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
-"Sözcü Son Dakika": "2026-12-02T21:50:37+00:00",
+"Sözcü Son Dakika": "2026-12-02T22:40:45+00:00",
 "Yeni Şafak Yerel": "2026-12-02T21:45:42+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T21:10:14+00:00",
