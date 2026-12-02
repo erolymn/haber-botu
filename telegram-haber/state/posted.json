@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"195f84558dbe005b",
-"a616628f9455f291",
-"f4a16d517a1848b9",
 "d5023e52248f100b",
 "9c694e8064201dd0",
 "80b10eebfae9bc71",
@@ -2999,36 +2996,12 @@
 "54c5f0a2e16098ba",
 "068c483a770e0440",
 "7c66af4d5f9fcdc4",
-"3bf1cf1cece944d3"
+"3bf1cf1cece944d3",
+"b499c8964d776250",
+"3a9ef857a5744deb",
+"e4188c6fcd4eb7a0"
 ],
 "imzalar": [
-[
-"ceken",
-"dikkat",
-"iyi",
-"kitap",
-"okuyan",
-"siir",
-"siyasetciden"
-],
-[
-"100",
-"bolu",
-"kara",
-"kaza",
-"yarali",
-"yolunda",
-"zincirleme"
-],
-[
-"girdi",
-"hirsiz",
-"kate",
-"malikanesine",
-"middleton",
-"prens",
-"william"
-],
 [
 "aston",
 "avrupa",
@@ -8854,6 +8827,33 @@
 "sarikaya",
 "taraftar",
 "yasayacak"
+],
+[
+"bursa",
+"daima",
+"farkindalik",
+"konseri",
+"muzigi",
+"tarafindan",
+"toplulugu",
+"turk"
+],
+[
+"ceza",
+"dan",
+"fenerbahce",
+"geldi",
+"uefa"
+],
+[
+"agirlayacak",
+"erciyes",
+"fsk",
+"goztepe",
+"kupasi",
+"nda",
+"turkiye",
+"ziraat"
 ]
 ],
 "son_tarih": {
@@ -8861,10 +8861,10 @@
 "Sonsöz (Ankara)": "2026-12-02T08:49:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T19:02:30+00:00",
-"Sözcü Son Dakika": "2026-12-02T07:49:24+00:00",
-"Yeni Şafak Yerel": "2026-12-02T11:49:31+00:00",
+"Sözcü Son Dakika": "2026-12-02T11:48:39+00:00",
+"Yeni Şafak Yerel": "2026-12-02T11:50:49+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-02T10:45:58+00:00",
+"Olay (Bursa)": "2026-12-02T11:43:53+00:00",
 "@islamasalya": "2026-12-02T10:57:05+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
 "İstanbul Gazetesi": "2026-12-02T06:47:00+00:00",
