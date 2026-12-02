@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6319908923d38bc1",
-"9cae298010606014",
-"e9f8ee39a896bd03",
 "30546f973495912b",
 "ec081133cb0b0060",
 "3650ab6f77a8e44d",
@@ -2999,51 +2996,12 @@
 "ededfdcfdb342ae3",
 "1d67d7a773de1709",
 "0465b63a4e6df26c",
-"34699991dc2ac60e"
+"34699991dc2ac60e",
+"db5439b0b0a2ac91",
+"6d01b9af5f2695b5",
+"d7c1b8611ae18bed"
 ],
 "imzalar": [
-[
-"besinci",
-"dusen",
-"evlenmislerdi",
-"kadinin",
-"kattan",
-"olumu",
-"once",
-"supheli"
-],
-[
-"aldigi",
-"annesi",
-"aye",
-"babanin",
-"babasi",
-"gazzeli",
-"gozyaslari",
-"hafiz",
-"hocasi",
-"icazet",
-"icinde",
-"israil",
-"kaleme",
-"kizi",
-"masri",
-"mektubu",
-"okudu",
-"saldirilarinda",
-"sehit",
-"siyonist",
-"toreninde",
-"ziyad"
-],
-[
-"almadi",
-"antrenmanda",
-"besiktas",
-"sakatlik",
-"soku",
-"yer"
-],
 [
 "anlar",
 "engelli",
@@ -8848,20 +8806,46 @@
 "ucreti",
 "verme",
 "yansidi"
+],
+[
+"aciklamasi",
+"asgari",
+"bakan",
+"dan",
+"isikhan",
+"ucret"
+],
+[
+"bahcelievler",
+"coktu",
+"duvari",
+"ilkokulun",
+"istinat"
+],
+[
+"ali",
+"atandi",
+"hayati",
+"haydar",
+"nin",
+"parti",
+"yazici",
+"yerine",
+"yildiz"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T14:35:00+00:00",
+"Haber Global": "2026-12-02T16:45:00+00:00",
 "Sonsöz (Ankara)": "2026-12-02T12:48:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
-"Sözcü Son Dakika": "2026-12-02T16:46:31+00:00",
+"Sözcü Son Dakika": "2026-12-02T16:50:40+00:00",
 "Yeni Şafak Yerel": "2026-12-02T15:50:13+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T14:49:44+00:00",
 "@islamasalya": "2026-12-02T16:20:21+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
-"İstanbul Gazetesi": "2026-12-02T06:47:00+00:00",
+"İstanbul Gazetesi": "2026-12-02T16:46:00+00:00",
 "Kandilli Rasathanesi": "2026-12-02T16:42:17+00:00"
 }
 }
