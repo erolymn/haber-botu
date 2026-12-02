@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"785e61cf7ccf879a",
-"cb44df0682e9677f",
-"d65785cbd2904f99",
 "64c2872d0d787ae5",
 "0107824b80bd95af",
 "36db7cd1265e63a3",
@@ -2999,36 +2996,12 @@
 "ac42225a22865059",
 "509683cbd37637f1",
 "0f419b001a97febd",
-"4c98ae6bc868dfe8"
+"4c98ae6bc868dfe8",
+"734e839ae251ddf5",
+"393bf312b1a3bf28",
+"57537545f107f4b1"
 ],
 "imzalar": [
-[
-"aramayla",
-"baglandi",
-"bakan",
-"goruntulu",
-"izmir",
-"kasim",
-"kiz",
-"lisesi",
-"mesaji",
-"ogretmenlerine",
-"tekin"
-],
-[
-"aciklama",
-"askeri",
-"den",
-"dustu",
-"eskisehir",
-"helikopter",
-"ilk",
-"msb"
-],
-[
-"asker",
-"sehit"
-],
 [
 "basladilar",
 "cizgili",
@@ -8871,15 +8844,54 @@
 "milyar",
 "serveti",
 "warren"
+],
+[
+"aym",
+"den",
+"edildi",
+"finansman",
+"hukum",
+"iki",
+"iptal",
+"karar",
+"kritik",
+"sirketleri",
+"tasarruf"
+],
+[
+"aziz",
+"biri",
+"fenerbahce",
+"formasi",
+"forvet",
+"gecti",
+"giyecek",
+"golcusunden",
+"harekete",
+"iki",
+"lig",
+"super",
+"transferi",
+"yildirim"
+],
+[
+"araca",
+"carpti",
+"halindeki",
+"kayan",
+"otomobil",
+"park",
+"sariyer",
+"yarali"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T03:28:00+00:00",
+"Haber Global": "2026-12-02T04:45:00+00:00",
 "Sonsöz (Ankara)": "2026-12-02T03:46:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T19:02:30+00:00",
-"Sözcü Son Dakika": "2026-12-02T03:45:29+00:00",
-"Yeni Şafak Yerel": "2026-12-02T01:00:00+00:00",
+"Sözcü Son Dakika": "2026-12-02T04:39:52+00:00",
+"Yeni Şafak Yerel": "2026-12-02T04:49:17+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T02:15:16+00:00",
 "@islamasalya": "2026-12-01T17:04:23+00:00",
