@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"30546f973495912b",
-"ec081133cb0b0060",
-"3650ab6f77a8e44d",
 "d587010ff2cff35e",
 "d8a89c03cf2871ae",
 "9b6878b141299a63",
@@ -2999,40 +2996,12 @@
 "34699991dc2ac60e",
 "db5439b0b0a2ac91",
 "6d01b9af5f2695b5",
-"d7c1b8611ae18bed"
+"d7c1b8611ae18bed",
+"5ae3c704c007b7f4",
+"14d5471bfe89bdc8",
+"2abdd093ced36c83"
 ],
 "imzalar": [
-[
-"anlar",
-"engelli",
-"kamerada",
-"sandalyeyle",
-"sattigi",
-"sokak",
-"tekerlekli",
-"torbaci",
-"uyusturucu",
-"yakalandi",
-"zulasiyla"
-],
-[
-"adaylarina",
-"basvuruyu",
-"bursa",
-"kacirmayin",
-"olacak",
-"ucretsiz",
-"universite"
-],
-[
-"bassavci",
-"iki",
-"listede",
-"secildi",
-"uye",
-"yargitay",
-"yeni"
-],
 [
 "ayari",
 "bizimle",
@@ -8832,18 +8801,54 @@
 "yazici",
 "yerine",
 "yildiz"
+],
+[
+"anlatmaya",
+"bazen",
+"bile",
+"eksik",
+"firtinalari",
+"insanin",
+"kalacak",
+"kelimeler",
+"kopan",
+"soylesem",
+"vallahi",
+"yetmiyor",
+"yureginde"
+],
+[
+"acildi",
+"dosyasi",
+"kayip",
+"konya",
+"yeniden",
+"yillik"
+],
+[
+"cemberinde",
+"ekibine",
+"guven",
+"guveniyor",
+"imamoglu",
+"nun",
+"ozel",
+"ozgur",
+"parti",
+"tutuklu",
+"yonetimi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-02T16:45:00+00:00",
-"Sonsöz (Ankara)": "2026-12-02T12:48:00+00:00",
+"Sonsöz (Ankara)": "2026-12-02T17:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
 "Sözcü Son Dakika": "2026-12-02T16:50:40+00:00",
-"Yeni Şafak Yerel": "2026-12-02T15:50:13+00:00",
+"Yeni Şafak Yerel": "2026-12-02T17:47:33+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T14:49:44+00:00",
-"@islamasalya": "2026-12-02T16:20:21+00:00",
+"@islamasalya": "2026-12-02T17:09:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
 "İstanbul Gazetesi": "2026-12-02T16:46:00+00:00",
 "Kandilli Rasathanesi": "2026-12-02T16:42:17+00:00"
