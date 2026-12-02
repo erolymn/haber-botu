@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d587010ff2cff35e",
-"d8a89c03cf2871ae",
-"9b6878b141299a63",
 "11c8653c91dfd84e",
 "1859c20ca0373e0c",
 "9f0a6ddee9486815",
@@ -2999,46 +2996,12 @@
 "d7c1b8611ae18bed",
 "5ae3c704c007b7f4",
 "14d5471bfe89bdc8",
-"2abdd093ced36c83"
+"2abdd093ced36c83",
+"75874b90bf3a8a22",
+"b178537e277b8595",
+"d0315d2146bcae87"
 ],
 "imzalar": [
-[
-"ayari",
-"bizimle",
-"bozuk",
-"diyen",
-"elleme",
-"gecmedi",
-"iletisime",
-"ilk",
-"kez",
-"konustu",
-"musteri",
-"oto",
-"sahibi",
-"servisin",
-"sisli"
-],
-[
-"bulusacak",
-"dahil",
-"geliyor",
-"iller",
-"iste",
-"izmir",
-"yht"
-],
-[
-"ayrimcilikla",
-"dan",
-"fethi",
-"kadina",
-"mesaji",
-"mucadele",
-"siddet",
-"yasar",
-"yonelik"
-],
 [
 "ask",
 "aydin",
@@ -8837,6 +8800,35 @@
 "parti",
 "tutuklu",
 "yonetimi"
+],
+[
+"2128197780393136396",
+"com",
+"https",
+"isra",
+"rzhd",
+"status",
+"tq2pq3lzmw2aca"
+],
+[
+"aldi",
+"altina",
+"ekipler",
+"etkisi",
+"kar",
+"tekirdag",
+"teyakkuzda",
+"yagisi"
+],
+[
+"akilalmaz",
+"alip",
+"kactilar",
+"ton",
+"tuzak",
+"ureticisine",
+"urunu",
+"zeytin"
 ]
 ],
 "son_tarih": {
@@ -8845,12 +8837,12 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
 "Sözcü Son Dakika": "2026-12-02T16:50:40+00:00",
-"Yeni Şafak Yerel": "2026-12-02T17:47:33+00:00",
+"Yeni Şafak Yerel": "2026-12-02T18:51:10+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T14:49:44+00:00",
-"@islamasalya": "2026-12-02T17:09:54+00:00",
+"@islamasalya": "2026-12-02T18:41:21+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
-"İstanbul Gazetesi": "2026-12-02T16:46:00+00:00",
+"İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
 "Kandilli Rasathanesi": "2026-12-02T16:42:17+00:00"
 }
 }
