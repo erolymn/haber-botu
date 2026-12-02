@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d5023e52248f100b",
-"9c694e8064201dd0",
-"80b10eebfae9bc71",
 "2afbe6e03b5d7522",
 "bfd6ed1c87af9093",
 "6b5c3bd9e458846b",
@@ -2999,42 +2996,12 @@
 "3bf1cf1cece944d3",
 "b499c8964d776250",
 "3a9ef857a5744deb",
-"e4188c6fcd4eb7a0"
+"e4188c6fcd4eb7a0",
+"9ce5b5b662d81347",
+"971e9f234094e292",
+"9314876f2642d06d"
 ],
 "imzalar": [
-[
-"aston",
-"avrupa",
-"buldu",
-"cildirttilar",
-"emery",
-"galatasaray",
-"galibiyeti",
-"genis",
-"villa",
-"yanki"
-],
-[
-"asamasindaki",
-"bosanma",
-"direndi",
-"esini",
-"oldurdu",
-"polise",
-"saat"
-],
-[
-"arda",
-"farkli",
-"galibiyetinde",
-"guler",
-"madrid",
-"mest",
-"real",
-"sahanin",
-"yildizi",
-"yine"
-],
 [
 "asildi",
 "baba",
@@ -8854,18 +8821,45 @@
 "nda",
 "turkiye",
 "ziraat"
+],
+[
+"518",
+"acil",
+"calisani",
+"denizli",
+"hizmet",
+"istasyonunda",
+"saglik",
+"veriyor"
+],
+[
+"bartin",
+"donemeyen",
+"kapatti",
+"lng",
+"tankeri",
+"trafige",
+"viraji",
+"yolu"
+],
+[
+"billah",
+"havle",
+"illa",
+"kuvvete",
+"vela"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-02T06:45:00+00:00",
-"Sonsöz (Ankara)": "2026-12-02T08:49:00+00:00",
+"Sonsöz (Ankara)": "2026-12-02T12:48:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T19:02:30+00:00",
 "Sözcü Son Dakika": "2026-12-02T11:48:39+00:00",
-"Yeni Şafak Yerel": "2026-12-02T11:50:49+00:00",
+"Yeni Şafak Yerel": "2026-12-02T12:47:37+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T11:43:53+00:00",
-"@islamasalya": "2026-12-02T10:57:05+00:00",
+"@islamasalya": "2026-12-02T12:49:19+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
 "İstanbul Gazetesi": "2026-12-02T06:47:00+00:00",
 "Kandilli Rasathanesi": "2026-11-30T17:53:07+00:00"
