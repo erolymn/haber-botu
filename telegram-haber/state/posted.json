@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"11c8653c91dfd84e",
-"1859c20ca0373e0c",
-"9f0a6ddee9486815",
 "752aac9db5956f6c",
 "c6d89190e3b578cc",
 "1b3e3975b34b7b49",
@@ -2999,42 +2996,12 @@
 "2abdd093ced36c83",
 "75874b90bf3a8a22",
 "b178537e277b8595",
-"d0315d2146bcae87"
+"d0315d2146bcae87",
+"ba2d2ff97ef3b203",
+"11232bb8ea198769",
+"4e77d231350c09bd"
 ],
 "imzalar": [
-[
-"ask",
-"aydin",
-"emre",
-"esinden",
-"gozlerden",
-"pozu",
-"uzak",
-"yasiyorlardi",
-"yillik"
-],
-[
-"aksamalar",
-"fransa",
-"grev",
-"londra",
-"nedeniyle",
-"paris",
-"seferlerinde",
-"tren",
-"yasandi"
-],
-[
-"kapatildi",
-"kasim",
-"lahdi",
-"muzesi",
-"nde",
-"ortuyle",
-"polyksena",
-"siyah",
-"troya"
-],
 [
 "den",
 "gelisme",
@@ -8829,6 +8796,38 @@
 "ureticisine",
 "urunu",
 "zeytin"
+],
+[
+"hesabimi",
+"kapattilar",
+"kez"
+],
+[
+"calismalari",
+"ertelendi",
+"gemide",
+"kaldi",
+"karaya",
+"kilyos",
+"kurtarma",
+"mahsur",
+"murettebat",
+"oturan",
+"yarina"
+],
+[
+"aciklama",
+"den",
+"geldi",
+"gemide",
+"gul",
+"kaldi",
+"karaya",
+"mahsur",
+"oturan",
+"personel",
+"sariyer",
+"vali"
 ]
 ],
 "son_tarih": {
@@ -8836,11 +8835,11 @@
 "Sonsöz (Ankara)": "2026-12-02T17:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
-"Sözcü Son Dakika": "2026-12-02T16:50:40+00:00",
-"Yeni Şafak Yerel": "2026-12-02T18:51:10+00:00",
+"Sözcü Son Dakika": "2026-12-02T19:51:25+00:00",
+"Yeni Şafak Yerel": "2026-12-02T19:38:20+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T14:49:44+00:00",
-"@islamasalya": "2026-12-02T18:41:21+00:00",
+"@islamasalya": "2026-12-02T19:02:22+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
 "İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
 "Kandilli Rasathanesi": "2026-12-02T16:42:17+00:00"
