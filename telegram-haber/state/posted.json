@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"0c7492fd573e571c",
-"51faca6c77857422",
-"ccb200c2149dae54",
 "fdc92958c8899be3",
 "a92f0cfcdc5db258",
 "334d519dfea7ff14",
@@ -2999,40 +2996,12 @@
 "b294674bf719e5a2",
 "7285852756aa5c77",
 "d103733c12299e14",
-"b4c8e4c6d229f529"
+"b4c8e4c6d229f529",
+"5a067f63d916b4d3",
+"537d0ca74ca95686",
+"08e107cec82a3dff"
 ],
 "imzalar": [
-[
-"ambulansiyla",
-"darende",
-"edildi",
-"geciren",
-"hasta",
-"hava",
-"kalp",
-"krizi",
-"malatya",
-"sevk"
-],
-[
-"100",
-"agri",
-"etkinliklerle",
-"nin",
-"olusunun",
-"taclaniyor",
-"yili"
-],
-[
-"1379",
-"avrupa",
-"gunluk",
-"havalimani",
-"istanbul",
-"nin",
-"ucusla",
-"yogun"
-],
 [
 "baloya",
 "damga",
@@ -8829,17 +8798,51 @@
 "geri",
 "inanilmaz",
 "londra"
+],
+[
+"bakin",
+"bursa",
+"dan",
+"kacan",
+"nasil",
+"supheliler",
+"ton",
+"yakalandi",
+"zeytinle"
+],
+[
+"istanbul",
+"korkutan",
+"manzara"
+],
+[
+"abdullah",
+"acil",
+"aksu",
+"aslan",
+"baskan",
+"bekleniyor",
+"buyuk",
+"cagri",
+"dan",
+"facia",
+"ibb",
+"istanbul",
+"nda",
+"nuri",
+"otogari",
+"vekili"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T20:42:00+00:00",
+"Haber Global": "2026-12-02T21:45:00+00:00",
 "Sonsöz (Ankara)": "2026-12-02T21:47:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
 "Sözcü Son Dakika": "2026-12-02T21:50:37+00:00",
-"Yeni Şafak Yerel": "2026-12-02T20:46:30+00:00",
+"Yeni Şafak Yerel": "2026-12-02T21:45:42+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-02T14:49:44+00:00",
+"Olay (Bursa)": "2026-12-02T21:10:14+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
 "İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
