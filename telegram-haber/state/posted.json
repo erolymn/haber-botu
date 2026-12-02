@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d77d67f78717d4f5",
-"8b8f85648b5a1919",
-"fab62d8c626fae5a",
 "635b4d897403ac25",
 "ec4c61417934a8d5",
 "b6a95a64abbe3790",
@@ -2999,30 +2996,12 @@
 "b5bff0f8763099a9",
 "f0ae127302f8b3f0",
 "3b4e9c670862926a",
-"a308429bdb36f143"
+"a308429bdb36f143",
+"d84ac5503393feff",
+"acbe8ff31638cd74",
+"ac42225a22865059"
 ],
 "imzalar": [
-[
-"deki",
-"gorevlerinden",
-"hayati",
-"istifa",
-"parti",
-"yazici"
-],
-[
-"bugun",
-"gazze"
-],
-[
-"askeri",
-"eskisehir",
-"helikopter",
-"kaza",
-"kirima",
-"msb",
-"ugradi"
-],
 [
 "asmaya",
 "boyun",
@@ -8862,17 +8841,46 @@
 "hakimiyetinden",
 "otomobil",
 "sariyer"
+],
+[
+"edildi",
+"evi",
+"heyelan",
+"kandira",
+"kisi",
+"tahliye",
+"vurdu"
+],
+[
+"ankara",
+"baskent",
+"basladi",
+"kar",
+"yagisi"
+],
+[
+"adi",
+"bursa",
+"dev",
+"gordu",
+"goremedi",
+"halini",
+"insaatini",
+"istedi",
+"nin",
+"projesinde",
+"yasatilmali"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T01:35:00+00:00",
+"Haber Global": "2026-12-02T02:14:00+00:00",
 "Sonsöz (Ankara)": "2026-12-02T00:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-01T19:02:30+00:00",
-"Sözcü Son Dakika": "2026-12-02T01:04:34+00:00",
+"Sözcü Son Dakika": "2026-12-02T02:06:09+00:00",
 "Yeni Şafak Yerel": "2026-12-02T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-01T23:45:52+00:00",
+"Olay (Bursa)": "2026-12-02T02:15:16+00:00",
 "@islamasalya": "2026-12-01T17:04:23+00:00",
 "Yeni Asır (İzmir)": "2026-12-01T22:28:31+00:00",
 "İstanbul Gazetesi": "2026-12-01T20:40:00+00:00",
