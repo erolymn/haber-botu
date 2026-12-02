@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"752aac9db5956f6c",
-"c6d89190e3b578cc",
-"1b3e3975b34b7b49",
 "e01765a6f3f9a722",
 "754de9d8b8f5b57c",
 "ce0f10eaed5f3cbb",
@@ -2999,40 +2996,12 @@
 "d0315d2146bcae87",
 "ba2d2ff97ef3b203",
 "11232bb8ea198769",
-"4e77d231350c09bd"
+"4e77d231350c09bd",
+"ea68dcee98a6c134",
+"a49f9bfdc0ef32a2",
+"b294674bf719e5a2"
 ],
 "imzalar": [
-[
-"den",
-"gelisme",
-"kahramanmaras",
-"meb",
-"okul",
-"saldirisinda",
-"taki",
-"talep",
-"yeni"
-],
-[
-"direktor",
-"firtinasi",
-"gecen",
-"ligi",
-"nde",
-"sampiyonlar",
-"sezon",
-"tarihe",
-"teknik",
-"turk"
-],
-[
-"ankara",
-"askerin",
-"eskisehir",
-"getirildi",
-"naaslari",
-"sehit"
-],
 [
 "bursa",
 "hamile",
@@ -8828,15 +8797,45 @@
 "personel",
 "sariyer",
 "vali"
+],
+[
+"baskan",
+"istifa",
+"kurulu",
+"sivasspor",
+"yonetim"
+],
+[
+"buyuyor",
+"tehlikesi",
+"yapay",
+"zek"
+],
+[
+"aglarina",
+"arda",
+"basina",
+"birakti",
+"caresiz",
+"frikik",
+"gecti",
+"golu",
+"gonderdigi",
+"guler",
+"kaleciyi",
+"real",
+"sociedad",
+"topun",
+"video"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T16:45:00+00:00",
-"Sonsöz (Ankara)": "2026-12-02T17:42:00+00:00",
+"Haber Global": "2026-12-02T20:42:00+00:00",
+"Sonsöz (Ankara)": "2026-12-02T20:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
 "Sözcü Son Dakika": "2026-12-02T19:51:25+00:00",
-"Yeni Şafak Yerel": "2026-12-02T19:38:20+00:00",
+"Yeni Şafak Yerel": "2026-12-02T20:46:30+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T14:49:44+00:00",
 "@islamasalya": "2026-12-02T19:02:22+00:00",
