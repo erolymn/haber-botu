@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"5cc62f77bf33592a",
-"6aa563ccc1b968a9",
-"88a288b9e5251921",
 "dddb4c4566e87469",
 "ff5b6330655590ed",
 "6dc74e02eb58aa20",
@@ -2999,39 +2996,12 @@
 "d63c361210848079",
 "a5bac4e78817cbca",
 "d34d6c403f5b7ddd",
-"9f090a04878b211a"
+"9f090a04878b211a",
+"c8efe93c2867ebcc",
+"4fa78855786bfbbd",
+"9bb3d0a0f5297014"
 ],
 "imzalar": [
-[
-"agila",
-"araniyor",
-"girmesiyle",
-"gundur",
-"kaybolan",
-"keci",
-"kurtlarin",
-"mut"
-],
-[
-"2026",
-"aktuel",
-"aralik",
-"kasim",
-"katalogu",
-"market",
-"sok",
-"urunler"
-],
-[
-"adam",
-"arabaya",
-"boyle",
-"dove",
-"gobeginde",
-"istanbul",
-"kacirdilar",
-"soktular"
-],
 [
 "cgd",
 "den",
@@ -8763,6 +8733,35 @@
 "sinirinda",
 "turkiye",
 "yillik"
+],
+[
+"borclari",
+"gecti",
+"gss",
+"meclis",
+"siliniyor",
+"ten"
+],
+[
+"liderini",
+"mit",
+"organize",
+"orgutu",
+"suc",
+"suriye",
+"yakaladi"
+],
+[
+"avcilik",
+"disi",
+"ekiplere",
+"giden",
+"ihbarina",
+"iki",
+"personel",
+"saldiri",
+"yaralandi",
+"yasa"
 ]
 ],
 "son_tarih": {
@@ -8770,10 +8769,10 @@
 "Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T17:39:06+00:00",
-"Sözcü Son Dakika": "2026-12-03T18:52:54+00:00",
-"Yeni Şafak Yerel": "2026-12-03T18:51:23+00:00",
+"Sözcü Son Dakika": "2026-12-03T19:46:41+00:00",
+"Yeni Şafak Yerel": "2026-12-03T19:48:05+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T14:53:21+00:00",
+"Olay (Bursa)": "2026-12-03T19:26:12+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T17:39:11+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
