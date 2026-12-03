@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ec0bf640d5598973",
-"1846ad1206971050",
-"25607333960145f0",
 "ef1a97c842befdb2",
 "9e53668114893fa0",
 "10c639b96c8efbed",
@@ -2999,35 +2996,12 @@
 "1478ab844ec9fa27",
 "6ccd090318cccd04",
 "0b5739d005f8654a",
-"55de2873cc6bddf6"
+"55de2873cc6bddf6",
+"7cd40d9cdeae3f9c",
+"8ee0c3413de0ef96",
+"1a1b7d8f65cd4e14"
 ],
 "imzalar": [
-[
-"bursa",
-"carpisti",
-"donusu",
-"feci",
-"kamyonetle",
-"kaza",
-"yaparken"
-],
-[
-"altinin",
-"fiyati",
-"geriledi",
-"kilogram",
-"liraya",
-"milyon"
-],
-[
-"belli",
-"istanbul",
-"kiralik",
-"konutlar",
-"sosyal",
-"tarihi",
-"teslimat"
-],
 [
 "avrupa",
 "benek",
@@ -8774,19 +8748,51 @@
 "nin",
 "resmi",
 "savci"
+],
+[
+"borsasi",
+"gunu",
+"kapatti",
+"karisik",
+"new",
+"seyirle",
+"york"
+],
+[
+"alkol",
+"buyuyor",
+"cikti",
+"hakaret",
+"iddiasi",
+"mesajlari",
+"okulda",
+"once",
+"ortaya",
+"para",
+"simdi",
+"skandal",
+"whatsapp",
+"yeni"
+],
+[
+"117",
+"alacak",
+"personel",
+"sekiz",
+"universite"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-03T21:35:00+00:00",
+"Haber Global": "2026-12-03T22:19:00+00:00",
 "Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T17:39:06+00:00",
-"Sözcü Son Dakika": "2026-12-03T21:41:50+00:00",
+"Sözcü Son Dakika": "2026-12-03T22:48:23+00:00",
 "Yeni Şafak Yerel": "2026-12-03T21:52:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T19:26:12+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
-"Yeni Asır (İzmir)": "2026-12-03T17:39:11+00:00",
+"Yeni Asır (İzmir)": "2026-12-03T22:38:01+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
 "Kandilli Rasathanesi": "2026-12-03T12:07:29+00:00"
 }
