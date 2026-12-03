@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ff4297760d1afb7e",
-"dc7493a7d2fe000b",
-"70af5ba9ca6b921f",
 "ec0bf640d5598973",
 "1846ad1206971050",
 "25607333960145f0",
@@ -2999,37 +2996,12 @@
 "9bb3d0a0f5297014",
 "6b18bb7cc00d5326",
 "37b0c20d29ce48ef",
-"1478ab844ec9fa27"
+"1478ab844ec9fa27",
+"6ccd090318cccd04",
+"0b5739d005f8654a",
+"55de2873cc6bddf6"
 ],
 "imzalar": [
-[
-"bahceli",
-"devlet",
-"kemal",
-"kilicdaroglu",
-"ndan",
-"ziyaret"
-],
-[
-"ediyorlar",
-"hidayet",
-"milyonu",
-"temsil",
-"turkoglu"
-],
-[
-"acikladi",
-"bakan",
-"bayraktar",
-"bissau",
-"deniz",
-"gine",
-"iki",
-"ilk",
-"kez",
-"ortakligimiz",
-"sahasinda"
-],
 [
 "bursa",
 "carpisti",
@@ -8768,15 +8740,49 @@
 "lider",
 "sag",
 "yakalandi"
+],
+[
+"deniz",
+"gordu",
+"hortum",
+"karaya",
+"olusan",
+"ulasti",
+"yerleri",
+"zarar"
+],
+[
+"acikladi",
+"alti",
+"altin",
+"bakan",
+"bayraktar",
+"nin",
+"rezervini",
+"turkiye",
+"yer"
+],
+[
+"101",
+"adayina",
+"atama",
+"gazete",
+"hakim",
+"hsk",
+"iliskin",
+"karari",
+"nin",
+"resmi",
+"savci"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-03T20:46:00+00:00",
+"Haber Global": "2026-12-03T21:35:00+00:00",
 "Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T17:39:06+00:00",
-"Sözcü Son Dakika": "2026-12-03T20:52:32+00:00",
-"Yeni Şafak Yerel": "2026-12-03T20:44:09+00:00",
+"Sözcü Son Dakika": "2026-12-03T21:41:50+00:00",
+"Yeni Şafak Yerel": "2026-12-03T21:52:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T19:26:12+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
