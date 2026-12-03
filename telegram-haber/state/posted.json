@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"dddb4c4566e87469",
-"ff5b6330655590ed",
-"6dc74e02eb58aa20",
 "ff4297760d1afb7e",
 "dc7493a7d2fe000b",
 "70af5ba9ca6b921f",
@@ -2999,32 +2996,12 @@
 "9f090a04878b211a",
 "c8efe93c2867ebcc",
 "4fa78855786bfbbd",
-"9bb3d0a0f5297014"
+"9bb3d0a0f5297014",
+"6b18bb7cc00d5326",
+"37b0c20d29ce48ef",
+"1478ab844ec9fa27"
 ],
 "imzalar": [
-[
-"cgd",
-"den",
-"odul",
-"olay"
-],
-[
-"akgul",
-"bagimlilikla",
-"cikti",
-"kayaalp",
-"mucadele",
-"riza",
-"sahaya",
-"taha"
-],
-[
-"alinamiyordu",
-"dere",
-"gundur",
-"iki",
-"kenarinda"
-],
 [
 "bahceli",
 "devlet",
@@ -8762,15 +8739,44 @@
 "saldiri",
 "yaralandi",
 "yasa"
+],
+[
+"alevler",
+"balkonu",
+"buydu",
+"dediler",
+"dokuldu",
+"mahalle",
+"olacagi",
+"sardi",
+"sokaga",
+"sonunda"
+],
+[
+"cami",
+"ispanya",
+"kentinde",
+"kundaklandi",
+"nin",
+"zaragoza"
+],
+[
+"devrik",
+"esad",
+"fransa",
+"kolu",
+"lider",
+"sag",
+"yakalandi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-03T17:41:00+00:00",
+"Haber Global": "2026-12-03T20:46:00+00:00",
 "Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T17:39:06+00:00",
-"Sözcü Son Dakika": "2026-12-03T19:46:41+00:00",
-"Yeni Şafak Yerel": "2026-12-03T19:48:05+00:00",
+"Sözcü Son Dakika": "2026-12-03T20:52:32+00:00",
+"Yeni Şafak Yerel": "2026-12-03T20:44:09+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T19:26:12+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
