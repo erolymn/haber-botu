@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"f7545378c2f0ebec",
-"f1b30b0cdc2b4ee3",
-"fa694f51ec1436ac",
 "05c00d5eea3ccf19",
 "dab8bfa273c0944d",
 "c9df1a2227e05ff4",
@@ -2999,32 +2996,12 @@
 "1a1b7d8f65cd4e14",
 "037040daec4d3f61",
 "8b664f4d1f13f50a",
-"0ba90a62ab942633"
+"0ba90a62ab942633",
+"258cdf2fbd22071e",
+"db5ad395d536d1b2",
+"2b2254ecc2bdd738"
 ],
 "imzalar": [
-[
-"altin",
-"dususle",
-"gunu",
-"kapatti"
-],
-[
-"beer",
-"besiktas",
-"canli",
-"hapoel",
-"yayin"
-],
-[
-"beklenen",
-"dakikalar",
-"durum",
-"fon",
-"kaldi",
-"merakla",
-"sorusturmasinda",
-"toplantiya"
-],
 [
 "belli",
 "borsa",
@@ -8780,14 +8757,43 @@
 "seker",
 "selek",
 "spikerleri"
+],
+[
+"aciklama",
+"den",
+"mesaji",
+"msb",
+"suriye",
+"taziye",
+"turkiye"
+],
+[
+"406",
+"alacak",
+"baraji",
+"bazi",
+"dkmp",
+"kadrolarda",
+"kpss",
+"personel"
+],
+[
+"den",
+"finansal",
+"ilgili",
+"raporlama",
+"sec",
+"uyarisi",
+"yapay",
+"zeka"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-03T22:19:00+00:00",
-"Sonsöz (Ankara)": "2026-12-03T22:01:00+00:00",
+"Haber Global": "2026-12-03T23:42:00+00:00",
+"Sonsöz (Ankara)": "2026-12-03T23:04:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T22:04:05+00:00",
-"Sözcü Son Dakika": "2026-12-03T22:48:23+00:00",
+"Sözcü Son Dakika": "2026-12-03T23:16:23+00:00",
 "Yeni Şafak Yerel": "2026-12-03T21:52:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T21:23:02+00:00",
