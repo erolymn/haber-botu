@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b187ab4ff7195db0",
-"3155a4c454b9b24e",
-"eb1c116d974ba007",
 "e9de0d2e2dcdfca8",
 "839b6bd2e49cc833",
 "08a0fc12f4a7863b",
@@ -2999,41 +2996,12 @@
 "ae4f33f5ffa207e5",
 "cf8c617b122adacd",
 "97a7eea9fed14b89",
-"e65b641ffd04b0be"
+"e65b641ffd04b0be",
+"b704dc84bde25052",
+"bb0dfa608cfe2a8a",
+"66474c443f80dccd"
 ],
 "imzalar": [
-[
-"2027",
-"asamali",
-"asgari",
-"bin",
-"gundemde",
-"iki",
-"senaryosu",
-"ucrette",
-"zam"
-],
-[
-"aksam",
-"cikisi",
-"istanbul",
-"mesaisi",
-"okul",
-"trafiginde",
-"ulasti",
-"yogunlugu",
-"yogunluk",
-"yuzde"
-],
-[
-"farkli",
-"fenerbahce",
-"hezimete",
-"maglup",
-"shakhtar",
-"u19",
-"ugradi"
-],
 [
 "bulgaristan",
 "cska",
@@ -8818,14 +8786,44 @@
 "tankeri",
 "yasamini",
 "yitirdi"
+],
+[
+"anlasmazligi",
+"bagdat",
+"donustu",
+"duellosuna",
+"erbil",
+"gerilim",
+"hattinda",
+"petrol",
+"soz"
+],
+[
+"cankaya",
+"ekipler",
+"kar",
+"mahallede",
+"mesaisi",
+"sahada",
+"suruyor"
+],
+[
+"arsenal",
+"gecenin",
+"kaybetti",
+"lider",
+"lig",
+"maclari",
+"premier",
+"puan"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-02T23:40:00+00:00",
-"Sonsöz (Ankara)": "2026-12-02T23:17:00+00:00",
+"Haber Global": "2026-12-03T00:34:00+00:00",
+"Sonsöz (Ankara)": "2026-12-03T00:34:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
-"Sözcü Son Dakika": "2026-12-02T23:33:55+00:00",
+"Sözcü Son Dakika": "2026-12-03T00:11:14+00:00",
 "Yeni Şafak Yerel": "2026-12-02T21:45:42+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T21:10:14+00:00",
