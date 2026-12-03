@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ec44551efbd6dea2",
-"d5f9235faa9bc82d",
-"5803879cbdfb3cb3",
 "ad606592ba50d4d7",
 "81e699528b005e6d",
 "d8e6473ffc4ad26b",
@@ -2999,36 +2996,12 @@
 "0b06ac3779cab78e",
 "dc9e4ac7ce22cb4a",
 "38ab7191c8791469",
-"90ea41a67c62dda4"
+"90ea41a67c62dda4",
+"1d5344f72cbcbe61",
+"2469e4db9e26ce50",
+"46b506c14815a7ec"
 ],
 "imzalar": [
-[
-"arda",
-"belozoglu",
-"emre",
-"gectigi",
-"macta",
-"tarihe",
-"turan",
-"yikti"
-],
-[
-"beykoz",
-"gozalti",
-"katli",
-"operasyonu",
-"uyusturucu",
-"villaya"
-],
-[
-"1password",
-"bilgileri",
-"ele",
-"gecirildi",
-"hesap",
-"saldiri",
-"siber"
-],
 [
 "hayatini",
 "kaybetti",
@@ -8759,6 +8732,33 @@
 "ulasacak",
 "wmo",
 "zirveye"
+],
+[
+"galatasaray",
+"galibiyet",
+"istiyor",
+"karsisinda",
+"rizespor",
+"serisini",
+"surdurmek"
+],
+[
+"bakan",
+"degerlendirmesi",
+"enflasyon",
+"simsek",
+"ten"
+],
+[
+"cikmadilar",
+"dev",
+"dustu",
+"geride",
+"hucuma",
+"kulup",
+"kume",
+"olmalarina",
+"ragmen"
 ]
 ],
 "son_tarih": {
@@ -8766,13 +8766,13 @@
 "Sonsöz (Ankara)": "2026-12-03T07:41:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
-"Sözcü Son Dakika": "2026-12-03T07:50:54+00:00",
+"Sözcü Son Dakika": "2026-12-03T08:51:31+00:00",
 "Yeni Şafak Yerel": "2026-12-03T07:53:13+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T07:53:13+00:00",
+"Olay (Bursa)": "2026-12-03T08:50:31+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T03:50:23+00:00",
-"İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
+"İstanbul Gazetesi": "2026-12-03T08:46:00+00:00",
 "Kandilli Rasathanesi": "2026-12-02T23:02:30+00:00"
 }
 }
