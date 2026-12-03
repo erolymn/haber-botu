@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"511aba2cd32557d2",
-"8c7f565485d2b6c7",
-"d2a12370aaba9b46",
 "ec44551efbd6dea2",
 "d5f9235faa9bc82d",
 "5803879cbdfb3cb3",
@@ -2999,34 +2996,12 @@
 "0a2ead5e778305ad",
 "b09a3af7e2e02e7b",
 "a43df8cea05cd9dd",
-"0b06ac3779cab78e"
+"0b06ac3779cab78e",
+"dc9e4ac7ce22cb4a",
+"38ab7191c8791469",
+"90ea41a67c62dda4"
 ],
 "imzalar": [
-[
-"ayni",
-"bulustular",
-"gaziosmanpasa",
-"kadina",
-"karsi",
-"masada",
-"siddete",
-"yonelik"
-],
-[
-"fenerbahce",
-"hata",
-"karsisinda",
-"shakhtar",
-"yapmadi"
-],
-[
-"ataman",
-"eksikliklere",
-"ergin",
-"kazanmak",
-"oynayacagiz",
-"ragmen"
-],
 [
 "arda",
 "belozoglu",
@@ -8756,17 +8731,45 @@
 "kira",
 "orani",
 "zam"
+],
+[
+"konut",
+"sampiyonu",
+"ulastirma",
+"zam"
+],
+[
+"bulusma",
+"bursa",
+"dunya",
+"engelleri",
+"ikinciligi",
+"ozel",
+"sporculardan",
+"unutturan"
+],
+[
+"2027",
+"aralik",
+"bildirdi",
+"etkisi",
+"nino",
+"ocakta",
+"surecek",
+"ulasacak",
+"wmo",
+"zirveye"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-03T05:44:00+00:00",
-"Sonsöz (Ankara)": "2026-12-03T06:37:00+00:00",
+"Sonsöz (Ankara)": "2026-12-03T07:41:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
 "Sözcü Son Dakika": "2026-12-03T07:50:54+00:00",
-"Yeni Şafak Yerel": "2026-12-03T07:50:53+00:00",
+"Yeni Şafak Yerel": "2026-12-03T07:53:13+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T07:50:39+00:00",
+"Olay (Bursa)": "2026-12-03T07:53:13+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T03:50:23+00:00",
 "İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
