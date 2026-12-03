@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ef1a97c842befdb2",
-"9e53668114893fa0",
-"10c639b96c8efbed",
 "f7545378c2f0ebec",
 "f1b30b0cdc2b4ee3",
 "fa694f51ec1436ac",
@@ -2999,41 +2996,12 @@
 "55de2873cc6bddf6",
 "7cd40d9cdeae3f9c",
 "8ee0c3413de0ef96",
-"1a1b7d8f65cd4e14"
+"1a1b7d8f65cd4e14",
+"037040daec4d3f61",
+"8b664f4d1f13f50a",
+"0ba90a62ab942633"
 ],
 "imzalar": [
-[
-"avrupa",
-"benek",
-"boksor",
-"coskuyla",
-"karsilandi",
-"milli",
-"pinar",
-"sampiyonu",
-"sirnak"
-],
-[
-"abd",
-"anadolu",
-"ayrildi",
-"ayrilik",
-"efes",
-"fatts",
-"russell",
-"yollar"
-],
-[
-"canli",
-"cska",
-"hangi",
-"kacta",
-"kanalda",
-"maci",
-"saat",
-"sofya",
-"trabzonspor"
-],
 [
 "altin",
 "dususle",
@@ -8780,17 +8748,49 @@
 "personel",
 "sekiz",
 "universite"
+],
+[
+"bursaspor",
+"deki",
+"karar",
+"lig",
+"rakibinden"
+],
+[
+"belli",
+"dunya",
+"efeleri",
+"filenin",
+"kupasi",
+"ndaki",
+"nin",
+"rakipleri"
+],
+[
+"cikti",
+"degildi",
+"etmem",
+"gozde",
+"halk",
+"ifadeleri",
+"mudahale",
+"mumkun",
+"ortaya",
+"seda",
+"seker",
+"selek",
+"spikerleri"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-03T22:19:00+00:00",
-"Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
+"Sonsöz (Ankara)": "2026-12-03T22:01:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-03T17:39:06+00:00",
+"Mynet Son Dakika": "2026-12-03T22:04:05+00:00",
 "Sözcü Son Dakika": "2026-12-03T22:48:23+00:00",
 "Yeni Şafak Yerel": "2026-12-03T21:52:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T19:26:12+00:00",
+"Olay (Bursa)": "2026-12-03T21:23:02+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T22:38:01+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
