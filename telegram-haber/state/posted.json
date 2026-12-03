@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d10e68010133d5fa",
-"83ea9d07e6adb5b5",
-"3e94f69eee12f73c",
 "fe851c94b4fcdf5f",
 "f9da07a7f310aaea",
 "2df614b897b03524",
@@ -2999,31 +2996,12 @@
 "e17d28dde469b415",
 "4141fd66a7462ef2",
 "9cce774f368beb9f",
-"22a5c0bb5f020bc9"
+"22a5c0bb5f020bc9",
+"61eadc3bba4ef67e",
+"08d35f033af7eaf8",
+"d63c361210848079"
 ],
 "imzalar": [
-[
-"bozbey",
-"bursa",
-"davasinda",
-"gelisme",
-"kritik"
-],
-[
-"bugun",
-"gazze",
-"gun",
-"her"
-],
-[
-"altin",
-"bankasi",
-"ceken",
-"dikkat",
-"karari",
-"merkez",
-"ndan"
-],
 [
 "aciklandi",
 "besiktas",
@@ -8738,19 +8716,52 @@
 "mesaisi",
 "rizespor",
 "tamamlandi"
+],
+[
+"1974",
+"anadolu",
+"dusunuluyordu",
+"goruntulendi",
+"leopari",
+"neslinin",
+"sivas",
+"ten",
+"tukendigi"
+],
+[
+"acikladi",
+"adim",
+"bakan",
+"bolat",
+"calismayla",
+"ihracat",
+"ihracatcilar",
+"izmir",
+"kazanacagiz",
+"yeni"
+],
+[
+"borclari",
+"edildi",
+"gss",
+"kabul",
+"prim",
+"siliniyor",
+"tbmm",
+"teklif"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-03T13:50:00+00:00",
+"Haber Global": "2026-12-03T17:41:00+00:00",
 "Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
+"Mynet Son Dakika": "2026-12-03T17:39:06+00:00",
 "Sözcü Son Dakika": "2026-12-03T17:53:32+00:00",
 "Yeni Şafak Yerel": "2026-12-03T17:50:58+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T14:53:21+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
-"Yeni Asır (İzmir)": "2026-12-03T12:45:22+00:00",
+"Yeni Asır (İzmir)": "2026-12-03T17:39:11+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
 "Kandilli Rasathanesi": "2026-12-03T12:07:29+00:00"
 }
