@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"3c8600dbce7562b4",
-"20a4f5163fd222e7",
-"1c2edbb2a052215e",
 "6bcfe345ed761dbc",
 "f4a221912602fbd5",
 "4b4ae81d162bb5d6",
@@ -2999,39 +2996,12 @@
 "fc8bdbba7fd89f9a",
 "3b2e7fafce3ca171",
 "2e6953e4ec987239",
-"6743f4e609cef74b"
+"6743f4e609cef74b",
+"08b7075d78e0b3b5",
+"18cff86e18ae66a6",
+"e17d28dde469b415"
 ],
 "imzalar": [
-[
-"ada",
-"donen",
-"etrafinda",
-"gezerken",
-"google",
-"haritalar",
-"kendi",
-"kesfetti",
-"yeni"
-],
-[
-"baskani",
-"belediye",
-"kecioren",
-"ozarslan",
-"proje",
-"sinavi"
-],
-[
-"acikladi",
-"ihtimali",
-"isim",
-"istanbul",
-"kar",
-"tarihler",
-"uzman",
-"yagacak",
-"zaman"
-],
 [
 "alman",
 "boyle",
@@ -8753,6 +8723,38 @@
 "kritik",
 "nun",
 "soru"
+],
+[
+"arasina",
+"bina",
+"cikan",
+"fatih",
+"iki",
+"kontrolden",
+"panelvan",
+"uctu"
+],
+[
+"adini",
+"cikti",
+"fenerbahce",
+"gibi",
+"gizli",
+"gorusme",
+"hollanda",
+"ortaya",
+"sakliyordu",
+"sir",
+"yapilan"
+],
+[
+"arasinda",
+"avrupa",
+"havalimani",
+"iki",
+"istanbul",
+"nin",
+"yogunlari"
 ]
 ],
 "son_tarih": {
@@ -8760,13 +8762,13 @@
 "Sonsöz (Ankara)": "2026-12-03T12:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
-"Sözcü Son Dakika": "2026-12-03T15:53:38+00:00",
-"Yeni Şafak Yerel": "2026-12-03T15:50:58+00:00",
+"Sözcü Son Dakika": "2026-12-03T16:46:25+00:00",
+"Yeni Şafak Yerel": "2026-12-03T16:54:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T14:53:21+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T12:45:22+00:00",
-"İstanbul Gazetesi": "2026-12-03T15:49:00+00:00",
+"İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
 "Kandilli Rasathanesi": "2026-12-03T12:07:29+00:00"
 }
 }
