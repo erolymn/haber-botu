@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a484d536686758bb",
-"accd507419316c2e",
-"b3ab57bacbdc0d7a",
 "7456d2d52c062767",
 "7a384a2deced8189",
 "23ead2fac8771674",
@@ -2999,44 +2996,12 @@
 "fe1c3d943102fff7",
 "1f51ea0daf61e6ef",
 "c746b343443be662",
-"8e46bf4eafdb66c1"
+"8e46bf4eafdb66c1",
+"9ead6f80350abc33",
+"dc8a716215afef49",
+"0a2ead5e778305ad"
 ],
 "imzalar": [
-[
-"ayda",
-"bik",
-"bin",
-"destek",
-"faizsiz",
-"gazetecilere",
-"geri",
-"odeme",
-"ten",
-"yapilacak"
-],
-[
-"anlari",
-"anlatti",
-"besiktas",
-"dolu",
-"korku",
-"onder",
-"ozen",
-"saat",
-"sekiz",
-"surdu",
-"yolculugu"
-],
-[
-"bilerek",
-"cikardi",
-"fenerbahceli",
-"goruntusu",
-"ingilizler",
-"olay",
-"yapti",
-"yildizin"
-],
 [
 "dolandiriciligi",
 "lik",
@@ -8773,15 +8738,39 @@
 "firsati",
 "taksit",
 "trafik"
+],
+[
+"altin",
+"basladi",
+"gune",
+"hareketli"
+],
+[
+"araniyordu",
+"firari",
+"hukumlu",
+"kadina",
+"siddet",
+"sucundan",
+"uyusturucu",
+"yakalandi"
+],
+[
+"baki",
+"cagrildi",
+"ebru",
+"gozde",
+"ifadeye",
+"seker"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-03T05:44:00+00:00",
-"Sonsöz (Ankara)": "2026-12-03T03:07:00+00:00",
+"Sonsöz (Ankara)": "2026-12-03T06:37:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
-"Sözcü Son Dakika": "2026-12-03T05:45:59+00:00",
-"Yeni Şafak Yerel": "2026-12-03T04:47:21+00:00",
+"Sözcü Son Dakika": "2026-12-03T06:52:25+00:00",
+"Yeni Şafak Yerel": "2026-12-03T06:51:58+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T05:48:56+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
