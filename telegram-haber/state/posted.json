@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e33193f829ec635b",
-"7d2978ebce8ca6df",
-"a08599ea2c91b36a",
 "74199a4706bab0d3",
 "e50aa4df8d7b28ca",
 "63323488a1f04e18",
@@ -2999,50 +2996,12 @@
 "f15115600959f977",
 "e38ab2f135b0d4c7",
 "ea9c4a8097f94118",
-"09369f28466ea91f"
+"09369f28466ea91f",
+"cf005b21e662978f",
+"fada8eef99d6c104",
+"6619d7c66494fe6e"
 ],
 "imzalar": [
-[
-"allah",
-"annesi",
-"bulun",
-"cinayet",
-"furkan",
-"gibi",
-"isyan",
-"katini",
-"kazada",
-"oglumun",
-"olen",
-"once",
-"rizasi",
-"yasindaki",
-"yil"
-],
-[
-"belli",
-"cetesi",
-"cumhuriyet",
-"engi",
-"gorev",
-"nin",
-"savcisi",
-"sorusturmasini",
-"yavuz",
-"yeni",
-"yenidogan",
-"yeri",
-"yuruten"
-],
-[
-"bogazi",
-"duyurdu",
-"hurmuz",
-"iran",
-"nda",
-"patlama",
-"tarafi"
-],
 [
 "ardindan",
 "caddesi",
@@ -8796,19 +8755,46 @@
 "bugun",
 "enflasyonu",
 "kasim"
+],
+[
+"alabora",
+"balikci",
+"hayatini",
+"izmir",
+"kaybetti",
+"teknesi",
+"yasindaki"
+],
+[
+"asti",
+"brent",
+"dolari",
+"petrol"
+],
+[
+"bastirdi",
+"buz",
+"dag",
+"fena",
+"gemi",
+"kara",
+"karaya",
+"kis",
+"oturdu",
+"tuttu"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-03T02:02:00+00:00",
-"Sonsöz (Ankara)": "2026-12-03T00:34:00+00:00",
+"Sonsöz (Ankara)": "2026-12-03T03:07:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
-"Sözcü Son Dakika": "2026-12-03T02:41:47+00:00",
+"Sözcü Son Dakika": "2026-12-03T03:36:02+00:00",
 "Yeni Şafak Yerel": "2026-12-03T01:30:22+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T02:17:52+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
-"Yeni Asır (İzmir)": "2026-12-02T11:49:30+00:00",
+"Yeni Asır (İzmir)": "2026-12-03T03:50:23+00:00",
 "İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
 "Kandilli Rasathanesi": "2026-12-02T23:02:30+00:00"
 }
