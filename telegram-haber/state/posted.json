@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"59daabd90ffa5206",
-"4af37475f0b34c0a",
-"3377302d52b22a03",
 "0889eb46cda5c99a",
 "cf3ac13e44c2909f",
 "4606b6285609953a",
@@ -2999,33 +2996,12 @@
 "46b506c14815a7ec",
 "c2784d9dfa55ee12",
 "9be195e10161a820",
-"eeda169508b5652b"
+"eeda169508b5652b",
+"b9dca29f92d5fbd5",
+"1a8667e4ed87d0cf",
+"6eeff7f65dd66b0a"
 ],
 "imzalar": [
-[
-"bitti",
-"bugun",
-"fenerbahceli",
-"kariyeri",
-"olay",
-"sozler",
-"yildiz"
-],
-[
-"100",
-"baskini",
-"bin",
-"ele",
-"gecirildi",
-"nazilli",
-"tutuklama",
-"uyusturucu"
-],
-[
-"ankara",
-"birlesti",
-"libya"
-],
 [
 "beykoz",
 "cevirmisler",
@@ -8756,6 +8732,37 @@
 "kapsaminda",
 "trump",
 "zirvesi"
+],
+[
+"arkadasi",
+"boyle",
+"hayvanlardan",
+"kiz",
+"korunmus",
+"saat",
+"savasi",
+"verdi",
+"yabani",
+"yasam"
+],
+[
+"bursa",
+"engelsiz",
+"gelecek",
+"obam",
+"uyeleri",
+"yurudu"
+],
+[
+"848",
+"ayda",
+"bin",
+"den",
+"duzce",
+"edildi",
+"findik",
+"ihrac",
+"ton"
 ]
 ],
 "son_tarih": {
@@ -8763,10 +8770,10 @@
 "Sonsöz (Ankara)": "2026-12-03T07:41:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
-"Sözcü Son Dakika": "2026-12-03T09:52:45+00:00",
-"Yeni Şafak Yerel": "2026-12-03T09:52:58+00:00",
+"Sözcü Son Dakika": "2026-12-03T10:43:15+00:00",
+"Yeni Şafak Yerel": "2026-12-03T10:52:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T09:48:50+00:00",
+"Olay (Bursa)": "2026-12-03T10:46:08+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T03:50:23+00:00",
 "İstanbul Gazetesi": "2026-12-03T08:46:00+00:00",
