@@ -1,10 +1,5 @@
 {
 "gonderilen": [
-"f6a788423a916d6b",
-"ae5af78beff310e7",
-"f5fd2fded0e00df1",
-"cc9a23e8938ca2d7",
-"7dcf7e8f891baf3a",
 "52ab6b0cde3488e1",
 "e87d9afbaa249ca7",
 "2fb8e0e3ac458ae8",
@@ -2999,40 +2994,14 @@
 "f0e12d1463036fde",
 "403d9de765dde522",
 "02c0064247335817",
-"6df2b29f4ea486d3"
+"6df2b29f4ea486d3",
+"862f2e0673adfc46",
+"5971bc15fe1b2379",
+"23c5e83603630b95",
+"b7320bbaffe87546",
+"6f297db64d83c768"
 ],
 "imzalar": [
-[
-"corum",
-"iki",
-"saldiri",
-"tufekli",
-"yerine"
-],
-[
-"alindi",
-"calisma",
-"degisti",
-"duzenlemesi",
-"enerji",
-"one",
-"takvimi",
-"tbmm"
-],
-[
-"aciyi",
-"arayla",
-"askerlerimize",
-"ayni",
-"eskisehir",
-"gun",
-"helikopter",
-"kazasinda",
-"sehit",
-"veda",
-"yasadik",
-"yine"
-],
 [
 "600",
 "altin",
@@ -8759,6 +8728,37 @@
 "usta",
 "yarim",
 "yasatiyor"
+],
+[
+"386",
+"ayda",
+"bin",
+"duyan",
+"giriyor",
+"isi",
+"kazandiriyor",
+"siraya",
+"yapmak"
+],
+[
+"amasya",
+"buyuklugunde",
+"corum",
+"deprem",
+"hissedildi",
+"ilcesinde",
+"iskilip"
+],
+[
+"corum",
+"daki",
+"den",
+"deprem",
+"ilk",
+"okan",
+"prof",
+"tuysuz",
+"yorum"
 ]
 ],
 "son_tarih": {
@@ -8766,13 +8766,13 @@
 "Sonsöz (Ankara)": "2026-12-03T11:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
-"Sözcü Son Dakika": "2026-12-03T10:43:15+00:00",
-"Yeni Şafak Yerel": "2026-12-03T10:52:44+00:00",
+"Sözcü Son Dakika": "2026-12-03T12:50:04+00:00",
+"Yeni Şafak Yerel": "2026-12-03T12:51:19+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T11:50:59+00:00",
+"Olay (Bursa)": "2026-12-03T12:53:29+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T03:50:23+00:00",
 "İstanbul Gazetesi": "2026-12-03T08:46:00+00:00",
-"Kandilli Rasathanesi": "2026-12-03T10:43:39+00:00"
+"Kandilli Rasathanesi": "2026-12-03T12:07:29+00:00"
 }
 }
