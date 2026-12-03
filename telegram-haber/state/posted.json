@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fe851c94b4fcdf5f",
-"f9da07a7f310aaea",
-"2df614b897b03524",
 "5cc62f77bf33592a",
 "6aa563ccc1b968a9",
 "88a288b9e5251921",
@@ -2999,35 +2996,12 @@
 "22a5c0bb5f020bc9",
 "61eadc3bba4ef67e",
 "08d35f033af7eaf8",
-"d63c361210848079"
+"d63c361210848079",
+"a5bac4e78817cbca",
+"d34d6c403f5b7ddd",
+"9f090a04878b211a"
 ],
 "imzalar": [
-[
-"aciklandi",
-"besiktas",
-"galatasaray",
-"hakemi",
-"macinin"
-],
-[
-"aym",
-"den",
-"ekrem",
-"imamoglu",
-"karari"
-],
-[
-"bakanligindan",
-"daki",
-"disisleri",
-"hayatini",
-"kaybedenler",
-"mesaji",
-"misir",
-"tanker",
-"taziye",
-"yangininda"
-],
 [
 "agila",
 "araniyor",
@@ -8749,6 +8723,46 @@
 "siliniyor",
 "tbmm",
 "teklif"
+],
+[
+"akl",
+"anina",
+"catismalara",
+"gazze",
+"goruntuleri",
+"halil",
+"iliskin",
+"kassam",
+"kuzey",
+"muhammed",
+"nde",
+"sehadet",
+"sehit",
+"seridi",
+"tugaylari",
+"verdigi",
+"yayinladi"
+],
+[
+"bot",
+"kalan",
+"kurtarildi",
+"mahsur",
+"makinesiyle",
+"samandag",
+"sel",
+"vatandaslar"
+],
+[
+"acikladi",
+"basbakani",
+"degisecek",
+"duzen",
+"ermenistan",
+"iran",
+"sinirinda",
+"turkiye",
+"yillik"
 ]
 ],
 "son_tarih": {
@@ -8756,11 +8770,11 @@
 "Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T17:39:06+00:00",
-"Sözcü Son Dakika": "2026-12-03T17:53:32+00:00",
-"Yeni Şafak Yerel": "2026-12-03T17:50:58+00:00",
+"Sözcü Son Dakika": "2026-12-03T18:52:54+00:00",
+"Yeni Şafak Yerel": "2026-12-03T18:51:23+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T14:53:21+00:00",
-"@islamasalya": "2026-12-02T21:23:52+00:00",
+"@islamasalya": "2026-12-03T18:42:38+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T17:39:11+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
 "Kandilli Rasathanesi": "2026-12-03T12:07:29+00:00"
