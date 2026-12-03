@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6bcfe345ed761dbc",
-"f4a221912602fbd5",
-"4b4ae81d162bb5d6",
 "d10e68010133d5fa",
 "83ea9d07e6adb5b5",
 "3e94f69eee12f73c",
@@ -2999,57 +2996,12 @@
 "6743f4e609cef74b",
 "08b7075d78e0b3b5",
 "18cff86e18ae66a6",
-"e17d28dde469b415"
+"e17d28dde469b415",
+"4141fd66a7462ef2",
+"9cce774f368beb9f",
+"22a5c0bb5f020bc9"
 ],
 "imzalar": [
-[
-"alman",
-"boyle",
-"dile",
-"efsanesi",
-"futbol",
-"getirdi",
-"gezdi",
-"hayranligini",
-"istanbul",
-"karis",
-"schweinsteiger"
-],
-[
-"bakan",
-"belah",
-"birlikte",
-"bulunan",
-"dairesine",
-"deyr",
-"duzenledigi",
-"ebu",
-"egitim",
-"esiyle",
-"gazze",
-"halid",
-"hava",
-"israil",
-"konut",
-"nedi",
-"ogretim",
-"saldirisinda",
-"sehit",
-"siyonist",
-"yardimcisi"
-],
-[
-"alindi",
-"fuhus",
-"gozaltina",
-"namik",
-"oglu",
-"operasyonunda",
-"partili",
-"tan",
-"uyusturucu",
-"yeni"
-],
 [
 "bozbey",
 "bursa",
@@ -8755,15 +8707,46 @@
 "istanbul",
 "nin",
 "yogunlari"
+],
+[
+"ankara",
+"basliyor",
+"boyunca",
+"film",
+"gun",
+"gunleri",
+"keyfi",
+"sinema",
+"ucretsiz"
+],
+[
+"cocuklarin",
+"goruntuleri",
+"gundem",
+"kangal",
+"kar",
+"kopegi",
+"medyada",
+"nesesine",
+"ortak",
+"sosyal",
+"tomur"
+],
+[
+"caykur",
+"galatasaray",
+"mesaisi",
+"rizespor",
+"tamamlandi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-03T13:50:00+00:00",
-"Sonsöz (Ankara)": "2026-12-03T12:53:00+00:00",
+"Sonsöz (Ankara)": "2026-12-03T17:44:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
-"Sözcü Son Dakika": "2026-12-03T16:46:25+00:00",
-"Yeni Şafak Yerel": "2026-12-03T16:54:15+00:00",
+"Sözcü Son Dakika": "2026-12-03T17:53:32+00:00",
+"Yeni Şafak Yerel": "2026-12-03T17:50:58+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T14:53:21+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
