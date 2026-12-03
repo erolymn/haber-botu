@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7456d2d52c062767",
-"7a384a2deced8189",
-"23ead2fac8771674",
 "511aba2cd32557d2",
 "8c7f565485d2b6c7",
 "d2a12370aaba9b46",
@@ -2999,39 +2996,12 @@
 "8e46bf4eafdb66c1",
 "9ead6f80350abc33",
 "dc8a716215afef49",
-"0a2ead5e778305ad"
+"0a2ead5e778305ad",
+"b09a3af7e2e02e7b",
+"a43df8cea05cd9dd",
+"0b06ac3779cab78e"
 ],
 "imzalar": [
-[
-"dolandiriciligi",
-"lik",
-"manisa",
-"milyon",
-"supheli",
-"telefon",
-"tutuklandi"
-],
-[
-"asan",
-"cikaracaklar",
-"gokyuzune",
-"hizini",
-"ses",
-"ucaklarini",
-"yeniden",
-"yolcu"
-],
-[
-"aldi",
-"alev",
-"cekirdegi",
-"halindeki",
-"kabak",
-"kilis",
-"seyir",
-"tir",
-"yuklu"
-],
 [
 "ayni",
 "bulustular",
@@ -8762,6 +8732,30 @@
 "gozde",
 "ifadeye",
 "seker"
+],
+[
+"kadar",
+"kalinligi",
+"kar",
+"uludag"
+],
+[
+"cografi",
+"hatay",
+"isaretli",
+"lezzet",
+"sayisi",
+"tescillendi",
+"urun",
+"yukseldi"
+],
+[
+"aralik",
+"ayi",
+"belli",
+"kira",
+"orani",
+"zam"
 ]
 ],
 "son_tarih": {
@@ -8769,10 +8763,10 @@
 "Sonsöz (Ankara)": "2026-12-03T06:37:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T04:35:07+00:00",
-"Sözcü Son Dakika": "2026-12-03T06:52:25+00:00",
-"Yeni Şafak Yerel": "2026-12-03T06:51:58+00:00",
+"Sözcü Son Dakika": "2026-12-03T07:50:54+00:00",
+"Yeni Şafak Yerel": "2026-12-03T07:50:53+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T05:48:56+00:00",
+"Olay (Bursa)": "2026-12-03T07:50:39+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T03:50:23+00:00",
 "İstanbul Gazetesi": "2026-12-02T18:45:00+00:00",
