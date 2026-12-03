@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e9de0d2e2dcdfca8",
-"839b6bd2e49cc833",
-"08a0fc12f4a7863b",
 "57377a198c8fd361",
 "d5ceffd8353f6f4b",
 "780bdc6186bd0dd3",
@@ -2999,41 +2996,12 @@
 "e65b641ffd04b0be",
 "b704dc84bde25052",
 "bb0dfa608cfe2a8a",
-"66474c443f80dccd"
+"66474c443f80dccd",
+"8388b165acdbbf23",
+"475a2eeb3629ee4a",
+"f15115600959f977"
 ],
 "imzalar": [
-[
-"bulgaristan",
-"cska",
-"deplasmani",
-"geldi",
-"sofya",
-"trabzonspor"
-],
-[
-"aldilar",
-"avrupa",
-"belediyeyi",
-"bilgileri",
-"calindi",
-"daki",
-"hedef",
-"kisinin",
-"milyon",
-"yapay",
-"zekayla"
-],
-[
-"957",
-"aciklandi",
-"degisti",
-"gorev",
-"hakim",
-"hsk",
-"kararnamesi",
-"savcinin",
-"yeri"
-],
 [
 "atama",
 "bassavcilarin",
@@ -8816,15 +8784,35 @@
 "maclari",
 "premier",
 "puan"
+],
+[
+"diploma",
+"elin",
+"gorunmez",
+"verdigi"
+],
+[
+"carptigi",
+"hayatini",
+"izmir",
+"kadin",
+"kamyonun",
+"kaybetti"
+],
+[
+"firari",
+"hukumluler",
+"kirikkale",
+"yakalandi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-03T00:34:00+00:00",
+"Haber Global": "2026-12-03T01:40:00+00:00",
 "Sonsöz (Ankara)": "2026-12-03T00:34:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-02T16:46:48+00:00",
-"Sözcü Son Dakika": "2026-12-03T00:11:14+00:00",
-"Yeni Şafak Yerel": "2026-12-02T21:45:42+00:00",
+"Sözcü Son Dakika": "2026-12-03T01:37:15+00:00",
+"Yeni Şafak Yerel": "2026-12-03T01:30:22+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-02T21:10:14+00:00",
 "@islamasalya": "2026-12-02T21:23:52+00:00",
