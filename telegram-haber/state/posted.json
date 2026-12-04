@@ -1,6 +1,5 @@
 {
 "gonderilen": [
-"d6bd913533a7fbf2",
 "04d2d48742afa507",
 "a48b2d648b9f28c0",
 "bd879da761aeee04",
@@ -2999,20 +2998,10 @@
 "6a232f7ed873bd8c",
 "2d3632a6dd1e75ea",
 "31c65ec2700f4f4e",
-"c99181c5290dc734"
+"c99181c5290dc734",
+"285676106410802c"
 ],
 "imzalar": [
-[
-"bunu",
-"gundem",
-"herkes",
-"konusuyor",
-"mac",
-"mesaji",
-"sonu",
-"spikerinin",
-"trt"
-],
 [
 "bursa",
 "cikti",
@@ -8800,6 +8789,21 @@
 "trafik",
 "tufegi",
 "vatandaslar"
+],
+[
+"cetin",
+"dikkat",
+"dogal",
+"dusurecek",
+"faturalari",
+"faturasi",
+"gaz",
+"gececek",
+"gelenler",
+"kis",
+"oneriler",
+"uzmandan",
+"yuksek"
 ]
 ],
 "son_tarih": {
@@ -8812,7 +8816,7 @@
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T13:51:44+00:00",
 "@islamasalya": "2026-12-04T12:27:17+00:00",
-"Yeni Asır (İzmir)": "2026-12-04T15:43:09+00:00",
+"Yeni Asır (İzmir)": "2026-12-04T16:45:54+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
 }
