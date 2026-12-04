@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"393afad2b248a1f5",
-"0fe7edcc0f6d9fe2",
-"4eb7fda720802278",
 "8a7f57bf88cf3a0b",
 "6556e75ded232999",
 "8d647d11509a4ce5",
@@ -2999,41 +2996,12 @@
 "dc5ad4f58d8eb01d",
 "2278d69194539a25",
 "af05e18a23eb076e",
-"39440587e5ed743f"
+"39440587e5ed743f",
+"ce2b0b39b918cc34",
+"99c3ad6f9526d2d5",
+"1c17663b35280e5a"
 ],
 "imzalar": [
-[
-"besiktas",
-"buyuk",
-"cifte",
-"destek",
-"nin",
-"standardina",
-"tepki",
-"uefa",
-"yagiyor"
-],
-[
-"aralikta",
-"baslayacak",
-"dayandi",
-"gunu",
-"istanbul",
-"kapiya",
-"kis",
-"pazar",
-"soguk",
-"vuracak"
-],
-[
-"cikti",
-"dusuk",
-"emekli",
-"maasi",
-"ortaya",
-"rakam",
-"yeni"
-],
 [
 "den",
 "erdi",
@@ -8816,20 +8784,49 @@
 "otomotiv",
 "populer",
 "uretimleri"
+],
+[
+"derinliklerinde",
+"kameraya",
+"marmara",
+"nin",
+"surpriz",
+"yansiyan"
+],
+[
+"buzdaginin",
+"hiv",
+"korkutan",
+"sadece",
+"tablosu",
+"tepesi",
+"turkiye"
+],
+[
+"baskani",
+"bursaspor",
+"celik",
+"enes",
+"gerekecek",
+"mesaji",
+"takviye",
+"ten",
+"transfer",
+"yapmamiz"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T08:41:00+00:00",
+"Haber Global": "2026-12-04T13:50:00+00:00",
 "Sonsöz (Ankara)": "2026-12-04T13:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
 "Sözcü Son Dakika": "2026-12-04T13:55:08+00:00",
 "Yeni Şafak Yerel": "2026-12-04T13:55:49+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-04T11:53:27+00:00",
+"Olay (Bursa)": "2026-12-04T13:51:44+00:00",
 "@islamasalya": "2026-12-04T12:27:17+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T08:39:27+00:00",
-"İstanbul Gazetesi": "2026-12-04T09:51:00+00:00",
+"İstanbul Gazetesi": "2026-12-04T13:43:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
 }
 }
