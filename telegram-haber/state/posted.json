@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"576218328db5d03a",
-"862dadad863bb5fd",
-"0116dcca8c4c2126",
 "393afad2b248a1f5",
 "0fe7edcc0f6d9fe2",
 "4eb7fda720802278",
@@ -2999,33 +2996,12 @@
 "21499b7ebc92076f",
 "9fb3257d5a9c6121",
 "19df02b754837144",
-"dc5ad4f58d8eb01d"
+"dc5ad4f58d8eb01d",
+"2278d69194539a25",
+"af05e18a23eb076e",
+"39440587e5ed743f"
 ],
 "imzalar": [
-[
-"casusluk",
-"darbesi",
-"mit",
-"sebekesine",
-"siber"
-],
-[
-"avrupa",
-"final",
-"getiren",
-"hedef",
-"saviolo",
-"trabzonspor",
-"zaferi"
-],
-[
-"acil",
-"bursa",
-"cagri",
-"kavsak",
-"trafigi",
-"yogun"
-],
 [
 "besiktas",
 "buyuk",
@@ -8816,15 +8792,39 @@
 "istanbul",
 "tren",
 "yeni"
+],
+[
+"amasya",
+"basladi",
+"goreve",
+"valisi"
+],
+[
+"cetin",
+"derece",
+"iddialiyiz",
+"kupada",
+"oguz"
+],
+[
+"cekti",
+"devi",
+"durdurulacak",
+"fisini",
+"iki",
+"modelin",
+"otomotiv",
+"populer",
+"uretimleri"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-04T08:41:00+00:00",
-"Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
+"Sonsöz (Ankara)": "2026-12-04T13:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
-"Sözcü Son Dakika": "2026-12-04T12:55:11+00:00",
-"Yeni Şafak Yerel": "2026-12-04T12:51:50+00:00",
+"Sözcü Son Dakika": "2026-12-04T13:55:08+00:00",
+"Yeni Şafak Yerel": "2026-12-04T13:55:49+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T11:53:27+00:00",
 "@islamasalya": "2026-12-04T12:27:17+00:00",
