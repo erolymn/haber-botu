@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"19988295cb19dc5d",
-"0800414220112e06",
-"d3e4489be6da6c23",
 "957a439df90a5089",
 "a2b1a287452efb00",
 "c4e1e806ad79dccb",
@@ -2999,38 +2996,12 @@
 "02d097cd21776066",
 "b88acd4367bb49a6",
 "962d5121e040b14b",
-"3aeac2dc9ee1f260"
+"3aeac2dc9ee1f260",
+"82b5d40d8c2c39db",
+"b333c54c43692d37",
+"36a75095de7fa02d"
 ],
 "imzalar": [
-[
-"bin",
-"gunde",
-"harcadi",
-"hurdaliktan",
-"liraya",
-"parcalarla",
-"topladigi",
-"uretti",
-"yapti"
-],
-[
-"balci",
-"edildi",
-"mustafa",
-"saban",
-"sevinc",
-"tahliye"
-],
-[
-"etkili",
-"hava",
-"ilcesinde",
-"kar",
-"kars",
-"sarikamis",
-"soguk",
-"sonrasi"
-],
 [
 "buz",
 "colun",
@@ -8804,18 +8775,47 @@
 "rusya",
 "silahin",
 "tesiste"
+],
+[
+"altindaki",
+"dayak",
+"gibi",
+"kritik",
+"neden",
+"sabahlari",
+"uyanmanin",
+"yemis"
+],
+[
+"aksam",
+"gazze"
+],
+[
+"anlatti",
+"avrupa",
+"belcika",
+"biliyordu",
+"burhan",
+"devletinin",
+"devletleri",
+"diger",
+"diploma",
+"diyerek",
+"onayiyla",
+"sinan",
+"verildi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-04T18:34:00+00:00",
-"Sonsöz (Ankara)": "2026-12-04T18:34:00+00:00",
+"Sonsöz (Ankara)": "2026-12-04T19:43:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-04T18:55:59+00:00",
-"Yeni Şafak Yerel": "2026-12-04T18:50:00+00:00",
+"Yeni Şafak Yerel": "2026-12-04T19:55:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T13:51:44+00:00",
-"@islamasalya": "2026-12-04T18:56:33+00:00",
+"@islamasalya": "2026-12-04T19:54:53+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T16:45:54+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
