@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"d90f6c38e9ac7d22",
-"6b51552188199382",
-"30c9eb4fdcbb38d9",
-"95285e3544a42578",
 "9a7d0a663f7f4a67",
 "e567d56f56674e87",
 "4964309525e6efc9",
@@ -2999,38 +2995,13 @@
 "686deca49ba4c682",
 "32c5cc6f20b2d46b",
 "ce96b6be4b04af3f",
-"9e49933cf47ba043"
+"9e49933cf47ba043",
+"ff2dae040c83c87c",
+"970b683d40741e11",
+"6fb9d4d5275aa2d4",
+"74ac8e11c4c2e041"
 ],
 "imzalar": [
-[
-"atandi",
-"bagir",
-"baskanligina",
-"bddk",
-"kenan",
-"yusuf"
-],
-[
-"afp",
-"ajansi",
-"erisime",
-"fotograf",
-"fransiz",
-"goruntu",
-"kapatildi",
-"platformu",
-"saldiri",
-"siber"
-],
-[
-"besiktas",
-"burhanettin",
-"dan",
-"destek",
-"duran",
-"mesaji",
-"taraftarlarina"
-],
 [
 "duzce",
 "kisi",
@@ -8808,6 +8779,43 @@
 "japonya",
 "pasifik",
 "ulkeleri"
+],
+[
+"altinda",
+"can",
+"caresizligin",
+"degil",
+"gazze",
+"insanlar",
+"oluyor",
+"selin",
+"veriyor",
+"yagmurun"
+],
+[
+"aciklandi",
+"fiat",
+"fiyat",
+"guncel",
+"hyundai",
+"kampanyalari",
+"listesi",
+"otomobil",
+"renault",
+"sifir",
+"togg",
+"toyota"
+],
+[
+"cenaze",
+"erdogan",
+"katildi",
+"kavakci",
+"prof",
+"torenine",
+"veda",
+"yusuf",
+"ziya"
 ]
 ],
 "son_tarih": {
@@ -8815,13 +8823,13 @@
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
-"Sözcü Son Dakika": "2026-12-04T08:54:00+00:00",
-"Yeni Şafak Yerel": "2026-12-04T09:54:44+00:00",
+"Sözcü Son Dakika": "2026-12-04T10:53:46+00:00",
+"Yeni Şafak Yerel": "2026-12-04T10:55:30+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T08:56:28+00:00",
-"@islamasalya": "2026-12-04T09:40:44+00:00",
+"@islamasalya": "2026-12-04T10:40:17+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T08:39:27+00:00",
 "İstanbul Gazetesi": "2026-12-04T09:51:00+00:00",
-"Kandilli Rasathanesi": "2026-12-04T06:03:51+00:00"
+"Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
 }
 }
