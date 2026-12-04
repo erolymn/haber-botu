@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e266c5467179ca39",
-"ddcaf524be6ff225",
-"2ade737f1c390c07",
 "817ed54a0ab85d3b",
 "9f3cd64f02f1698d",
 "52fafbad2a7e2cf7",
@@ -2999,33 +2996,12 @@
 "6e3d33e8cb986739",
 "4c31b6581c6e2a04",
 "8cdb1438d02a43f8",
-"8d38619f60139829"
+"8d38619f60139829",
+"5a83094067c139a2",
+"a2365d53a8fba54e",
+"a44ed994168ccc70"
 ],
 "imzalar": [
-[
-"atarak",
-"bayiltti",
-"besiktas",
-"gurcu",
-"polisi",
-"taraftarina",
-"yumruk"
-],
-[
-"besiktasli",
-"futbolcular",
-"israilli",
-"rakibiyle",
-"tokalasmadi"
-],
-[
-"baskani",
-"btso",
-"heyeti",
-"hisarciklioglu",
-"tobb",
-"ziyaret"
-],
 [
 "adali",
 "baskan",
@@ -8785,6 +8761,38 @@
 "oncesi",
 "piyasalarda",
 "veri"
+],
+[
+"cami",
+"eriyor",
+"hasret",
+"karakoy",
+"sona",
+"tarihi",
+"yapiliyor",
+"yeniden",
+"yillik"
+],
+[
+"ayaga",
+"fransa",
+"gorusme",
+"hazirlaniyor",
+"iddiasi",
+"ingiltere",
+"kaldiran",
+"nukleer",
+"rusya",
+"savasa"
+],
+[
+"burnham",
+"diyalog",
+"macron",
+"mumkun",
+"olmayacak",
+"rusya",
+"yurutmek"
 ]
 ],
 "son_tarih": {
@@ -8792,13 +8800,13 @@
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
-"Sözcü Son Dakika": "2026-12-04T06:47:17+00:00",
-"Yeni Şafak Yerel": "2026-12-04T06:50:47+00:00",
+"Sözcü Son Dakika": "2026-12-04T07:53:00+00:00",
+"Yeni Şafak Yerel": "2026-12-04T07:54:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T02:18:21+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T03:50:19+00:00",
-"İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
+"İstanbul Gazetesi": "2026-12-04T07:51:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T06:03:51+00:00"
 }
 }
