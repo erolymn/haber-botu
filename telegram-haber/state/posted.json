@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a1b567edb6cc713a",
-"6010f5d8b130b870",
-"6fd446619a659327",
 "19988295cb19dc5d",
 "0800414220112e06",
 "d3e4489be6da6c23",
@@ -2999,46 +2996,12 @@
 "182f3125948b9d5d",
 "ea563794281da945",
 "581143178f2ffb15",
-"02d097cd21776066"
+"02d097cd21776066",
+"b88acd4367bb49a6",
+"962d5121e040b14b",
+"3aeac2dc9ee1f260"
 ],
 "imzalar": [
-[
-"119",
-"avrupa",
-"basliyor",
-"den",
-"dolardan",
-"donus",
-"gidis",
-"guney",
-"mujde",
-"thy",
-"ucuslari"
-],
-[
-"alindi",
-"bayramoglu",
-"dalga",
-"deniz",
-"ece",
-"gozaltina",
-"halk",
-"sorusturmada",
-"ucuncu",
-"uner",
-"yonelik",
-"yurutulen"
-],
-[
-"avrupa",
-"bursa",
-"egitiminde",
-"isbirligi",
-"moda",
-"nden",
-"teknik",
-"universitesi"
-],
 [
 "bin",
 "gunde",
@@ -8811,13 +8774,43 @@
 [
 "aksam",
 "gazze"
+],
+[
+"aciklandi",
+"ceken",
+"dikkat",
+"gozler",
+"karar",
+"otomobil",
+"piyasasinda",
+"togg"
+],
+[
+"dolandiricilik",
+"milyonluk",
+"supheli",
+"tiktok",
+"tutuklandi",
+"uzerinden"
+],
+[
+"bas",
+"denilen",
+"durdurulamaz",
+"gizemli",
+"mimariydi",
+"nukleer",
+"patlama",
+"rusya",
+"silahin",
+"tesiste"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T13:50:00+00:00",
-"Sonsöz (Ankara)": "2026-12-04T13:53:00+00:00",
+"Haber Global": "2026-12-04T18:34:00+00:00",
+"Sonsöz (Ankara)": "2026-12-04T18:34:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
+"Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-04T18:55:59+00:00",
 "Yeni Şafak Yerel": "2026-12-04T18:50:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
