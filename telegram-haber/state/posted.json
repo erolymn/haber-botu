@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"957a439df90a5089",
-"a2b1a287452efb00",
-"c4e1e806ad79dccb",
 "ecbda5011967881d",
 "2d34e09876955dce",
 "0b88ae1e644f66f6",
@@ -2999,38 +2996,12 @@
 "3aeac2dc9ee1f260",
 "82b5d40d8c2c39db",
 "b333c54c43692d37",
-"36a75095de7fa02d"
+"36a75095de7fa02d",
+"f6b9c7f098a3e0e3",
+"86fb0ec29ad61c43",
+"ad91dc0e3b6d0af5"
 ],
 "imzalar": [
-[
-"buz",
-"colun",
-"dev",
-"dikiyorlar",
-"ortasina",
-"piramitleri"
-],
-[
-"buralardan",
-"bursa",
-"gececek",
-"guzergah",
-"hizli",
-"istasyonlar",
-"iste",
-"tren"
-],
-[
-"adliye",
-"ankara",
-"eden",
-"esnafi",
-"hali",
-"kisi",
-"nde",
-"tehdit",
-"toptanci"
-],
 [
 "adina",
 "donem",
@@ -8804,15 +8775,49 @@
 "onayiyla",
 "sinan",
 "verildi"
+],
+[
+"200",
+"acildi",
+"asti",
+"bin",
+"esenlik",
+"getat",
+"merkezi",
+"turkiye",
+"ulasti",
+"uniteleri",
+"uygulama"
+],
+[
+"bocek",
+"hakkinda",
+"muhittin",
+"siyasi",
+"talebi",
+"yasak"
+],
+[
+"almak",
+"buyuk",
+"cikan",
+"galatasaray",
+"gurur",
+"listesinde",
+"lucas",
+"maca",
+"torreira",
+"yabancilar",
+"yer"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T18:34:00+00:00",
-"Sonsöz (Ankara)": "2026-12-04T19:43:00+00:00",
+"Haber Global": "2026-12-04T20:55:00+00:00",
+"Sonsöz (Ankara)": "2026-12-04T20:39:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-04T18:55:59+00:00",
-"Yeni Şafak Yerel": "2026-12-04T19:55:15+00:00",
+"Yeni Şafak Yerel": "2026-12-04T20:38:27+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T13:51:44+00:00",
 "@islamasalya": "2026-12-04T19:54:53+00:00",
