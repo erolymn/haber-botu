@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8a7f57bf88cf3a0b",
-"6556e75ded232999",
-"8d647d11509a4ce5",
 "d1dba6808f84c865",
 "097df786f652a9c0",
 "9bacb65db7bddb24",
@@ -2999,35 +2996,12 @@
 "39440587e5ed743f",
 "ce2b0b39b918cc34",
 "99c3ad6f9526d2d5",
-"1c17663b35280e5a"
+"1c17663b35280e5a",
+"72a5bbbc148d9316",
+"8312a6a156fbac1c",
+"6a232f7ed873bd8c"
 ],
 "imzalar": [
-[
-"den",
-"erdi",
-"misilleme",
-"seyahat",
-"sona",
-"turkiye",
-"vizesiz"
-],
-[
-"acildi",
-"aym",
-"dunyasinda",
-"itiraz",
-"karari",
-"spor",
-"tarihi",
-"yolu"
-],
-[
-"anketin",
-"chp",
-"partisi",
-"solladi",
-"surpriz"
-],
 [
 "calistirdilar",
 "insan",
@@ -8813,6 +8787,37 @@
 "ten",
 "transfer",
 "yapmamiz"
+],
+[
+"acildi",
+"ayazma",
+"hizmete",
+"kagithane",
+"kent",
+"otoparki"
+],
+[
+"degilim",
+"elebasindan",
+"iyi",
+"izmir",
+"olarak",
+"orgutu",
+"psikolojik",
+"sasirtan",
+"savunma",
+"suc"
+],
+[
+"aldi",
+"birakma",
+"cikacak",
+"eski",
+"futbolu",
+"galatasaray",
+"karari",
+"macina",
+"yildizi"
 ]
 ],
 "son_tarih": {
@@ -8820,13 +8825,13 @@
 "Sonsöz (Ankara)": "2026-12-04T13:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
-"Sözcü Son Dakika": "2026-12-04T13:55:08+00:00",
+"Sözcü Son Dakika": "2026-12-04T14:54:16+00:00",
 "Yeni Şafak Yerel": "2026-12-04T13:55:49+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T13:51:44+00:00",
 "@islamasalya": "2026-12-04T12:27:17+00:00",
-"Yeni Asır (İzmir)": "2026-12-04T08:39:27+00:00",
-"İstanbul Gazetesi": "2026-12-04T13:43:00+00:00",
+"Yeni Asır (İzmir)": "2026-12-04T14:44:46+00:00",
+"İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
 }
 }
