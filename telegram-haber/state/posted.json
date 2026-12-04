@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"53650d00fd0569b4",
-"95b62e2b7448c2d4",
-"f3268de1ecfd7e55",
 "a1b567edb6cc713a",
 "6010f5d8b130b870",
 "6fd446619a659327",
@@ -2999,37 +2996,12 @@
 "285676106410802c",
 "f7b12d4f34722fe4",
 "1e6aaed787c68991",
-"182f3125948b9d5d"
+"182f3125948b9d5d",
+"ea563794281da945",
+"581143178f2ffb15",
+"02d097cd21776066"
 ],
 "imzalar": [
-[
-"gorusme",
-"kritik",
-"mesaji",
-"nato",
-"rusya",
-"tan",
-"trump",
-"ukrayna"
-],
-[
-"altin",
-"ceyrek",
-"cuma",
-"durum",
-"fiyati",
-"fiyatlari",
-"gram",
-"kac",
-"kadar",
-"kasim",
-"yeniden",
-"yukseliste"
-],
-[
-"deger",
-"izlemeye"
-],
 [
 "119",
 "avrupa",
@@ -8811,6 +8783,34 @@
 "paris",
 "telefon",
 "ten"
+],
+[
+"bein",
+"canli",
+"germain",
+"hangi",
+"izle",
+"izleme",
+"kanalda",
+"linki",
+"maci",
+"paris",
+"psg",
+"saint",
+"sifresiz",
+"sports",
+"toulouse"
+],
+[
+"galatasaray",
+"gollu",
+"kesen",
+"mac",
+"nefes"
+],
+[
+"aksam",
+"gazze"
 ]
 ],
 "son_tarih": {
@@ -8818,11 +8818,11 @@
 "Sonsöz (Ankara)": "2026-12-04T13:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
-"Sözcü Son Dakika": "2026-12-04T17:54:07+00:00",
-"Yeni Şafak Yerel": "2026-12-04T17:55:31+00:00",
+"Sözcü Son Dakika": "2026-12-04T18:55:59+00:00",
+"Yeni Şafak Yerel": "2026-12-04T18:50:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T13:51:44+00:00",
-"@islamasalya": "2026-12-04T17:09:37+00:00",
+"@islamasalya": "2026-12-04T18:56:33+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T16:45:54+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
