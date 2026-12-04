@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"523d6f15d5f5c793",
-"44090948d92587ac",
-"c29d9c301aab0dba",
 "675bc34d2fa32088",
 "92433da4e06e0016",
 "196d2c3f9b0bbe99",
@@ -2999,42 +2996,12 @@
 "430c96dfed52e912",
 "d4f3b0fc46fe9384",
 "76a714c12b4519a6",
-"86350feac0a5e600"
+"86350feac0a5e600",
+"7826ee953f52716f",
+"cb20110651a16300",
+"88b2df6340480770"
 ],
 "imzalar": [
-[
-"deniz",
-"diye",
-"evleri",
-"gectiler",
-"harcayacaklar",
-"harekete",
-"kiyilari",
-"korumak",
-"milyonlar",
-"yutmasin"
-],
-[
-"aciklamasi",
-"akin",
-"bakan",
-"etmek",
-"fon",
-"gurlek",
-"hukuki",
-"iade",
-"kaldirmaz",
-"ortadan",
-"parayi",
-"sorumlulugu",
-"sorusturmasi",
-"ten"
-],
-[
-"besiktasliyiz",
-"bugun",
-"hepimiz"
-],
 [
 "aciklama",
 "besiktas",
@@ -8780,14 +8747,46 @@
 "kuantum",
 "sert",
 "yilin"
+],
+[
+"alarmi",
+"anda",
+"aralik",
+"ayni",
+"den",
+"firtina",
+"geliyor",
+"kar",
+"meteoroloji",
+"saganak"
+],
+[
+"acikladi",
+"akom",
+"beklenen",
+"buz",
+"hava",
+"kar",
+"kesecek",
+"tarihi"
+],
+[
+"dalga",
+"gozalti",
+"hakkinda",
+"karari",
+"kisi",
+"sarigul",
+"sorusturmasinda",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T04:39:00+00:00",
+"Haber Global": "2026-12-04T05:45:00+00:00",
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-03T22:04:05+00:00",
-"Sözcü Son Dakika": "2026-12-04T04:48:00+00:00",
+"Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
+"Sözcü Son Dakika": "2026-12-04T05:55:36+00:00",
 "Yeni Şafak Yerel": "2026-12-04T04:40:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T02:18:21+00:00",
