@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"c375f3673f7c1304",
-"9887b3d2bd9260eb",
-"f50e860a6f22fb00",
 "e8614ec9b551b320",
 "5d84e82ccde9360e",
 "4d82bc999b01afa5",
@@ -2999,33 +2996,12 @@
 "ad91dc0e3b6d0af5",
 "39479cc18fc2bc0b",
 "4394dbc7d0321caf",
-"65ccdfd6f9c8fe8d"
+"65ccdfd6f9c8fe8d",
+"311e46a750eb36c9",
+"496da87ad663722a",
+"e0809d4b16e60b5f"
 ],
 "imzalar": [
-[
-"avciliga",
-"bursa",
-"gecit",
-"kacak"
-],
-[
-"borsa",
-"gunun",
-"ilk",
-"pozitif",
-"seyretti",
-"yarisinda"
-],
-[
-"baslamayi",
-"galibiyetiyle",
-"hedefliyor",
-"hentbol",
-"kadin",
-"milli",
-"takimi",
-"yunanistan"
-],
 [
 "aciklandi",
 "brans",
@@ -8809,19 +8785,44 @@
 [
 "gazze",
 "itibariyle"
+],
+[
+"aldi",
+"can",
+"facia",
+"gece",
+"manisa",
+"yangin",
+"yarisi"
+],
+[
+"guvenlik",
+"korfez",
+"kurulmali",
+"mimarisi",
+"yeni"
+],
+[
+"asansor",
+"bosluguna",
+"dusen",
+"eskisehir",
+"usta",
+"yasamini",
+"yitirdi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T21:45:00+00:00",
+"Haber Global": "2026-12-04T22:49:00+00:00",
 "Sonsöz (Ankara)": "2026-12-04T20:39:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-04T21:50:33+00:00",
-"Yeni Şafak Yerel": "2026-12-04T20:38:27+00:00",
+"Yeni Şafak Yerel": "2026-12-04T22:48:49+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T13:51:44+00:00",
 "@islamasalya": "2026-12-04T21:51:18+00:00",
-"Yeni Asır (İzmir)": "2026-12-04T16:45:54+00:00",
+"Yeni Asır (İzmir)": "2026-12-04T22:32:20+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
 }
