@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"67c9b8dfe2323447",
-"96459a09dcf229df",
-"fc8454be0da5b167",
 "240a1a532bb72d65",
 "9e38dec401e7e9a2",
 "bd7d201a8f2f3eec",
@@ -2999,45 +2996,12 @@
 "e0809d4b16e60b5f",
 "36f6c6ecc1616f94",
 "f92fee05cb5c38d6",
-"5abe1fbe5264e8fb"
+"5abe1fbe5264e8fb",
+"463adebca6c2082f",
+"2fb1ea2857947d8c",
+"56106ba00af2b11d"
 ],
 "imzalar": [
-[
-"bayragina",
-"dokundurtmadi",
-"engeli",
-"filistin",
-"israilli",
-"kokcu",
-"orkun",
-"oyuncuya"
-],
-[
-"anne",
-"apartman",
-"atmis",
-"bosluguna",
-"cikti",
-"cocugu",
-"evladini",
-"katil",
-"katleden",
-"kendi",
-"oldurup",
-"seri",
-"vahsice"
-],
-[
-"besiktas",
-"beyazli",
-"cilesi",
-"dondu",
-"erdi",
-"kafile",
-"siyah",
-"sona",
-"yurda"
-],
 [
 "avrupa",
 "bedirhan",
@@ -8809,19 +8773,44 @@
 "soyer",
 "tahliye",
 "tunc"
+],
+[
+"boguldu",
+"cocugu",
+"izmir",
+"kiz",
+"ogrenciler",
+"yasa",
+"yasindaki"
+],
+[
+"180",
+"agir",
+"bin",
+"cezasi",
+"izmir",
+"kesmenin",
+"onunu",
+"tir"
+],
+[
+"abd",
+"ait",
+"dustu",
+"hurmuz"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-04T23:40:00+00:00",
-"Sonsöz (Ankara)": "2026-12-04T20:39:00+00:00",
+"Sonsöz (Ankara)": "2026-12-04T23:12:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-04T23:51:32+00:00",
-"Yeni Şafak Yerel": "2026-12-04T22:48:49+00:00",
+"Yeni Şafak Yerel": "2026-12-04T23:19:59+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T23:46:57+00:00",
 "@islamasalya": "2026-12-04T21:51:18+00:00",
-"Yeni Asır (İzmir)": "2026-12-04T22:32:20+00:00",
+"Yeni Asır (İzmir)": "2026-12-04T23:09:40+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
 }
