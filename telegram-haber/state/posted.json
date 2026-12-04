@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fb2ac0f094330c9d",
-"726e8911cd0db6e4",
-"0954e21a30bb3843",
 "b9ce33c67702f0c1",
 "9118e5836cd945db",
 "591e979fa1932c9f",
@@ -2999,37 +2996,12 @@
 "2088306c4e89f5d2",
 "79e3315c883fe9d1",
 "d7e91b02264b1536",
-"59dc62dd279f9848"
+"59dc62dd279f9848",
+"c8bcd581b59e5e95",
+"f4cbf282a0061641",
+"430c96dfed52e912"
 ],
 "imzalar": [
-[
-"ali",
-"baskan",
-"erdogan",
-"hocasi",
-"hut",
-"kemal",
-"kur",
-"vefat"
-],
-[
-"anlatildi",
-"bagisinin",
-"caycuma",
-"hayati",
-"onemi",
-"organ"
-],
-[
-"acan",
-"bayragi",
-"besiktas",
-"darbetti",
-"filistin",
-"gurcistan",
-"polisi",
-"taraftarlarini"
-],
 [
 "fon",
 "kritik",
@@ -8778,19 +8750,44 @@
 "olacak",
 "ornek",
 "turkiye"
+],
+[
+"aracinin",
+"aradi",
+"caldi",
+"facebook",
+"kesif",
+"musteri",
+"tekerlegini"
+],
+[
+"cozum",
+"hakkaniyetli",
+"vurgusu"
+],
+[
+"donustu",
+"hatay",
+"hortum",
+"kaldi",
+"mahsur",
+"olustu",
+"saganak",
+"sele",
+"vatandaslar"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T01:48:00+00:00",
+"Haber Global": "2026-12-04T03:45:00+00:00",
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T22:04:05+00:00",
-"Sözcü Son Dakika": "2026-12-04T01:31:44+00:00",
+"Sözcü Son Dakika": "2026-12-04T03:54:08+00:00",
 "Yeni Şafak Yerel": "2026-12-04T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T02:18:21+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
-"Yeni Asır (İzmir)": "2026-12-03T22:38:01+00:00",
+"Yeni Asır (İzmir)": "2026-12-04T03:50:19+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T00:57:11+00:00"
 }
