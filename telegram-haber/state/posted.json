@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b9ce33c67702f0c1",
-"9118e5836cd945db",
-"591e979fa1932c9f",
 "523d6f15d5f5c793",
 "44090948d92587ac",
 "c29d9c301aab0dba",
@@ -2999,35 +2996,12 @@
 "59dc62dd279f9848",
 "c8bcd581b59e5e95",
 "f4cbf282a0061641",
-"430c96dfed52e912"
+"430c96dfed52e912",
+"d4f3b0fc46fe9384",
+"76a714c12b4519a6",
+"86350feac0a5e600"
 ],
 "imzalar": [
-[
-"fon",
-"kritik",
-"krizinde",
-"toplanti"
-],
-[
-"besiktas",
-"karisti",
-"mac",
-"mudahale",
-"oncesi",
-"ortalik",
-"sert",
-"taraftarlarina"
-],
-[
-"avrasya",
-"dolar",
-"ekonomiye",
-"katki",
-"milyar",
-"sagladi",
-"tuneli",
-"yilda"
-],
 [
 "deniz",
 "diye",
@@ -8775,15 +8749,46 @@
 "saganak",
 "sele",
 "vatandaslar"
+],
+[
+"banka",
+"buyuyor",
+"hesaplari",
+"kisisel",
+"panik",
+"sifreler",
+"tehlike",
+"veriler",
+"yapmayin"
+],
+[
+"dan",
+"degerler",
+"durdurdu",
+"faaliyetlerini",
+"karar",
+"menkul",
+"metro",
+"spk",
+"sureyle",
+"yil"
+],
+[
+"alarmi",
+"bitcoin",
+"dususu",
+"kuantum",
+"sert",
+"yilin"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T03:45:00+00:00",
+"Haber Global": "2026-12-04T04:39:00+00:00",
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T22:04:05+00:00",
-"Sözcü Son Dakika": "2026-12-04T03:54:08+00:00",
-"Yeni Şafak Yerel": "2026-12-04T01:00:00+00:00",
+"Sözcü Son Dakika": "2026-12-04T04:48:00+00:00",
+"Yeni Şafak Yerel": "2026-12-04T04:40:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T02:18:21+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
