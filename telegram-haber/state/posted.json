@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ab2951f20aef0e7b",
-"bf075d195cd3d64d",
-"ab66089241494a17",
 "576218328db5d03a",
 "862dadad863bb5fd",
 "0116dcca8c4c2126",
@@ -2999,36 +2996,12 @@
 "74ac8e11c4c2e041",
 "a5469850d7261f21",
 "a4f3d9ff9a4c8f39",
-"21499b7ebc92076f"
+"21499b7ebc92076f",
+"9fb3257d5a9c6121",
+"19df02b754837144",
+"dc5ad4f58d8eb01d"
 ],
 "imzalar": [
-[
-"gazete",
-"karar",
-"resmi",
-"secildi",
-"uye",
-"yargitay"
-],
-[
-"bagcilar",
-"berber",
-"cocuk",
-"dukkanina",
-"iki",
-"saldiri",
-"silahli",
-"yaralandi"
-],
-[
-"buyuk",
-"den",
-"puaninda",
-"sicrama",
-"turkiye",
-"uefa",
-"ulke"
-],
 [
 "casusluk",
 "darbesi",
@@ -8817,6 +8790,32 @@
 "simdi",
 "ydi",
 "yuzune"
+],
+[
+"gazze",
+"insanlik"
+],
+[
+"adimdir",
+"celik",
+"izleme",
+"komisyonu",
+"mesaji",
+"parti",
+"sozcusu",
+"stratejik",
+"sureci",
+"ten",
+"terorsuz",
+"turkiye"
+],
+[
+"geliyor",
+"hatti",
+"hizli",
+"istanbul",
+"tren",
+"yeni"
 ]
 ],
 "son_tarih": {
@@ -8824,11 +8823,11 @@
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
-"Sözcü Son Dakika": "2026-12-04T11:55:10+00:00",
-"Yeni Şafak Yerel": "2026-12-04T11:52:59+00:00",
+"Sözcü Son Dakika": "2026-12-04T12:55:11+00:00",
+"Yeni Şafak Yerel": "2026-12-04T12:51:50+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T11:53:27+00:00",
-"@islamasalya": "2026-12-04T10:40:17+00:00",
+"@islamasalya": "2026-12-04T12:27:17+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T08:39:27+00:00",
 "İstanbul Gazetesi": "2026-12-04T09:51:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
