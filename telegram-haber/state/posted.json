@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"dab8bfa273c0944d",
-"c9df1a2227e05ff4",
-"2b186c4f27a2bfcf",
-"ce531424b19a0d55",
 "63b93d3cad3107b9",
 "57a713870091a883",
 "fb2ac0f094330c9d",
@@ -2999,37 +2995,13 @@
 "258cdf2fbd22071e",
 "db5ad395d536d1b2",
 "2b2254ecc2bdd738",
-"2d77bcf74a53d75d"
+"2d77bcf74a53d75d",
+"bc1b19de1ab10a8f",
+"4eadfca597bad2cb",
+"2088306c4e89f5d2",
+"79e3315c883fe9d1"
 ],
 "imzalar": [
-[
-"belli",
-"borsa",
-"gunu",
-"istanbul",
-"kapatti",
-"kazandiran",
-"sektor",
-"yukselisle"
-],
-[
-"calismalari",
-"dau",
-"iletisim",
-"konferansi",
-"medya",
-"tamamlandi",
-"uluslararasi"
-],
-[
-"arabistan",
-"birligi",
-"dan",
-"sanayide",
-"savunma",
-"suudi",
-"turkiye"
-],
 [
 "anlamli",
 "cuma",
@@ -8786,20 +8758,48 @@
 "uyarisi",
 "yapay",
 "zeka"
+],
+[
+"3900",
+"aldi",
+"buyuk",
+"cetelerin",
+"cezaevini",
+"elindeki",
+"geri",
+"kacmisti",
+"kisi",
+"ordu"
+],
+[
+"arabistan",
+"devreye",
+"erken",
+"girdi",
+"saldiri",
+"sistemi",
+"suudi",
+"uyari"
+],
+[
+"aciklarinda",
+"antalya",
+"buyuklugunde",
+"deprem"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-03T23:42:00+00:00",
-"Sonsöz (Ankara)": "2026-12-03T23:04:00+00:00",
+"Haber Global": "2026-12-04T01:48:00+00:00",
+"Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T22:04:05+00:00",
-"Sözcü Son Dakika": "2026-12-03T23:16:23+00:00",
+"Sözcü Son Dakika": "2026-12-04T01:31:44+00:00",
 "Yeni Şafak Yerel": "2026-12-03T21:52:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-03T21:23:02+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T22:38:01+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
-"Kandilli Rasathanesi": "2026-12-03T23:35:17+00:00"
+"Kandilli Rasathanesi": "2026-12-04T00:57:11+00:00"
 }
 }
