@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"63b93d3cad3107b9",
-"57a713870091a883",
 "fb2ac0f094330c9d",
 "726e8911cd0db6e4",
 "0954e21a30bb3843",
@@ -2999,32 +2997,11 @@
 "bc1b19de1ab10a8f",
 "4eadfca597bad2cb",
 "2088306c4e89f5d2",
-"79e3315c883fe9d1"
+"79e3315c883fe9d1",
+"d7e91b02264b1536",
+"59dc62dd279f9848"
 ],
 "imzalar": [
-[
-"anlamli",
-"cuma",
-"duali",
-"guzel",
-"kasim",
-"kisa",
-"mesajlari",
-"resimli",
-"sozleri"
-],
-[
-"basliyor",
-"donemi",
-"fon",
-"nihai",
-"olagan",
-"sorusturmasinda",
-"tamamlanacak",
-"tasfiye",
-"tasfiyeler",
-"yarin"
-],
 [
 "ali",
 "baskan",
@@ -8786,6 +8763,21 @@
 "antalya",
 "buyuklugunde",
 "deprem"
+],
+[
+"ayin",
+"kavuklu",
+"musameresi",
+"pisekar",
+"semeresi"
+],
+[
+"bursa",
+"calisma",
+"dan",
+"olacak",
+"ornek",
+"turkiye"
 ]
 ],
 "son_tarih": {
@@ -8794,9 +8786,9 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-03T22:04:05+00:00",
 "Sözcü Son Dakika": "2026-12-04T01:31:44+00:00",
-"Yeni Şafak Yerel": "2026-12-03T21:52:44+00:00",
+"Yeni Şafak Yerel": "2026-12-04T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-03T21:23:02+00:00",
+"Olay (Bursa)": "2026-12-04T02:18:21+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
 "Yeni Asır (İzmir)": "2026-12-03T22:38:01+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
