@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"675bc34d2fa32088",
-"92433da4e06e0016",
-"196d2c3f9b0bbe99",
-"9fa89f884ef1e03f",
 "e266c5467179ca39",
 "ddcaf524be6ff225",
 "2ade737f1c390c07",
@@ -2999,32 +2995,13 @@
 "86350feac0a5e600",
 "7826ee953f52716f",
 "cb20110651a16300",
-"88b2df6340480770"
+"88b2df6340480770",
+"6e3d33e8cb986739",
+"4c31b6581c6e2a04",
+"8cdb1438d02a43f8",
+"8d38619f60139829"
 ],
 "imzalar": [
-[
-"aciklama",
-"besiktas",
-"ilk",
-"olaylar",
-"skandal",
-"sonrasi",
-"tan"
-],
-[
-"besiktas",
-"devam",
-"edemedi",
-"maca",
-"sakatlik",
-"talihsiz"
-],
-[
-"besiktas",
-"dev",
-"tan",
-"zafer"
-],
 [
 "atarak",
 "bayiltti",
@@ -8779,20 +8756,49 @@
 "sarigul",
 "sorusturmasinda",
 "yeni"
+],
+[
+"akimi",
+"canindan",
+"cekirdegi",
+"genc",
+"kayisi",
+"tiktok",
+"yiyen",
+"yuzunden"
+],
+[
+"ilk",
+"izleme",
+"kez",
+"komisyonu",
+"terorsuz",
+"toplanacak",
+"turkiye"
+],
+[
+"alarmi",
+"altin",
+"degisiyor",
+"dengeler",
+"kritik",
+"oncesi",
+"piyasalarda",
+"veri"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T05:45:00+00:00",
+"Haber Global": "2026-12-04T06:49:00+00:00",
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
-"Sözcü Son Dakika": "2026-12-04T05:55:36+00:00",
-"Yeni Şafak Yerel": "2026-12-04T04:40:15+00:00",
+"Sözcü Son Dakika": "2026-12-04T06:47:17+00:00",
+"Yeni Şafak Yerel": "2026-12-04T06:50:47+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T02:18:21+00:00",
 "@islamasalya": "2026-12-03T18:42:38+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T03:50:19+00:00",
 "İstanbul Gazetesi": "2026-12-03T16:39:00+00:00",
-"Kandilli Rasathanesi": "2026-12-04T00:57:11+00:00"
+"Kandilli Rasathanesi": "2026-12-04T06:03:51+00:00"
 }
 }
