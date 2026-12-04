@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"2b8ec509f91f7b4c",
-"73e81b48ab764218",
-"0b221c831d2b4bd8",
 "376301bddfcd7e33",
 "6853414579c970cc",
 "9357bb9e80d14c93",
@@ -2999,34 +2996,12 @@
 "a44ed994168ccc70",
 "2119396a05d6d808",
 "2d99c2d3a852ac83",
-"a89c32cab2e4b89e"
+"a89c32cab2e4b89e",
+"cf5f55a3e9ecc9d4",
+"ef4faf132c6d6d79",
+"686deca49ba4c682"
 ],
 "imzalar": [
-[
-"alkisli",
-"besiktas",
-"butce",
-"galibiyetine",
-"komisyonunda",
-"kutlama",
-"plan"
-],
-[
-"kacirdim",
-"kokcu",
-"orkun",
-"penalti",
-"uzun",
-"zaman"
-],
-[
-"avrupa",
-"durum",
-"hafta",
-"muhtesem",
-"puaninda",
-"ulke"
-],
 [
 "kumar",
 "manisa",
@@ -8802,19 +8777,53 @@
 "ortaya",
 "oturan",
 "sariyer"
+],
+[
+"basliyor",
+"cezalar",
+"davasi",
+"gaziemir",
+"iste",
+"istenen",
+"izmir",
+"kooperatifi",
+"yapi"
+],
+[
+"ayrilik",
+"belozoglu",
+"emre",
+"fenerbahce",
+"karari",
+"onay",
+"surpriz",
+"verdi"
+],
+[
+"anlama",
+"ceken",
+"daki",
+"den",
+"deprem",
+"dikkat",
+"geliyor",
+"gorur",
+"hatay",
+"naci",
+"yorum"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T06:49:00+00:00",
+"Haber Global": "2026-12-04T08:41:00+00:00",
 "Sonsöz (Ankara)": "2026-12-04T01:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T05:45:02+00:00",
 "Sözcü Son Dakika": "2026-12-04T08:54:00+00:00",
 "Yeni Şafak Yerel": "2026-12-04T08:54:32+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-04T02:18:21+00:00",
+"Olay (Bursa)": "2026-12-04T08:56:28+00:00",
 "@islamasalya": "2026-12-04T08:33:52+00:00",
-"Yeni Asır (İzmir)": "2026-12-04T03:50:19+00:00",
+"Yeni Asır (İzmir)": "2026-12-04T08:39:27+00:00",
 "İstanbul Gazetesi": "2026-12-04T07:51:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T06:03:51+00:00"
 }
