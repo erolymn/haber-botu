@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"067c16e6aeacb4e9",
-"296c38b053203eb7",
-"97c13ee9c0e6b88d",
 "0df62588073eedcb",
 "4c0bc0427328e19e",
 "9923b58451ca1dbb",
@@ -2999,39 +2996,12 @@
 "b33e9b243449bb4b",
 "d293ed5c2d4aacb4",
 "f1b0f466b3f15211",
-"a2ea98cfd96c448b"
+"a2ea98cfd96c448b",
+"564be6a2e0a20dde",
+"5d79abc1daa6c358",
+"97bd985ad716636f"
 ],
 "imzalar": [
-[
-"faaliyete",
-"geciyor",
-"hat",
-"kapaliydi",
-"petrol",
-"saglayacak",
-"turkiye",
-"yeniden",
-"yildir"
-],
-[
-"basin",
-"bik",
-"genel",
-"kararlar",
-"kritik",
-"kurulu",
-"nda",
-"sektoru"
-],
-[
-"balikcilik",
-"bogazi",
-"endustriyel",
-"istanbul",
-"nda",
-"sinirlandirilmali",
-"tudav"
-],
 [
 "antalya",
 "butce",
@@ -8790,11 +8760,40 @@
 "sozler",
 "temsilciler",
 "vurdu"
+],
+[
+"abb",
+"cocuk",
+"den",
+"dis",
+"edildi",
+"egitimi",
+"miniklere",
+"muayene",
+"sagligi"
+],
+[
+"altin",
+"ele",
+"sahte",
+"sebekesi",
+"verdi",
+"yakayi"
+],
+[
+"ekipler",
+"gecti",
+"harekete",
+"ilde",
+"olumleri",
+"pes",
+"pese",
+"tavuk"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-05T02:04:00+00:00",
-"Sonsöz (Ankara)": "2026-12-05T01:20:00+00:00",
+"Haber Global": "2026-12-05T03:51:00+00:00",
+"Sonsöz (Ankara)": "2026-12-05T02:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-05T02:48:07+00:00",
@@ -8802,7 +8801,7 @@
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T02:16:17+00:00",
 "@islamasalya": "2026-12-04T21:51:18+00:00",
-"Yeni Asır (İzmir)": "2026-12-04T23:09:40+00:00",
+"Yeni Asır (İzmir)": "2026-12-05T03:50:24+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-04T10:04:25+00:00"
 }
