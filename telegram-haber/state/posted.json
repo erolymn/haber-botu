@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"0fa3cd15b0db19e2",
-"0f43e468646e1d10",
-"64a2f18343be7ac1",
 "6d97b73a031e596c",
 "6b918adcc3f3439a",
 "61b2754549a3c2fb",
@@ -2999,40 +2996,12 @@
 "56106ba00af2b11d",
 "6a118575ffbfc805",
 "8eebf03de84a03f1",
-"a78bfbd3fd2b5c04"
+"a78bfbd3fd2b5c04",
+"bfeefe39d29059a6",
+"462cb5536e238ae6",
+"b33e9b243449bb4b"
 ],
 "imzalar": [
-[
-"avrupa",
-"guresci",
-"mili",
-"osman",
-"sampiyonu",
-"simsek"
-],
-[
-"avantajli",
-"emekliye",
-"fazla",
-"formulu",
-"gundemde",
-"gunu",
-"kademeli",
-"prim",
-"zam"
-],
-[
-"bayragini",
-"birakmadilar",
-"davranis",
-"genc",
-"iki",
-"kizdan",
-"nevsehir",
-"ornek",
-"turk",
-"yerde"
-],
 [
 "anilan",
 "kavsakta",
@@ -8796,15 +8765,39 @@
 "supheli",
 "vize",
 "yakalandi"
+],
+[
+"denemesi",
+"nukleer",
+"savas"
+],
+[
+"baskani",
+"belediye",
+"calisanini",
+"darbetti",
+"kardesi",
+"kirikkale",
+"saglik",
+"yegeni"
+],
+[
+"agir",
+"carpti",
+"dorseye",
+"kayseri",
+"otomobil",
+"surucu",
+"yarali"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-05T00:51:00+00:00",
-"Sonsöz (Ankara)": "2026-12-05T00:00:00+00:00",
+"Haber Global": "2026-12-05T01:26:00+00:00",
+"Sonsöz (Ankara)": "2026-12-05T01:20:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-04T23:58:55+00:00",
-"Yeni Şafak Yerel": "2026-12-04T23:19:59+00:00",
+"Yeni Şafak Yerel": "2026-12-05T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T23:46:57+00:00",
 "@islamasalya": "2026-12-04T21:51:18+00:00",
