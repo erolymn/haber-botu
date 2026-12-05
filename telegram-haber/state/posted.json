@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d2c2446304a65b3e",
-"67a6559ea61beabd",
-"3a0fbf5fe7d71f6f",
 "a40e771ff7f61296",
 "e2936f1e4c7fe353",
 "b637c9165a35a533",
@@ -2999,40 +2996,12 @@
 "1bd1282cb362d318",
 "ca14a80583498d2e",
 "50dd5b162af20be3",
-"48835c3ad92300a2"
+"48835c3ad92300a2",
+"80f4a6557496498c",
+"dc5ff80eed569a5c",
+"60528c9742b614da"
 ],
 "imzalar": [
-[
-"ardindan",
-"batum",
-"besiktas",
-"gerginlik",
-"girisimi",
-"havalimani",
-"israilli",
-"macinin",
-"nda",
-"provokasyon",
-"taraftarlardan"
-],
-[
-"arasinda",
-"can",
-"iki",
-"kamyon",
-"sikisarak",
-"verdi"
-],
-[
-"edirne",
-"kar",
-"kesimleri",
-"kirklareli",
-"nin",
-"uyarisi",
-"yagisi",
-"yuksek"
-],
 [
 "basladi",
 "bilet",
@@ -8801,6 +8770,36 @@
 "milli",
 "takimi",
 "yenildi"
+],
+[
+"bursa",
+"feci",
+"gecerken",
+"karsina",
+"kaza",
+"yolun"
+],
+[
+"220",
+"bin",
+"ceza",
+"hirsizlik",
+"kentte",
+"kesildi",
+"konteyner"
+],
+[
+"aile",
+"bakin",
+"bitti",
+"damadini",
+"izmir",
+"kanli",
+"kavgasi",
+"kayinpeder",
+"neresinden",
+"tufekle",
+"vurdu"
 ]
 ],
 "son_tarih": {
@@ -8808,12 +8807,12 @@
 "Sonsöz (Ankara)": "2026-12-05T19:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
-"Sözcü Son Dakika": "2026-12-05T21:47:22+00:00",
+"Sözcü Son Dakika": "2026-12-05T22:19:00+00:00",
 "Yeni Şafak Yerel": "2026-12-05T20:53:25+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-05T13:54:51+00:00",
+"Olay (Bursa)": "2026-12-05T22:14:15+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
-"Yeni Asır (İzmir)": "2026-12-05T08:48:38+00:00",
+"Yeni Asır (İzmir)": "2026-12-05T22:32:37+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
