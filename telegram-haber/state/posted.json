@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"240a1a532bb72d65",
-"9e38dec401e7e9a2",
-"bd7d201a8f2f3eec",
 "0fa3cd15b0db19e2",
 "0f43e468646e1d10",
 "64a2f18343be7ac1",
@@ -2999,39 +2996,12 @@
 "5abe1fbe5264e8fb",
 "463adebca6c2082f",
 "2fb1ea2857947d8c",
-"56106ba00af2b11d"
+"56106ba00af2b11d",
+"6a118575ffbfc805",
+"8eebf03de84a03f1",
+"a78bfbd3fd2b5c04"
 ],
 "imzalar": [
-[
-"avrupa",
-"bedirhan",
-"dunya",
-"ersayar",
-"hedefi",
-"kez",
-"sampiyonlugu",
-"sampiyonu",
-"ucuncu"
-],
-[
-"besiktas",
-"birlik",
-"dayanisma",
-"ekiplerinden",
-"gokcen",
-"heas",
-"kafilesine",
-"karsilamasi",
-"sabiha"
-],
-[
-"ankara",
-"bakanligi",
-"buyukelcisi",
-"cagrildi",
-"disisleri",
-"gurcistan"
-],
 [
 "avrupa",
 "guresci",
@@ -8798,14 +8768,42 @@
 "ait",
 "dustu",
 "hurmuz"
+],
+[
+"besiktas",
+"karisti",
+"maci",
+"ortalik",
+"panathinaikos",
+"polis",
+"sonrasi",
+"yarali"
+],
+[
+"aciliyor",
+"ankara",
+"basladi",
+"basvurular",
+"cocuklar",
+"kutuphanesi",
+"oyuncak"
+],
+[
+"edirne",
+"merkezine",
+"saldiri",
+"silahli",
+"supheli",
+"vize",
+"yakalandi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-04T23:40:00+00:00",
-"Sonsöz (Ankara)": "2026-12-04T23:12:00+00:00",
+"Haber Global": "2026-12-05T00:51:00+00:00",
+"Sonsöz (Ankara)": "2026-12-05T00:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
-"Sözcü Son Dakika": "2026-12-04T23:51:32+00:00",
+"Sözcü Son Dakika": "2026-12-04T23:58:55+00:00",
 "Yeni Şafak Yerel": "2026-12-04T23:19:59+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-04T23:46:57+00:00",
