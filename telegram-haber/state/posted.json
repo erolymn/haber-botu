@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6d97b73a031e596c",
-"6b918adcc3f3439a",
-"61b2754549a3c2fb",
 "067c16e6aeacb4e9",
 "296c38b053203eb7",
 "97c13ee9c0e6b88d",
@@ -2999,36 +2996,12 @@
 "a78bfbd3fd2b5c04",
 "bfeefe39d29059a6",
 "462cb5536e238ae6",
-"b33e9b243449bb4b"
+"b33e9b243449bb4b",
+"d293ed5c2d4aacb4",
+"f1b0f466b3f15211",
+"a2ea98cfd96c448b"
 ],
 "imzalar": [
-[
-"anilan",
-"kavsakta",
-"kaza",
-"kazalarla",
-"yillardir"
-],
-[
-"250",
-"alsancak",
-"altyapi",
-"dan",
-"izsu",
-"liralik",
-"milyon",
-"tamamlandi",
-"yatirimi",
-"yuzde"
-],
-[
-"alihan",
-"kuris",
-"orgutu",
-"sorusturmasinda",
-"suc",
-"tutuklama"
-],
 [
 "faaliyete",
 "geciyor",
@@ -8789,17 +8762,45 @@
 "otomobil",
 "surucu",
 "yarali"
+],
+[
+"138",
+"ceo",
+"hatirlamiyorum",
+"huang",
+"ifadesinde",
+"kez",
+"nvidia"
+],
+[
+"bursa",
+"geliyor",
+"hat",
+"metro",
+"otonom"
+],
+[
+"abd",
+"ceo",
+"damga",
+"huang",
+"ifadesine",
+"meclisindeki",
+"nvidia",
+"sozler",
+"temsilciler",
+"vurdu"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-05T01:26:00+00:00",
+"Haber Global": "2026-12-05T02:04:00+00:00",
 "Sonsöz (Ankara)": "2026-12-05T01:20:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
-"Sözcü Son Dakika": "2026-12-04T23:58:55+00:00",
+"Sözcü Son Dakika": "2026-12-05T02:48:07+00:00",
 "Yeni Şafak Yerel": "2026-12-05T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-04T23:46:57+00:00",
+"Olay (Bursa)": "2026-12-05T02:16:17+00:00",
 "@islamasalya": "2026-12-04T21:51:18+00:00",
 "Yeni Asır (İzmir)": "2026-12-04T23:09:40+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
