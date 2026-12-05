@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b473b2cb56fa8cc1",
-"aa7f7b0820f7c342",
-"88395ecc5041e22e",
 "6c5a559c6994ad0b",
 "78b5a3dfef398c50",
 "103d63ef479ad5ea",
@@ -2999,31 +2996,12 @@
 "5205ba39a89895dc",
 "9be3f563e026d271",
 "ffaa213611ec561a",
-"450fc41e502fba7f"
+"450fc41e502fba7f",
+"b1c84fc1e1a4690e",
+"9bd4f979c3f67120",
+"e1c29b2915aaac3f"
 ],
 "imzalar": [
-[
-"ellerde",
-"emin",
-"erbil",
-"osmanlica",
-"yazmalari"
-],
-[
-"aciklamasi",
-"den",
-"imf",
-"turkiye"
-],
-[
-"cifti",
-"feto",
-"izmir",
-"kandirdilar",
-"tutuklama",
-"yalaniyla",
-"yasli"
-],
 [
 "carpisti",
 "gaziantep",
@@ -8811,6 +8789,31 @@
 "gunde",
 "kaldirdi",
 "kupa"
+],
+[
+"yorum"
+],
+[
+"bakin",
+"bursa",
+"edildi",
+"gida",
+"harci",
+"koftede",
+"lahmacun",
+"skandali",
+"tespit"
+],
+[
+"basvurusu",
+"dosyasinda",
+"feth",
+"gelisme",
+"kabais",
+"kabir",
+"kritik",
+"rojin",
+"yapilacak"
 ]
 ],
 "son_tarih": {
@@ -8819,10 +8822,10 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-05T10:57:37+00:00",
-"Yeni Şafak Yerel": "2026-12-05T11:58:35+00:00",
+"Yeni Şafak Yerel": "2026-12-05T12:58:06+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-05T09:58:24+00:00",
-"@islamasalya": "2026-12-05T11:12:19+00:00",
+"Olay (Bursa)": "2026-12-05T12:57:31+00:00",
+"@islamasalya": "2026-12-05T12:37:28+00:00",
 "Yeni Asır (İzmir)": "2026-12-05T08:48:38+00:00",
 "İstanbul Gazetesi": "2026-12-05T09:52:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
