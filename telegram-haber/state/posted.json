@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e40f8fcb699916c0",
-"75845e0dd5d2884e",
-"5ffe9749505977d2",
 "16b482d4cdbd43a5",
 "379b496dcf28796d",
 "f76634fe81be55f3",
@@ -2999,42 +2996,12 @@
 "fc8ca3580dd7175b",
 "919cd912c6cbf315",
 "30d153335dba29e7",
-"a44414b4c08b118a"
+"a44414b4c08b118a",
+"7b6b3ae6d215b307",
+"fa51002c6d0b4ace",
+"c039ce8520245311"
 ],
 "imzalar": [
-[
-"ayari",
-"bozuk",
-"elleme",
-"kapisina",
-"muhur",
-"otomotiv",
-"pahaliya",
-"patladi",
-"servisinin",
-"sozleri",
-"vuruldu"
-],
-[
-"aile",
-"bakanligi",
-"baslatildi",
-"calisma",
-"cocugu",
-"gorevli",
-"hizmetler",
-"kiz",
-"personel",
-"sosyal"
-],
-[
-"bolu",
-"cocugu",
-"gorevli",
-"kayboldu",
-"kiz",
-"yedigoller"
-],
 [
 "bakan",
 "bolgeye",
@@ -8799,6 +8766,54 @@
 "yabanci",
 "yildiz",
 "yollar"
+],
+[
+"affetmeyecegiz",
+"allah",
+"artik",
+"asla",
+"bize",
+"bizim",
+"cunku",
+"elinden",
+"etmesinler",
+"gelmesine",
+"hava",
+"hicbir",
+"insanlik",
+"insanliktan",
+"once",
+"ragmen",
+"sey",
+"soz",
+"sozumuz",
+"tek",
+"yapmayanlari",
+"yillar"
+],
+[
+"2028",
+"belli",
+"elemeleri",
+"euro",
+"futbol",
+"milli",
+"nin",
+"olacak",
+"rakipleri",
+"takimi",
+"yarin"
+],
+[
+"ayaga",
+"bina",
+"bolgeyi",
+"bosaltilan",
+"bursa",
+"geldi",
+"hale",
+"kaldiran",
+"patlama"
 ]
 ],
 "son_tarih": {
@@ -8807,10 +8822,10 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-05T07:50:34+00:00",
-"Yeni Şafak Yerel": "2026-12-05T08:56:53+00:00",
+"Yeni Şafak Yerel": "2026-12-05T09:57:49+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-05T07:57:32+00:00",
-"@islamasalya": "2026-12-05T05:15:43+00:00",
+"Olay (Bursa)": "2026-12-05T09:58:24+00:00",
+"@islamasalya": "2026-12-05T09:51:08+00:00",
 "Yeni Asır (İzmir)": "2026-12-05T08:48:38+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
