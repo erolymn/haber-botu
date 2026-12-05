@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a624e3056e8ab5bd",
-"c6f6346584501baa",
-"2d6745c2dd0ecb44",
 "71111974a1480d9b",
 "79b1bdf3b37021b3",
 "2b2304d6306e2cca",
@@ -2999,36 +2996,12 @@
 "528284e917a4ca99",
 "54216e73ea2c5063",
 "a545c6820ffe9db6",
-"f31d4b1ded7dde8b"
+"f31d4b1ded7dde8b",
+"8251b56b10fc7ef2",
+"71f1d8e2bdda3f3f",
+"fd5a676ebd956852"
 ],
 "imzalar": [
-[
-"aciklandi",
-"degerli",
-"dunyanin",
-"listede",
-"otomobil",
-"sirketi",
-"turk",
-"ureticisi"
-],
-[
-"binlerce",
-"durus",
-"kalir",
-"miras",
-"yurege"
-],
-[
-"gecti",
-"hayatta",
-"infaza",
-"intikam",
-"kadin",
-"kalan",
-"planina",
-"ragmen"
-],
 [
 "allah",
 "davayi",
@@ -8791,15 +8764,49 @@
 "gol",
 "greenwood",
 "macti"
+],
+[
+"2030",
+"acikladi",
+"araliyoruz",
+"bakan",
+"bayraktar",
+"donemin",
+"kapisini",
+"madencilikte",
+"vizyonunu",
+"yeni"
+],
+[
+"aciklama",
+"bahceli",
+"cagri",
+"den",
+"devlet",
+"diplomasi",
+"getirin",
+"ilgili",
+"imamoglu",
+"meclis",
+"nun",
+"ozel",
+"ozgur"
+],
+[
+"belozoglu",
+"emre",
+"hala",
+"ligde",
+"mac"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-05T18:50:00+00:00",
 "Sonsöz (Ankara)": "2026-12-05T11:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
-"Sözcü Son Dakika": "2026-12-05T18:50:02+00:00",
-"Yeni Şafak Yerel": "2026-12-05T18:45:24+00:00",
+"Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
+"Sözcü Son Dakika": "2026-12-05T19:51:08+00:00",
+"Yeni Şafak Yerel": "2026-12-05T19:34:53+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T13:54:51+00:00",
 "@islamasalya": "2026-12-05T17:18:59+00:00",
