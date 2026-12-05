@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"27dec9edee10db60",
-"291d2e4660232de1",
-"49ea12004bc28d53",
 "76873f597f314e34",
 "68ee8a3a4f2b3b12",
 "de8f0c4a1d7c2c2e",
@@ -2999,37 +2996,12 @@
 "c0dda7a593ab7cdd",
 "167410b6e5011f9b",
 "d41e9141877e298d",
-"ee3e4bde91686548"
+"ee3e4bde91686548",
+"8aafa2ae0ec8bd38",
+"690576a78af92c45",
+"42b7ec336920b74b"
 ],
 "imzalar": [
-[
-"aktuel",
-"bim",
-"gunu",
-"indirimli",
-"kasim",
-"katalogu",
-"neler",
-"pazar",
-"raflarinda",
-"urunler"
-],
-[
-"bedel",
-"korkmayiz",
-"odemekten"
-],
-[
-"adim",
-"askeri",
-"ittifaki",
-"komutanlik",
-"kritik",
-"kuruluyor",
-"mekke",
-"nda",
-"ortak"
-],
 [
 "2027",
 "butcesi",
@@ -8793,18 +8765,41 @@
 "kullaniminda",
 "ruzgar",
 "tersine"
+],
+[
+"gazze"
+],
+[
+"basliyor",
+"donem",
+"kafe",
+"plastik",
+"restoranlarda",
+"turkiye",
+"yasagi",
+"yeni"
+],
+[
+"500",
+"baligin",
+"degisti",
+"fiyatlar",
+"kilosu",
+"liraya",
+"tezgahlarda",
+"yukseldi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-05T04:50:00+00:00",
-"Sonsöz (Ankara)": "2026-12-05T02:00:00+00:00",
+"Sonsöz (Ankara)": "2026-12-05T05:57:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
-"Sözcü Son Dakika": "2026-12-05T04:57:18+00:00",
+"Sözcü Son Dakika": "2026-12-05T05:58:02+00:00",
 "Yeni Şafak Yerel": "2026-12-05T04:43:17+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T02:16:17+00:00",
-"@islamasalya": "2026-12-04T21:51:18+00:00",
+"@islamasalya": "2026-12-05T05:15:43+00:00",
 "Yeni Asır (İzmir)": "2026-12-05T03:50:24+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
