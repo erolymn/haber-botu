@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6c5a559c6994ad0b",
-"78b5a3dfef398c50",
-"103d63ef479ad5ea",
 "03432231c78d2c94",
 "b1c25fb4e1d2c22b",
 "dcd48b3c5f3c524b",
@@ -2999,32 +2996,12 @@
 "450fc41e502fba7f",
 "b1c84fc1e1a4690e",
 "9bd4f979c3f67120",
-"e1c29b2915aaac3f"
+"e1c29b2915aaac3f",
+"b5f6dcb49de63f50",
+"9c0c3fe4aebfe6d4",
+"9f26e3b4e50b9be7"
 ],
 "imzalar": [
-[
-"carpisti",
-"gaziantep",
-"kisi",
-"otomobiller",
-"yaralandi"
-],
-[
-"avinda",
-"bursaspor",
-"puan",
-"sampiyonluk",
-"yolunda"
-],
-[
-"anlari",
-"cikti",
-"gozyaslarini",
-"kurtarilma",
-"ortaya",
-"sofor",
-"tutamadi"
-],
 [
 "acik",
 "ara",
@@ -8814,6 +8791,28 @@
 "kritik",
 "rojin",
 "yapilacak"
+],
+[
+"bursa",
+"daki",
+"destekcilerini",
+"losev",
+"unutmadi"
+],
+[
+"besiktas",
+"mesaisi",
+"samsunspor",
+"tamamlandi"
+],
+[
+"demirel",
+"gaziantep",
+"konustu",
+"konyaspor",
+"palut",
+"tumosan",
+"yendi"
 ]
 ],
 "son_tarih": {
@@ -8821,10 +8820,10 @@
 "Sonsöz (Ankara)": "2026-12-05T11:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
-"Sözcü Son Dakika": "2026-12-05T10:57:37+00:00",
-"Yeni Şafak Yerel": "2026-12-05T12:58:06+00:00",
+"Sözcü Son Dakika": "2026-12-05T13:56:33+00:00",
+"Yeni Şafak Yerel": "2026-12-05T13:58:04+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-05T12:57:31+00:00",
+"Olay (Bursa)": "2026-12-05T13:54:51+00:00",
 "@islamasalya": "2026-12-05T12:37:28+00:00",
 "Yeni Asır (İzmir)": "2026-12-05T08:48:38+00:00",
 "İstanbul Gazetesi": "2026-12-05T09:52:00+00:00",
