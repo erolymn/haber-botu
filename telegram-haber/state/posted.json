@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"30f1aa175ddd113b",
-"54261a559f6009d1",
-"be41f5b711beaa1a",
 "a624e3056e8ab5bd",
 "c6f6346584501baa",
 "2d6745c2dd0ecb44",
@@ -2999,33 +2996,12 @@
 "baa7520c72e53e7d",
 "1bd97e89bcce9651",
 "de59ba8cafd80826",
-"528284e917a4ca99"
+"528284e917a4ca99",
+"54216e73ea2c5063",
+"a545c6820ffe9db6",
+"f31d4b1ded7dde8b"
 ],
 "imzalar": [
-[
-"edecek",
-"erzurumspor",
-"fenerbahce",
-"konuk"
-],
-[
-"bagli",
-"besiktas",
-"derbisine",
-"galatasaray",
-"transfer"
-],
-[
-"edirne",
-"gok",
-"gurultulu",
-"kirklareli",
-"kodlu",
-"nedeniyle",
-"saganak",
-"sari",
-"uyari"
-],
 [
 "aciklandi",
 "degerli",
@@ -8784,15 +8760,46 @@
 "fenerbahce",
 "puan",
 "yukseldi"
+],
+[
+"bizi",
+"ceken",
+"den",
+"dikkat",
+"fenerbahce",
+"itiraf",
+"maci",
+"nuri",
+"sahin",
+"sey",
+"sonrasi",
+"tek",
+"zorlayan"
+],
+[
+"fenerbahce",
+"kaleden",
+"nuri",
+"sahin",
+"tutmak",
+"uzak",
+"zor"
+],
+[
+"atmamiz",
+"gereken",
+"gol",
+"greenwood",
+"macti"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-05T08:47:00+00:00",
+"Haber Global": "2026-12-05T18:50:00+00:00",
 "Sonsöz (Ankara)": "2026-12-05T11:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
-"Sözcü Son Dakika": "2026-12-05T17:58:57+00:00",
-"Yeni Şafak Yerel": "2026-12-05T17:56:00+00:00",
+"Sözcü Son Dakika": "2026-12-05T18:50:02+00:00",
+"Yeni Şafak Yerel": "2026-12-05T18:45:24+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T13:54:51+00:00",
 "@islamasalya": "2026-12-05T17:18:59+00:00",
