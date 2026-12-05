@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a262695b00f461ea",
-"304d9b2ed77109cf",
-"9e34b400b5fcc8e7",
 "d2c2446304a65b3e",
 "67a6559ea61beabd",
 "3a0fbf5fe7d71f6f",
@@ -2999,31 +2996,12 @@
 "6ee0943ed1c1784a",
 "2ff099e861354ce2",
 "22478899b27fd40c",
-"1bd1282cb362d318"
+"1bd1282cb362d318",
+"ca14a80583498d2e",
+"50dd5b162af20be3",
+"48835c3ad92300a2"
 ],
 "imzalar": [
-[
-"bitmiyor",
-"etmeler",
-"filistin",
-"veda"
-],
-[
-"besiktas",
-"derbisinde",
-"futbolcu",
-"galatasaray",
-"ilki",
-"yasayacak"
-],
-[
-"deplasmaninda",
-"kacirdi",
-"manisa",
-"puani",
-"umraniyespor",
-"uzatmada"
-],
 [
 "ardindan",
 "batum",
@@ -8798,20 +8776,45 @@
 "gecekondu",
 "kucukcekmece",
 "yangini"
+],
+[
+"adaletin",
+"bakan",
+"gayretten",
+"gurlek",
+"hicbir",
+"kacinmayacagiz",
+"tecellisi"
+],
+[
+"adam",
+"gecekonduda",
+"hayatini",
+"kaybetti",
+"yangin",
+"yasli"
+],
+[
+"danimarka",
+"hentbol",
+"kadin",
+"milli",
+"takimi",
+"yenildi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-05T20:52:00+00:00",
+"Haber Global": "2026-12-05T21:46:00+00:00",
 "Sonsöz (Ankara)": "2026-12-05T19:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
-"Sözcü Son Dakika": "2026-12-05T19:51:08+00:00",
+"Sözcü Son Dakika": "2026-12-05T21:47:22+00:00",
 "Yeni Şafak Yerel": "2026-12-05T20:53:25+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T13:54:51+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
 "Yeni Asır (İzmir)": "2026-12-05T08:48:38+00:00",
-"İstanbul Gazetesi": "2026-12-05T19:19:00+00:00",
+"İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
 }
