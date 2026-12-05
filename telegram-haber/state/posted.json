@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fa9436867f06bba3",
-"9ad0a4b21dccbc4f",
-"816d02a269dfd787",
 "b473b2cb56fa8cc1",
 "aa7f7b0820f7c342",
 "88395ecc5041e22e",
@@ -2999,33 +2996,12 @@
 "afd87101e96a526a",
 "c89d257cf4fd60a5",
 "6608d752920d4499",
-"5205ba39a89895dc"
+"5205ba39a89895dc",
+"9be3f563e026d271",
+"ffaa213611ec561a",
+"450fc41e502fba7f"
 ],
 "imzalar": [
-[
-"fatih",
-"operasyonu",
-"pasaport",
-"sahte",
-"uyusturucu"
-],
-[
-"cezasi",
-"den",
-"idari",
-"liralik",
-"milyon",
-"para",
-"spk"
-],
-[
-"degerlendirmesi",
-"den",
-"mac",
-"recep",
-"schreuder",
-"ucar"
-],
 [
 "ellerde",
 "emin",
@@ -8813,18 +8789,40 @@
 "nin",
 "tesla",
 "turkiye"
+],
+[
+"edilen",
+"gazze",
+"mahk",
+"unutulmaya"
+],
+[
+"belediyesi",
+"ceza",
+"isgallerine",
+"kaldirim",
+"nden",
+"sisli"
+],
+[
+"den",
+"fenerbahce",
+"gitti",
+"gunde",
+"kaldirdi",
+"kupa"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-05T08:47:00+00:00",
-"Sonsöz (Ankara)": "2026-12-05T05:57:00+00:00",
+"Sonsöz (Ankara)": "2026-12-05T11:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-05T10:57:37+00:00",
-"Yeni Şafak Yerel": "2026-12-05T10:58:26+00:00",
+"Yeni Şafak Yerel": "2026-12-05T11:58:35+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T09:58:24+00:00",
-"@islamasalya": "2026-12-05T10:49:31+00:00",
+"@islamasalya": "2026-12-05T11:12:19+00:00",
 "Yeni Asır (İzmir)": "2026-12-05T08:48:38+00:00",
 "İstanbul Gazetesi": "2026-12-05T09:52:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
