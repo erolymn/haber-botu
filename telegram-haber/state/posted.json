@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"cbfafe26b1bb5d33",
-"674e9acf5fafe84b",
-"6879b6a9d3820ea3",
 "e40f8fcb699916c0",
 "75845e0dd5d2884e",
 "5ffe9749505977d2",
@@ -2999,40 +2996,12 @@
 "47c3f9736d8d17d8",
 "3003f7afa12fe0eb",
 "1fe584f31c31d436",
-"fc8ca3580dd7175b"
+"fc8ca3580dd7175b",
+"919cd912c6cbf315",
+"30d153335dba29e7",
+"a44414b4c08b118a"
 ],
 "imzalar": [
-[
-"arama",
-"bolu",
-"cocugu",
-"edildi",
-"ekipleri",
-"kayip",
-"kiz",
-"kurtarma",
-"personel",
-"sevk"
-],
-[
-"ilde",
-"istanbul",
-"merkezli",
-"operasyonu",
-"supheli",
-"tefecilik",
-"tutuklandi"
-],
-[
-"faciasi",
-"gocmen",
-"hayatini",
-"ispanya",
-"kaybetti",
-"kisi",
-"kurtarildi",
-"teknesi"
-],
 [
 "ayari",
 "bozuk",
@@ -8796,19 +8765,53 @@
 "duyurdu",
 "hesaplara",
 "yatirilmaya"
+],
+[
+"ibb",
+"iki",
+"katildi",
+"meclisi",
+"nde",
+"parti",
+"uye"
+],
+[
+"genel",
+"hakki",
+"inan",
+"kadinina",
+"kutladi",
+"parti",
+"secilme",
+"secme",
+"sekreteri",
+"taninmasinin",
+"turk",
+"yilini"
+],
+[
+"ayriliyor",
+"edecek",
+"fenerbahce",
+"isim",
+"oyuncuyla",
+"veda",
+"yabanci",
+"yildiz",
+"yollar"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-05T04:50:00+00:00",
+"Haber Global": "2026-12-05T08:47:00+00:00",
 "Sonsöz (Ankara)": "2026-12-05T05:57:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-04T18:37:09+00:00",
 "Sözcü Son Dakika": "2026-12-05T07:50:34+00:00",
-"Yeni Şafak Yerel": "2026-12-05T07:57:04+00:00",
+"Yeni Şafak Yerel": "2026-12-05T08:56:53+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T07:57:32+00:00",
 "@islamasalya": "2026-12-05T05:15:43+00:00",
-"Yeni Asır (İzmir)": "2026-12-05T03:50:24+00:00",
+"Yeni Asır (İzmir)": "2026-12-05T08:48:38+00:00",
 "İstanbul Gazetesi": "2026-12-04T14:44:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
