@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d259273f5767e984",
-"ba63241697bb5195",
-"ab27a883dccaeb62",
 "2e3e7df76885d0cd",
 "16ef430b583fd907",
 "274bbf6aa4b5d333",
@@ -2999,32 +2996,12 @@
 "c48e779fe589455c",
 "f92275ad8dd1ed09",
 "ce1e1b44dffc9396",
-"7e86ed9f60786baf"
+"7e86ed9f60786baf",
+"7bc923b52dc6cb56",
+"2ca9e02086bee677",
+"e662f23a8729151e"
 ],
 "imzalar": [
-[
-"bitlis",
-"operasyonu",
-"otobusune",
-"tutuklama",
-"uyusturucu",
-"yolcu"
-],
-[
-"anda",
-"ayni",
-"cikan",
-"gecirdi",
-"harekete",
-"mahallede",
-"polisleri",
-"yangin"
-],
-[
-"geliyor",
-"mesai",
-"polise"
-],
 [
 "arasindaydi",
 "birakti",
@@ -8759,6 +8736,44 @@
 "ulasacak",
 "uyarisi",
 "vali"
+],
+[
+"ardinda",
+"birakti",
+"durak",
+"efsane",
+"eser",
+"halk",
+"hasan",
+"hayatini",
+"ismi",
+"kaybetti",
+"muziginin",
+"turk",
+"yuzlerce"
+],
+[
+"800",
+"antik",
+"bin",
+"boubon",
+"bronz",
+"burdur",
+"heykelleriyle",
+"kenti",
+"taniniyor",
+"yillik"
+],
+[
+"bedeli",
+"bursa",
+"dudak",
+"kar",
+"keyfi",
+"motoru",
+"nin",
+"ucuklatti",
+"zirvesinde"
 ]
 ],
 "son_tarih": {
@@ -8766,10 +8781,10 @@
 "Sonsöz (Ankara)": "2026-12-06T08:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T10:41:33+00:00",
-"Yeni Şafak Yerel": "2026-12-06T10:51:51+00:00",
+"Sözcü Son Dakika": "2026-12-06T11:51:45+00:00",
+"Yeni Şafak Yerel": "2026-12-06T11:57:27+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-06T10:50:25+00:00",
+"Olay (Bursa)": "2026-12-06T11:57:45+00:00",
 "@islamasalya": "2026-12-06T10:10:16+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T10:55:23+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
