@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"2de0044632e069a6",
-"e4b70f439af18300",
-"887d41d50d7d78c2",
 "f9ce6922109141fd",
 "43e3daa3cc3dbce1",
 "2209d060b0bb40ad",
@@ -2999,32 +2996,12 @@
 "bb6a960d16528772",
 "05af2a3a8550e186",
 "8eff3f756942f4e6",
-"1334fd24f567b482"
+"1334fd24f567b482",
+"e2f3f2e93b66a216",
+"16c70c3823e2b5dd",
+"c48e779fe589455c"
 ],
 "imzalar": [
-[
-"alan",
-"euroyla",
-"hatay",
-"sahte",
-"supheli",
-"telefon",
-"tutuklandi"
-],
-[
-"bitti",
-"izmir",
-"kanli",
-"kiz",
-"meselesi",
-"yaralilar"
-],
-[
-"doviz",
-"operasyonu",
-"reyhanli",
-"sahte"
-],
 [
 "baskani",
 "duran",
@@ -8767,6 +8744,28 @@
 "hakem",
 "isvicreli",
 "macina"
+],
+[
+"gazze",
+"itibariyle"
+],
+[
+"alarmi",
+"alindi",
+"emniyet",
+"firari",
+"gorevden",
+"jandarma",
+"katil",
+"komutani",
+"muduru",
+"rize"
+],
+[
+"beyaza",
+"burundu",
+"catisi",
+"izmir"
 ]
 ],
 "son_tarih": {
@@ -8774,12 +8773,12 @@
 "Sonsöz (Ankara)": "2026-12-06T08:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T10:00:11+00:00",
+"Sözcü Son Dakika": "2026-12-06T10:41:33+00:00",
 "Yeni Şafak Yerel": "2026-12-06T09:59:18+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T08:00:28+00:00",
-"@islamasalya": "2026-12-06T09:25:23+00:00",
-"Yeni Asır (İzmir)": "2026-12-06T08:55:34+00:00",
+"@islamasalya": "2026-12-06T10:10:16+00:00",
+"Yeni Asır (İzmir)": "2026-12-06T10:55:23+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
