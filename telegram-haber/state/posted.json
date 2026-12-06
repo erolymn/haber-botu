@@ -1,6 +1,5 @@
 {
 "gonderilen": [
-"d09622811d353c44",
 "92dac34e0bee4389",
 "44b2c9adc1e0de2f",
 "0600f5241319c487",
@@ -2999,18 +2998,10 @@
 "4c9386117d09c433",
 "6a4b1cb9b9f4fcde",
 "835261df952a3631",
-"b4abd91fd3525f37"
+"b4abd91fd3525f37",
+"79947f0b3e4f1263"
 ],
 "imzalar": [
-[
-"basladi",
-"bursa",
-"dostluk",
-"gunleri",
-"isbirlikleri",
-"japon",
-"yeni"
-],
 [
 "canakkale",
 "deniz",
@@ -8779,10 +8770,17 @@
 "feto",
 "hamisi",
 "nun"
+],
+[
+"bursa",
+"carptigi",
+"otomobilin",
+"yaralandi",
+"yaya"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-06T00:54:00+00:00",
+"Haber Global": "2026-12-06T01:39:00+00:00",
 "Sonsöz (Ankara)": "2026-12-06T01:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
