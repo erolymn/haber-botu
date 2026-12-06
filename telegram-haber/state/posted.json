@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"34e57ac738660c2d",
-"a4c64438ac7f51af",
-"bbc92283360ffc03",
 "dc88111ad5cdb433",
 "c94659a317962d55",
 "0ec370d6bd542c13",
@@ -2999,38 +2996,12 @@
 "eb808b81902f8d06",
 "c07350c7137c8e78",
 "6d2bef8fc5e6cf9f",
-"1e5d9098b307e2a9"
+"1e5d9098b307e2a9",
+"0b6090445503b59c",
+"48ca73a11c8165ce",
+"7b0246b04413a79d"
 ],
 "imzalar": [
-[
-"126",
-"hafiz",
-"icazet",
-"kutahya",
-"sevinci"
-],
-[
-"komsudan",
-"nukleer",
-"plani",
-"santral",
-"trakya"
-],
-[
-"alirken",
-"aralik",
-"arsa",
-"basliyor",
-"dikkat",
-"donem",
-"dukkan",
-"guvenli",
-"nedir",
-"odeme",
-"sistemi",
-"tapuda",
-"yeni"
-],
 [
 "araca",
 "kocaeli",
@@ -8773,17 +8744,46 @@
 "verdi",
 "yagdirdi",
 "yildiza"
+],
+[
+"bircok",
+"duyurdu",
+"ilden",
+"kar",
+"karari",
+"pespese",
+"tatili",
+"valiliklerden"
+],
+[
+"ediyor",
+"guvenligini",
+"internetin",
+"tehdit",
+"yapay",
+"zek"
+],
+[
+"atan",
+"beraber",
+"bolu",
+"bursasporlu",
+"gol",
+"hastalikta",
+"onunla",
+"savasiyorum",
+"yildiz"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T17:56:00+00:00",
-"Sonsöz (Ankara)": "2026-12-06T14:55:00+00:00",
+"Sonsöz (Ankara)": "2026-12-06T21:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T20:00:13+00:00",
+"Sözcü Son Dakika": "2026-12-06T20:56:39+00:00",
 "Yeni Şafak Yerel": "2026-12-06T19:59:05+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-06T19:58:21+00:00",
+"Olay (Bursa)": "2026-12-06T21:01:08+00:00",
 "@islamasalya": "2026-12-06T12:17:34+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T15:58:17+00:00",
 "İstanbul Gazetesi": "2026-12-06T15:41:00+00:00",
