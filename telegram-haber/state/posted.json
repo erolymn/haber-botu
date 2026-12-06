@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"83855aced8ff491e",
-"edff71e481a2cc55",
-"5a8caa00a7c331ab",
 "a4c8d14c72da99e2",
 "0026222ddd52c671",
 "d6127ff3fdeade87",
@@ -2999,36 +2996,12 @@
 "994484063903d5a1",
 "0c31afc1a6c8df56",
 "4d5545812b20ddb0",
-"fbd068015a7e87b3"
+"fbd068015a7e87b3",
+"1a7d717d2ff69cdb",
+"5cab5464f279dfa1",
+"1da91fdac253360b"
 ],
 "imzalar": [
-[
-"ambargoyla",
-"yikim"
-],
-[
-"akilalmaz",
-"ataturk",
-"attilar",
-"bustunu",
-"calip",
-"goturduler",
-"hurdaciya",
-"olay",
-"ormana",
-"satamayinca",
-"zonguldak"
-],
-[
-"atildi",
-"berlin",
-"destek",
-"durdurun",
-"filistin",
-"gosterisi",
-"sloganlari",
-"soykirimi"
-],
 [
 "carpti",
 "cocuk",
@@ -8753,6 +8726,53 @@
 "soyledigi",
 "sozler",
 "vurdu"
+],
+[
+"bill",
+"duzey",
+"gazze",
+"hasbunallahu",
+"havle",
+"ikisini",
+"ill",
+"israil",
+"kassam",
+"komutanlarindan",
+"kuvvete",
+"mel",
+"nde",
+"nin",
+"sehit",
+"seridi",
+"siyonist",
+"tugaylari",
+"ust",
+"vek"
+],
+[
+"anma",
+"annesini",
+"arayla",
+"arica",
+"burkan",
+"dan",
+"dayisini",
+"gun",
+"inanir",
+"kadir",
+"kaybetmisti",
+"sarkici",
+"soner",
+"yegeni",
+"yurek"
+],
+[
+"bursa",
+"dan",
+"dondu",
+"gorenler",
+"goruntuler",
+"saskina"
 ]
 ],
 "son_tarih": {
@@ -8760,11 +8780,11 @@
 "Sonsöz (Ankara)": "2026-12-06T06:57:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T06:59:47+00:00",
+"Sözcü Son Dakika": "2026-12-06T07:59:23+00:00",
 "Yeni Şafak Yerel": "2026-12-06T06:58:53+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-06T03:11:28+00:00",
-"@islamasalya": "2026-12-05T20:32:47+00:00",
+"Olay (Bursa)": "2026-12-06T08:00:28+00:00",
+"@islamasalya": "2026-12-06T07:43:31+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T03:50:15+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
