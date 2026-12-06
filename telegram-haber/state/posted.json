@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"aeca2e92822b6cff",
-"de90599d5c5f1353",
-"c9e73eef780f2e22",
 "620f9ffec9c9c03f",
 "29ab00378ac05c0a",
 "0c196064ca81b691",
@@ -2999,45 +2996,12 @@
 "59efacc37492cd75",
 "dfb3fd5f45b18406",
 "c38c21bc2a0bc539",
-"a2ed7bdeb6e6d05f"
+"a2ed7bdeb6e6d05f",
+"680bae39edac6740",
+"59570c3bc1b1d238",
+"6cdd17a90cdec419"
 ],
 "imzalar": [
-[
-"ardindan",
-"bakanligin",
-"bassavcilik",
-"bolu",
-"carpitma",
-"daki",
-"gecti",
-"harekete",
-"kayip",
-"ogrenci",
-"olayinda"
-],
-[
-"600",
-"ambulans",
-"bebek",
-"dogan",
-"edildi",
-"gram",
-"helikopterle",
-"mus",
-"sevk",
-"taskin",
-"van"
-],
-[
-"hangisi",
-"iyisi",
-"pilotuna",
-"savas",
-"sorusu",
-"tan",
-"trump",
-"ucagi"
-],
 [
 "bakani",
 "biyometrik",
@@ -8769,15 +8733,43 @@
 "kactilar",
 "kadini",
 "taksiye"
+],
+[
+"bin",
+"bitcoin",
+"dolara",
+"geriledi"
+],
+[
+"cinayet",
+"devam",
+"diken",
+"ediyor",
+"gasp",
+"korku",
+"rize",
+"sacmaya",
+"sonrasi",
+"ustunde"
+],
+[
+"indi",
+"kamerada",
+"karabuk",
+"kopege",
+"kurt",
+"saldiri",
+"yerine",
+"yerlesim"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T03:52:00+00:00",
 "Sonsöz (Ankara)": "2026-12-06T01:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
-"Sözcü Son Dakika": "2026-12-06T03:25:46+00:00",
-"Yeni Şafak Yerel": "2026-12-06T01:00:00+00:00",
+"Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
+"Sözcü Son Dakika": "2026-12-06T04:52:05+00:00",
+"Yeni Şafak Yerel": "2026-12-06T04:58:08+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T02:12:31+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
