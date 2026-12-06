@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"62e15281482e4474",
-"60e27d20066409aa",
-"4b2959ea5227b0f2",
 "7530053714edd8d3",
 "cfc674e069471d7a",
 "9457242ee31498de",
@@ -2999,34 +2996,12 @@
 "092c3ccfdd48b88f",
 "c77aa5e279989613",
 "32b61ad9da5c4d00",
-"9a88de5eb45147a2"
+"9a88de5eb45147a2",
+"6612f90309e4084d",
+"28b492a3886b75d2",
+"efd268f4b13246b2"
 ],
 "imzalar": [
-[
-"araya",
-"cumhurbaskani",
-"ekibiyle",
-"erdogan",
-"geldi",
-"kadem"
-],
-[
-"acildi",
-"bin",
-"cami",
-"hayirseverin",
-"ibadete",
-"kahramanmaras",
-"katkisiyla",
-"tamamlanan"
-],
-[
-"acikladi",
-"biraktigini",
-"fernando",
-"futbolu",
-"muslera"
-],
 [
 "arac",
 "atan",
@@ -8758,15 +8733,47 @@
 "nin",
 "onemli",
 "uyari"
+],
+[
+"ali",
+"atti",
+"gol",
+"habesoglu",
+"ilk",
+"ndan",
+"trabzonspor"
+],
+[
+"aciklama",
+"ankara",
+"istanbul",
+"nden",
+"okullar",
+"olacak",
+"risk",
+"tatil",
+"valisi"
+],
+[
+"anlar",
+"elektrik",
+"gidince",
+"havada",
+"kaldi",
+"kameraya",
+"kocaeli",
+"teleferik",
+"yansidi",
+"yolculari"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-06T15:40:00+00:00",
+"Haber Global": "2026-12-06T17:56:00+00:00",
 "Sonsöz (Ankara)": "2026-12-06T14:55:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T17:00:40+00:00",
-"Yeni Şafak Yerel": "2026-12-06T17:00:22+00:00",
+"Sözcü Son Dakika": "2026-12-06T17:57:18+00:00",
+"Yeni Şafak Yerel": "2026-12-06T18:00:26+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T17:00:49+00:00",
 "@islamasalya": "2026-12-06T12:17:34+00:00",
