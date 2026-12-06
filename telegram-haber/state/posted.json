@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"9b1aada89ba7f102",
-"c7f29d51c73acbdf",
-"63a4e4c7f95b0912",
 "83855aced8ff491e",
 "edff71e481a2cc55",
 "5a8caa00a7c331ab",
@@ -2999,38 +2996,12 @@
 "66cc247970b11367",
 "e0eadf3935ba8c82",
 "f56b28f5300ba0a5",
-"994484063903d5a1"
+"994484063903d5a1",
+"0c31afc1a6c8df56",
+"4d5545812b20ddb0",
+"fbd068015a7e87b3"
 ],
 "imzalar": [
-[
-"burhanettin",
-"butun",
-"duran",
-"etmek",
-"guclerimizi",
-"karsi",
-"seferber",
-"soykirima",
-"zorundayiz"
-],
-[
-"artik",
-"baskani",
-"bursaspor",
-"celik",
-"cikti",
-"sert",
-"yeter"
-],
-[
-"binanin",
-"cikan",
-"dairesinde",
-"kazan",
-"sonduruldu",
-"uzunkopru",
-"yangin"
-],
 [
 "ambargoyla",
 "yikim"
@@ -8750,15 +8721,47 @@
 "cikacak",
 "kritik",
 "secim"
+],
+[
+"artvin",
+"dolandiriciligi",
+"emekli",
+"kaybetti",
+"memur",
+"milyon",
+"telefon",
+"tuzagi"
+],
+[
+"ayni",
+"dogan",
+"gun",
+"hatay",
+"kuzenler",
+"yasindaki"
+],
+[
+"bulent",
+"damga",
+"dugune",
+"ersoy",
+"guldurdu",
+"herkesi",
+"hta",
+"kurkuyle",
+"nik",
+"soyledigi",
+"sozler",
+"vurdu"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T05:51:00+00:00",
-"Sonsöz (Ankara)": "2026-12-06T03:03:00+00:00",
+"Sonsöz (Ankara)": "2026-12-06T06:57:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T05:55:36+00:00",
-"Yeni Şafak Yerel": "2026-12-06T05:39:12+00:00",
+"Sözcü Son Dakika": "2026-12-06T06:59:47+00:00",
+"Yeni Şafak Yerel": "2026-12-06T06:58:53+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T03:11:28+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
