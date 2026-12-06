@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7530053714edd8d3",
-"cfc674e069471d7a",
-"9457242ee31498de",
 "307f5d38f0a03c2a",
 "d0b9f90f5eed165e",
 "693054fbdfa446b3",
@@ -2999,40 +2996,12 @@
 "9a88de5eb45147a2",
 "6612f90309e4084d",
 "28b492a3886b75d2",
-"efd268f4b13246b2"
+"efd268f4b13246b2",
+"2185abdbd74ea588",
+"7e5f191a5cedaff8",
+"eb808b81902f8d06"
 ],
 "imzalar": [
-[
-"arac",
-"atan",
-"boyasi",
-"degisecek",
-"ilgilendiren",
-"karar",
-"otomobil",
-"sahiplerini",
-"sifir",
-"yenisiyle",
-"yil"
-],
-[
-"165",
-"kayseri",
-"kilometrelik",
-"lira",
-"maliyeti",
-"milyon",
-"yenilendi",
-"yol"
-],
-[
-"bursa",
-"coskusu",
-"dev",
-"ekranda",
-"mac",
-"yasandi"
-],
 [
 "cekildi",
 "cikti",
@@ -8765,6 +8734,42 @@
 "teleferik",
 "yansidi",
 "yolculari"
+],
+[
+"bursaspor",
+"calisiyoruz",
+"cevap",
+"den",
+"galibiyet",
+"hepsine",
+"hocasi",
+"lik",
+"mustafa",
+"vermeye",
+"yorumu"
+],
+[
+"alan",
+"bes",
+"edildi",
+"halic",
+"karaya",
+"oturdu",
+"tahliye",
+"teknesi",
+"tur",
+"yolcu"
+],
+[
+"almanya",
+"baskani",
+"bizim",
+"gelirse",
+"haciosmanoglu",
+"ibrahim",
+"iyi",
+"olur",
+"tff"
 ]
 ],
 "son_tarih": {
@@ -8772,10 +8777,10 @@
 "Sonsöz (Ankara)": "2026-12-06T14:55:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T17:57:18+00:00",
-"Yeni Şafak Yerel": "2026-12-06T18:00:26+00:00",
+"Sözcü Son Dakika": "2026-12-06T19:00:50+00:00",
+"Yeni Şafak Yerel": "2026-12-06T18:52:28+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-06T17:00:49+00:00",
+"Olay (Bursa)": "2026-12-06T18:36:39+00:00",
 "@islamasalya": "2026-12-06T12:17:34+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T15:58:17+00:00",
 "İstanbul Gazetesi": "2026-12-06T15:41:00+00:00",
