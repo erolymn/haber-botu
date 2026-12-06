@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"92dac34e0bee4389",
-"44b2c9adc1e0de2f",
 "0600f5241319c487",
 "ae49851b02a2ab56",
 "d25ca041cca9c06d",
@@ -2999,30 +2997,11 @@
 "6a4b1cb9b9f4fcde",
 "835261df952a3631",
 "b4abd91fd3525f37",
-"79947f0b3e4f1263"
+"79947f0b3e4f1263",
+"3ddf7519d67e7909",
+"59efacc37492cd75"
 ],
 "imzalar": [
-[
-"canakkale",
-"deniz",
-"engeli",
-"hava",
-"ulasimina"
-],
-[
-"amcamin",
-"asalya",
-"kassam",
-"lider",
-"nin",
-"oglu",
-"once",
-"salih",
-"sehit",
-"tugaylari",
-"videosunu",
-"yayinladi"
-],
 [
 "agina",
 "bahis",
@@ -8777,17 +8756,36 @@
 "otomobilin",
 "yaralandi",
 "yaya"
+],
+[
+"bursa",
+"hem",
+"kritik",
+"magdur",
+"sorun",
+"suclu"
+],
+[
+"actigi",
+"dondu",
+"ekmek",
+"gozlerinin",
+"hafta",
+"kule",
+"once",
+"onunde",
+"teknesi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-06T01:39:00+00:00",
+"Haber Global": "2026-12-06T02:26:00+00:00",
 "Sonsöz (Ankara)": "2026-12-06T01:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
 "Sözcü Son Dakika": "2026-12-05T23:51:44+00:00",
 "Yeni Şafak Yerel": "2026-12-06T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-05T23:38:19+00:00",
+"Olay (Bursa)": "2026-12-06T02:12:31+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
 "Yeni Asır (İzmir)": "2026-12-05T22:32:37+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
