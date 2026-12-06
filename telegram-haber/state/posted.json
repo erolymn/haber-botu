@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"620f9ffec9c9c03f",
-"29ab00378ac05c0a",
-"0c196064ca81b691",
 "324e6ecd3669edab",
 "e65a4e713d81ce6f",
 "9b1aada89ba7f102",
@@ -2999,46 +2996,12 @@
 "a2ed7bdeb6e6d05f",
 "680bae39edac6740",
 "59570c3bc1b1d238",
-"6cdd17a90cdec419"
+"6cdd17a90cdec419",
+"7403b84a386fb17e",
+"66cc247970b11367",
+"e0eadf3935ba8c82"
 ],
 "imzalar": [
-[
-"bakani",
-"biyometrik",
-"cezali",
-"ciftci",
-"den",
-"duruma",
-"dusmesinler",
-"icisleri",
-"kimlik",
-"uyarisi",
-"vakit",
-"varken",
-"vatandaslara",
-"yapsinlar"
-],
-[
-"adim",
-"basbakanligi",
-"birakmaya",
-"dan",
-"geri",
-"netanyahu",
-"rakibine",
-"razi"
-],
-[
-"akilalmaz",
-"aydin",
-"cinsel",
-"cocuk",
-"iddiasindaki",
-"istismar",
-"olay",
-"sorusturmada",
-"tutuklandi"
-],
 [
 "ankara",
 "bulusacak",
@@ -8761,15 +8724,47 @@
 "saldiri",
 "yerine",
 "yerlesim"
+],
+[
+"akin",
+"beyaza",
+"burundu",
+"kandilli",
+"kesimleri",
+"vatandaslar",
+"yuksek",
+"zonguldak"
+],
+[
+"abd",
+"daki",
+"den",
+"duzey",
+"etmeyin",
+"guvenlik",
+"libya",
+"seyahat",
+"ust",
+"uyarisi",
+"vatandaslarina"
+],
+[
+"avrupa",
+"basbakan",
+"bilmeyen",
+"ingilizce",
+"karistirdi",
+"ulkesini",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-06T03:52:00+00:00",
+"Haber Global": "2026-12-06T05:51:00+00:00",
 "Sonsöz (Ankara)": "2026-12-06T01:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T04:52:05+00:00",
-"Yeni Şafak Yerel": "2026-12-06T04:58:08+00:00",
+"Sözcü Son Dakika": "2026-12-06T05:55:36+00:00",
+"Yeni Şafak Yerel": "2026-12-06T05:39:12+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T02:12:31+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
