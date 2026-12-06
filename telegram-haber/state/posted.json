@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7cb28ed496d8c015",
-"3917a2487e6f94d2",
-"18e0d8fbdb0c667d",
 "5b295cea9e528105",
 "d09622811d353c44",
 "92dac34e0bee4389",
@@ -2999,43 +2996,12 @@
 "60528c9742b614da",
 "c72c310f37ad7fe2",
 "ae2904c3ba43713c",
-"229aeb59879cd6b3"
+"229aeb59879cd6b3",
+"4c9386117d09c433",
+"6a4b1cb9b9f4fcde",
+"835261df952a3631"
 ],
 "imzalar": [
-[
-"acmasi",
-"bayrak",
-"besiktas",
-"besiktasli",
-"derslerini",
-"havalimani",
-"isgalci",
-"israilli",
-"karisti",
-"taraftarlar",
-"taraftarlari",
-"taraftarlarin",
-"verdiler"
-],
-[
-"agila",
-"atlatarak",
-"dedirtti",
-"girdiler",
-"kopekleri",
-"kurtlarin",
-"pes",
-"plani"
-],
-[
-"cagdas",
-"dunya",
-"halterci",
-"ikincisi",
-"kaya",
-"milli",
-"para"
-],
 [
 "aciklamasi",
 "adayligi",
@@ -8803,15 +8769,35 @@
 "istanbul",
 "kar",
 "sokaklar"
+],
+[
+"donacak",
+"gece",
+"istanbul"
+],
+[
+"etkili",
+"kar",
+"kesimlerinde",
+"yagisi",
+"yuksek",
+"zonguldak"
+],
+[
+"hamlesi",
+"nin",
+"turkiye",
+"yapay",
+"zek"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-05T23:05:00+00:00",
-"Sonsöz (Ankara)": "2026-12-05T19:00:00+00:00",
+"Haber Global": "2026-12-06T00:54:00+00:00",
+"Sonsöz (Ankara)": "2026-12-06T01:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
 "Sözcü Son Dakika": "2026-12-05T23:51:44+00:00",
-"Yeni Şafak Yerel": "2026-12-05T20:53:25+00:00",
+"Yeni Şafak Yerel": "2026-12-05T23:24:47+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-05T23:38:19+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
