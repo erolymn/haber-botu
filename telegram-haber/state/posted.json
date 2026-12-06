@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"2e3e7df76885d0cd",
-"16ef430b583fd907",
-"274bbf6aa4b5d333",
 "78ac1ec49b9bde84",
 "932dd19225bef9b9",
 "0352d2d4d4c25a1c",
@@ -2999,39 +2996,12 @@
 "7e86ed9f60786baf",
 "7bc923b52dc6cb56",
 "2ca9e02086bee677",
-"e662f23a8729151e"
+"e662f23a8729151e",
+"ee0b5022fdb6c560",
+"cbc1f26d5dbc99ba",
+"d40e8f32cf920fa0"
 ],
 "imzalar": [
-[
-"arasindaydi",
-"birakti",
-"efsaneleri",
-"futbolu",
-"galatasaray",
-"gozyaslariyla"
-],
-[
-"ayni",
-"evin",
-"komurluk",
-"mahallede",
-"nevsehir",
-"odunlugunda",
-"yangin"
-],
-[
-"artti",
-"bakan",
-"basvurular",
-"gecen",
-"gore",
-"hayat",
-"memisoglu",
-"merkezlerine",
-"saglikli",
-"yila",
-"yuzde"
-],
 [
 "bedeni",
 "bulundu",
@@ -8774,6 +8744,31 @@
 "nin",
 "ucuklatti",
 "zirvesinde"
+],
+[
+"bugun",
+"gazze"
+],
+[
+"boyatti",
+"dolayi",
+"evini",
+"fenerbahce",
+"laciverte",
+"sari",
+"sevgisinden"
+],
+[
+"asacak",
+"iste",
+"kalinligi",
+"kar",
+"kod",
+"santimetreyi",
+"sehir",
+"sehirler",
+"turuncu",
+"verildi"
 ]
 ],
 "son_tarih": {
@@ -8781,11 +8776,11 @@
 "Sonsöz (Ankara)": "2026-12-06T08:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T11:51:45+00:00",
-"Yeni Şafak Yerel": "2026-12-06T11:57:27+00:00",
+"Sözcü Son Dakika": "2026-12-06T13:00:38+00:00",
+"Yeni Şafak Yerel": "2026-12-06T13:00:19+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T11:57:45+00:00",
-"@islamasalya": "2026-12-06T10:10:16+00:00",
+"@islamasalya": "2026-12-06T12:17:34+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T10:55:23+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
