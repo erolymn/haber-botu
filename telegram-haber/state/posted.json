@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"324e6ecd3669edab",
-"e65a4e713d81ce6f",
 "9b1aada89ba7f102",
 "c7f29d51c73acbdf",
 "63a4e4c7f95b0912",
@@ -2999,36 +2997,11 @@
 "6cdd17a90cdec419",
 "7403b84a386fb17e",
 "66cc247970b11367",
-"e0eadf3935ba8c82"
+"e0eadf3935ba8c82",
+"f56b28f5300ba0a5",
+"994484063903d5a1"
 ],
 "imzalar": [
-[
-"ankara",
-"bulusacak",
-"eserler",
-"ozel",
-"ozgun",
-"sanatseverlerle",
-"yeni",
-"yila"
-],
-[
-"cikacaklar",
-"den",
-"dikkat",
-"disari",
-"firtina",
-"geliyor",
-"gunu",
-"kar",
-"kodlu",
-"kuvvetli",
-"meteoroloji",
-"pazar",
-"sari",
-"uyari",
-"yagis"
-],
 [
 "burhanettin",
 "butun",
@@ -8756,17 +8729,38 @@
 "karistirdi",
 "ulkesini",
 "yeni"
+],
+[
+"115",
+"2050",
+"alarmi",
+"ankara",
+"araya",
+"geldi",
+"kisi",
+"nin",
+"planinda",
+"sel",
+"taskin"
+],
+[
+"adayi",
+"baskan",
+"bursaspor",
+"cikacak",
+"kritik",
+"secim"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T05:51:00+00:00",
-"Sonsöz (Ankara)": "2026-12-06T01:00:00+00:00",
+"Sonsöz (Ankara)": "2026-12-06T03:03:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
 "Sözcü Son Dakika": "2026-12-06T05:55:36+00:00",
 "Yeni Şafak Yerel": "2026-12-06T05:39:12+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-06T02:12:31+00:00",
+"Olay (Bursa)": "2026-12-06T03:11:28+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T03:50:15+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
