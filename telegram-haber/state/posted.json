@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"54f8c5089bcf1bca",
-"5a9aec1fa3f7f7b8",
-"e0f10a694595feea",
 "73ae037a6fc86e68",
 "fbacadd2f8cb23e6",
 "06d499f40db73a44",
@@ -2999,38 +2996,12 @@
 "aea995f1c1c307e1",
 "bb46647fe7954ef5",
 "72aad300bb386031",
-"182557bc55ac0570"
+"182557bc55ac0570",
+"1f180e916edee476",
+"5826300dae5771b9",
+"98fbd8e4dd3f9cc0"
 ],
 "imzalar": [
-[
-"bursa",
-"donacagiz",
-"geldi",
-"haftada",
-"kis",
-"yeni"
-],
-[
-"baskanlari",
-"bildiri",
-"mikta",
-"nci",
-"ndan",
-"ortak",
-"parlamento",
-"toplantisi"
-],
-[
-"ben",
-"buradayim",
-"burak",
-"dan",
-"gitmiyorum",
-"istifa",
-"tepkilerine",
-"yanit",
-"yilmaz"
-],
 [
 "cikarildi",
 "erzurumspor",
@@ -8779,18 +8750,43 @@
 "metrelik",
 "toprak",
 "yamaca"
+],
+[
+"artarak",
+"devam",
+"ediyor",
+"kervani",
+"sehitler"
+],
+[
+"bircok",
+"duyurdu",
+"egitime",
+"ilde",
+"kar",
+"pese",
+"tatili",
+"valilikler"
+],
+[
+"aciklamasi",
+"bakanligi",
+"disisleri",
+"kktc",
+"ndan",
+"secimleri"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T21:54:00+00:00",
-"Sonsöz (Ankara)": "2026-12-06T21:00:00+00:00",
+"Sonsöz (Ankara)": "2026-12-06T22:57:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T22:01:05+00:00",
+"Sözcü Son Dakika": "2026-12-06T22:55:32+00:00",
 "Yeni Şafak Yerel": "2026-12-06T21:53:29+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T21:01:08+00:00",
-"@islamasalya": "2026-12-06T12:17:34+00:00",
+"@islamasalya": "2026-12-06T15:40:21+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T20:39:17+00:00",
 "İstanbul Gazetesi": "2026-12-06T15:41:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
