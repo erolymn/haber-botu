@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"307f5d38f0a03c2a",
-"d0b9f90f5eed165e",
-"693054fbdfa446b3",
 "34e57ac738660c2d",
 "a4c64438ac7f51af",
 "bbc92283360ffc03",
@@ -2999,39 +2996,12 @@
 "efd268f4b13246b2",
 "2185abdbd74ea588",
 "7e5f191a5cedaff8",
-"eb808b81902f8d06"
+"eb808b81902f8d06",
+"c07350c7137c8e78",
+"6d2bef8fc5e6cf9f",
+"1e5d9098b307e2a9"
 ],
 "imzalar": [
-[
-"cekildi",
-"cikti",
-"kayip",
-"koy",
-"ortaya",
-"sular",
-"yeniden"
-],
-[
-"antalya",
-"bayiltti",
-"dehset",
-"getiren",
-"kadini",
-"kurye",
-"siparis",
-"yumrukla"
-],
-[
-"atasehir",
-"ele",
-"gecirildi",
-"kilo",
-"komurluge",
-"madde",
-"operasyonu",
-"uyusturucu",
-"yaklasik"
-],
 [
 "126",
 "hafiz",
@@ -8770,6 +8740,39 @@
 "iyi",
 "olur",
 "tff"
+],
+[
+"adana",
+"dagda",
+"kaldi",
+"kisi",
+"mahsur"
+],
+[
+"adana",
+"bekliyor",
+"bolgeye",
+"dagci",
+"edildi",
+"ekip",
+"sayida",
+"sevk",
+"yardim"
+],
+[
+"besiktasli",
+"dan",
+"kahveci",
+"messi",
+"neymar",
+"nihat",
+"ornek",
+"ovguler",
+"ronaldinho",
+"ronaldo",
+"verdi",
+"yagdirdi",
+"yildiza"
 ]
 ],
 "son_tarih": {
@@ -8777,10 +8780,10 @@
 "Sonsöz (Ankara)": "2026-12-06T14:55:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T19:00:50+00:00",
-"Yeni Şafak Yerel": "2026-12-06T18:52:28+00:00",
+"Sözcü Son Dakika": "2026-12-06T20:00:13+00:00",
+"Yeni Şafak Yerel": "2026-12-06T19:59:05+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-06T18:36:39+00:00",
+"Olay (Bursa)": "2026-12-06T19:58:21+00:00",
 "@islamasalya": "2026-12-06T12:17:34+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T15:58:17+00:00",
 "İstanbul Gazetesi": "2026-12-06T15:41:00+00:00",
