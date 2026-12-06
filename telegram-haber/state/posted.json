@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"0600f5241319c487",
-"ae49851b02a2ab56",
-"d25ca041cca9c06d",
 "aeca2e92822b6cff",
 "de90599d5c5f1353",
 "c9e73eef780f2e22",
@@ -2999,41 +2996,12 @@
 "b4abd91fd3525f37",
 "79947f0b3e4f1263",
 "3ddf7519d67e7909",
-"59efacc37492cd75"
+"59efacc37492cd75",
+"dfb3fd5f45b18406",
+"c38c21bc2a0bc539",
+"a2ed7bdeb6e6d05f"
 ],
 "imzalar": [
-[
-"agina",
-"bahis",
-"disi",
-"edilen",
-"hareketlilik",
-"hesaplarinda",
-"liralik",
-"milyar",
-"operasyonda",
-"tespit",
-"tutuklama",
-"yasa"
-],
-[
-"den",
-"esi",
-"keser",
-"mustafa",
-"nilufer",
-"veda",
-"yillik"
-],
-[
-"baslatildi",
-"bolu",
-"daki",
-"ilgili",
-"olayla",
-"paylasimlara",
-"sorusturma"
-],
 [
 "ardindan",
 "bakanligin",
@@ -8775,19 +8743,45 @@
 "once",
 "onunde",
 "teknesi"
+],
+[
+"ilk",
+"kktc",
+"kuruldu",
+"sandiklar",
+"tarihinde",
+"yasaniyor"
+],
+[
+"bakan",
+"doha",
+"fidan",
+"gorustu",
+"hakan",
+"mevkidaslariyla"
+],
+[
+"anlari",
+"bindirip",
+"bursa",
+"darbettikleri",
+"dehset",
+"kactilar",
+"kadini",
+"taksiye"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-06T02:26:00+00:00",
+"Haber Global": "2026-12-06T03:52:00+00:00",
 "Sonsöz (Ankara)": "2026-12-06T01:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-05T19:37:12+00:00",
-"Sözcü Son Dakika": "2026-12-05T23:51:44+00:00",
+"Sözcü Son Dakika": "2026-12-06T03:25:46+00:00",
 "Yeni Şafak Yerel": "2026-12-06T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T02:12:31+00:00",
 "@islamasalya": "2026-12-05T20:32:47+00:00",
-"Yeni Asır (İzmir)": "2026-12-05T22:32:37+00:00",
+"Yeni Asır (İzmir)": "2026-12-06T03:50:15+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
