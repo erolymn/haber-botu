@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"4171b15c713f6355",
-"7908e2841e3e2be1",
-"6e9da29b4a869d11",
 "27fce80d1e36c04b",
 "c2c51aaa760c9a91",
 "dd9ad5e6eae86154",
@@ -2999,35 +2996,12 @@
 "112ab7e7a6706d8e",
 "1ba7e2b41fd45443",
 "78b0164cf652bec9",
-"5df9d0a9f1aecc38"
+"5df9d0a9f1aecc38",
+"5f6fbc88b7951c14",
+"d8f694e992537029",
+"8152e0ddd9501d4b"
 ],
 "imzalar": [
-[
-"bakanlik",
-"gecti",
-"harekete",
-"iscilere",
-"maaslarini",
-"odemedigi",
-"savurdu",
-"tehdit"
-],
-[
-"kanli",
-"kayseri",
-"rezidansta",
-"saldiri"
-],
-[
-"adalar",
-"edildi",
-"ege",
-"gestas",
-"ido",
-"iptal",
-"marmara",
-"seferleri"
-],
 [
 "abd",
 "anlar",
@@ -8767,6 +8741,32 @@
 "ler",
 "skor",
 "trabzonspor"
+],
+[
+"dan",
+"her",
+"hocanin",
+"iki",
+"italiano",
+"ovgu",
+"ruyasi",
+"yildiza"
+],
+[
+"can",
+"kameralara",
+"kaza",
+"kisi",
+"korkunc",
+"manisa",
+"verdi",
+"yansiyan"
+],
+[
+"basladi",
+"bolu",
+"bursaspor",
+"maci"
 ]
 ],
 "son_tarih": {
@@ -8774,12 +8774,12 @@
 "Sonsöz (Ankara)": "2026-12-06T14:55:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T14:59:41+00:00",
+"Sözcü Son Dakika": "2026-12-06T15:48:29+00:00",
 "Yeni Şafak Yerel": "2026-12-06T15:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-06T13:56:17+00:00",
+"Olay (Bursa)": "2026-12-06T16:01:48+00:00",
 "@islamasalya": "2026-12-06T12:17:34+00:00",
-"Yeni Asır (İzmir)": "2026-12-06T10:55:23+00:00",
+"Yeni Asır (İzmir)": "2026-12-06T15:58:17+00:00",
 "İstanbul Gazetesi": "2026-12-05T21:58:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
