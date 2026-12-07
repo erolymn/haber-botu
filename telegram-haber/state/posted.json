@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"bcac54237e0dd1b8",
-"b72cf544a2c0c216",
-"869f4b8980e0a886",
 "e77486bf51f76ad2",
 "a2108a7f8b9c4a73",
 "c043e1f64ee6b986",
@@ -2999,32 +2996,12 @@
 "cbc3fb3774ee212e",
 "eea2d69dee50e4bd",
 "fec725e8edf751e0",
-"d9af772bcd726220"
+"d9af772bcd726220",
+"226fbc56a805349e",
+"247d8d87bc9241ec",
+"2ed55849ddc0505d"
 ],
 "imzalar": [
-[
-"golu",
-"kapakli",
-"kazak",
-"otomobil",
-"uctu"
-],
-[
-"carpisan",
-"kayseri",
-"motosikletli",
-"otomobil"
-],
-[
-"cin",
-"edecek",
-"jong",
-"kim",
-"kore",
-"kuzey",
-"lideri",
-"ziyaret"
-],
 [
 "bicakli",
 "genc",
@@ -8743,19 +8720,56 @@
 "yaklasti",
 "yarim",
 "zirvesi"
+],
+[
+"bicak",
+"cikacak",
+"hakim",
+"hastanede",
+"karsisina",
+"parasi",
+"sanik",
+"skandali"
+],
+[
+"aciklama",
+"den",
+"diploma",
+"ilgili",
+"imamoglu",
+"lideri",
+"nun",
+"ozel",
+"parti",
+"sorusturmasiyla",
+"yeni"
+],
+[
+"cigligi",
+"ekipleri",
+"gecirdi",
+"gizledi",
+"gosterdi",
+"harekete",
+"kadindan",
+"kameraya",
+"kizin",
+"kucuk",
+"sessiz",
+"yanindaki"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-07T07:02:00+00:00",
+"Haber Global": "2026-12-07T12:00:00+00:00",
 "Sonsöz (Ankara)": "2026-12-07T12:02:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
-"Sözcü Son Dakika": "2026-12-07T10:01:40+00:00",
+"Sözcü Son Dakika": "2026-12-07T12:04:08+00:00",
 "Yeni Şafak Yerel": "2026-12-07T12:03:14+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T12:03:21+00:00",
 "@islamasalya": "2026-12-07T10:53:47+00:00",
-"Yeni Asır (İzmir)": "2026-12-07T03:50:18+00:00",
+"Yeni Asır (İzmir)": "2026-12-07T11:59:02+00:00",
 "İstanbul Gazetesi": "2026-12-07T06:51:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
