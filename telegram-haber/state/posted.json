@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7e87e4103e9e03e9",
-"7655177525f5f670",
-"be8f5ec382856de2",
 "c4b5bafff2fdf575",
 "8a2544055ef64c8a",
 "5c206e1f2ff4d7b7",
@@ -2999,34 +2996,12 @@
 "0980e0f9bb98af29",
 "1d711b69c9f87baa",
 "b93edd694b42361d",
-"eaaa91c2123eda10"
+"eaaa91c2123eda10",
+"a31a80970fa1c90d",
+"e44e56b1177348a4",
+"cc6e5861218dbb97"
 ],
 "imzalar": [
-[
-"adalari",
-"aleut",
-"deprem",
-"nda"
-],
-[
-"beyaza",
-"burundu",
-"meteoroloji",
-"sarikamis",
-"uyarmisti"
-],
-[
-"budo",
-"edildi",
-"hava",
-"iptal",
-"kosullari",
-"nedeniyle",
-"nun",
-"olumsuz",
-"seferi",
-"yarinki"
-],
 [
 "alaska",
 "arda",
@@ -8772,6 +8747,44 @@
 "engelli",
 "kilicdaroglu",
 "ndan"
+],
+[
+"acikladi",
+"aralik",
+"davut",
+"gul",
+"gunu",
+"istanbul",
+"okullar",
+"olacak",
+"sali",
+"tatil",
+"vali"
+],
+[
+"aldi",
+"cikti",
+"esir",
+"kar",
+"kars",
+"minibus",
+"ogretmenleri",
+"tasiyan",
+"tipi",
+"yoldan"
+],
+[
+"altintop",
+"dan",
+"gorev",
+"hamit",
+"kuruluna",
+"mucadele",
+"secildi",
+"sikeyle",
+"surpriz",
+"uefa",
+"uzman"
 ]
 ],
 "son_tarih": {
@@ -8779,12 +8792,12 @@
 "Sonsöz (Ankara)": "2026-12-07T12:02:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
-"Sözcü Son Dakika": "2026-12-07T14:53:29+00:00",
-"Yeni Şafak Yerel": "2026-12-07T15:00:20+00:00",
+"Sözcü Son Dakika": "2026-12-07T16:01:54+00:00",
+"Yeni Şafak Yerel": "2026-12-07T15:57:37+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T15:04:13+00:00",
 "@islamasalya": "2026-12-07T10:53:47+00:00",
-"Yeni Asır (İzmir)": "2026-12-07T11:59:02+00:00",
+"Yeni Asır (İzmir)": "2026-12-07T15:54:31+00:00",
 "İstanbul Gazetesi": "2026-12-07T14:01:00+00:00",
 "Kandilli Rasathanesi": "2026-12-07T14:24:37+00:00"
 }
