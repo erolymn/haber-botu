@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"93c772a3740108af",
-"727fae354dd160f5",
-"b8b2e195e3b1e2dd",
 "ad56a835f26259ce",
 "4039c1ba4f0816f6",
 "bf8885ec599f7950",
@@ -2999,39 +2996,12 @@
 "f2e67371ddb3339a",
 "eab578906cf4a83f",
 "3bc076181ef76f7b",
-"87c06532b5d902de"
+"87c06532b5d902de",
+"c1a6336f19308d6f",
+"9451cac8f5f4d176",
+"76d4f01cd05b69f7"
 ],
 "imzalar": [
-[
-"fabrikasinda",
-"mama",
-"patlama",
-"yaralilar"
-],
-[
-"cankaya",
-"cevre",
-"emlak",
-"gun",
-"odemelerinde",
-"temizlik",
-"vergisi"
-],
-[
-"100",
-"144",
-"avrupa",
-"ayda",
-"dayaniyor",
-"dugumluk",
-"kapida",
-"kuyruk",
-"mucize",
-"oluyor",
-"tam",
-"tamamlaniyor",
-"yil"
-],
 [
 "atti",
 "donem",
@@ -8774,15 +8744,42 @@
 "mahsur",
 "ocaginda",
 "patlama"
+],
+[
+"cezasi",
+"erzan",
+"hakkinda",
+"iste",
+"karar",
+"secil",
+"yeni"
+],
+[
+"aciklamasi",
+"den",
+"gul",
+"istanbul",
+"kar",
+"tatili",
+"valisi"
+],
+[
+"bolumu",
+"diplomanin",
+"hafiza",
+"karsiligi",
+"nin",
+"yayinda",
+"yeni"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-07T16:57:00+00:00",
 "Sonsöz (Ankara)": "2026-12-07T16:43:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
-"Sözcü Son Dakika": "2026-12-07T17:02:41+00:00",
-"Yeni Şafak Yerel": "2026-12-07T16:52:45+00:00",
+"Mynet Son Dakika": "2026-12-07T17:24:51+00:00",
+"Sözcü Son Dakika": "2026-12-07T17:57:16+00:00",
+"Yeni Şafak Yerel": "2026-12-07T18:01:21+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T15:04:13+00:00",
 "@islamasalya": "2026-12-07T17:00:17+00:00",
