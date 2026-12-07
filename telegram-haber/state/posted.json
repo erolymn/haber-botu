@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"cfd2ec6a7b511057",
-"9b96cc90874d5b6f",
-"b3356a2deca59486",
 "62d696ecb5af0d61",
 "ab6cce0fc112d381",
 "703c166ac360e1c2",
@@ -2999,41 +2996,12 @@
 "5b2b0d1e65eee132",
 "3a8af4c20ad61cb2",
 "563b2642fba3f13b",
-"6a9bc40b311eb365"
+"6a9bc40b311eb365",
+"4169e3fa893152cc",
+"04e0479236882dd9",
+"7d1c7a4bdb8b6738"
 ],
 "imzalar": [
-[
-"bolunuyor",
-"diger",
-"edin",
-"infaz",
-"kocami",
-"oyunculara",
-"seslendi",
-"uykum"
-],
-[
-"ambulans",
-"can",
-"carpisip",
-"devrildi",
-"duzce",
-"otomobille",
-"pazari",
-"yasandi"
-],
-[
-"100",
-"arasina",
-"basari",
-"buyuk",
-"dunyanin",
-"fizikcilerden",
-"girdiler",
-"iyi",
-"kadin",
-"turk"
-],
 [
 "balcik",
 "baskani",
@@ -8769,15 +8737,42 @@
 "gurultusune",
 "karsi",
 "siirle"
+],
+[
+"aciklandi",
+"belediye",
+"belediyede",
+"ctp",
+"ilk",
+"kktc",
+"onde",
+"secimlerinde",
+"sonuclar"
+],
+[
+"ara",
+"catalca",
+"egitime",
+"gun",
+"silivri",
+"verildi"
+],
+[
+"gemisi",
+"karaya",
+"kuru",
+"oturdu",
+"sariyer",
+"yuk"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T21:54:00+00:00",
-"Sonsöz (Ankara)": "2026-12-07T00:24:00+00:00",
+"Sonsöz (Ankara)": "2026-12-07T01:04:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-07T00:46:46+00:00",
-"Yeni Şafak Yerel": "2026-12-07T01:00:00+00:00",
+"Sözcü Son Dakika": "2026-12-07T01:54:54+00:00",
+"Yeni Şafak Yerel": "2026-12-07T01:09:24+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T21:01:08+00:00",
 "@islamasalya": "2026-12-06T15:40:21+00:00",
