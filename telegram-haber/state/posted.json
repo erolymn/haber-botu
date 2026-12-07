@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"8b4d5c189fadf9f9",
-"e828ff494382811a",
-"9404f80af803d4d1",
-"0782b5a775a975ed",
 "7e87e4103e9e03e9",
 "7655177525f5f670",
 "be8f5ec382856de2",
@@ -2999,30 +2995,13 @@
 "a5a7c7fac4e0b5c3",
 "451d1852efced337",
 "33188ce44ef7ffc2",
-"db1c102aad03c834"
+"db1c102aad03c834",
+"0980e0f9bb98af29",
+"1d711b69c9f87baa",
+"b93edd694b42361d",
+"eaaa91c2123eda10"
 ],
 "imzalar": [
-[
-"araclarda",
-"artti",
-"ikinci",
-"vites"
-],
-[
-"hakkinda",
-"harika",
-"ispanya",
-"nchez",
-"secimi",
-"sonrasi",
-"trump"
-],
-[
-"atik",
-"kuslara",
-"rulolar",
-"yemlik"
-],
 [
 "adalari",
 "aleut",
@@ -8760,6 +8739,39 @@
 "surucu",
 "takla",
 "yaralandi"
+],
+[
+"artiyor",
+"derece",
+"gidiyor",
+"hafta",
+"istanbul",
+"iste",
+"kar",
+"meteoroloji",
+"nin",
+"sicaklik",
+"tahminleri",
+"yeni"
+],
+[
+"fitch",
+"fiyat",
+"raporu",
+"ratings",
+"sigorta",
+"siniri",
+"sirketleri",
+"ten",
+"turkiye",
+"zorluyor"
+],
+[
+"aciklamasi",
+"ayligi",
+"engelli",
+"kilicdaroglu",
+"ndan"
 ]
 ],
 "son_tarih": {
@@ -8767,13 +8779,13 @@
 "Sonsöz (Ankara)": "2026-12-07T12:02:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
-"Sözcü Son Dakika": "2026-12-07T13:59:25+00:00",
-"Yeni Şafak Yerel": "2026-12-07T14:03:23+00:00",
+"Sözcü Son Dakika": "2026-12-07T14:53:29+00:00",
+"Yeni Şafak Yerel": "2026-12-07T15:00:20+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-07T13:02:29+00:00",
+"Olay (Bursa)": "2026-12-07T15:04:13+00:00",
 "@islamasalya": "2026-12-07T10:53:47+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T11:59:02+00:00",
 "İstanbul Gazetesi": "2026-12-07T14:01:00+00:00",
-"Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
+"Kandilli Rasathanesi": "2026-12-07T14:24:37+00:00"
 }
 }
