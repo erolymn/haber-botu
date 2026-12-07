@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"dc9ab662dad2528c",
-"1f408c54521c7e57",
-"c20f55c2815b3095",
 "1b97263d189e2e37",
 "b5c0717c81a95b22",
 "f6094eab1d43b782",
@@ -2999,43 +2996,12 @@
 "9776584ec8bdcd49",
 "0965ab33f5d37f2b",
 "cf04ab243e8cf0c2",
-"cdb874515fc6b165"
+"cdb874515fc6b165",
+"fcc492778b02ce64",
+"6dc09541ea79f006",
+"d2aa178e6ebe6ae8"
 ],
 "imzalar": [
-[
-"besiktas",
-"derbisi",
-"dikkat",
-"duzenlemesi",
-"galatasaray",
-"istanbullular",
-"tasimaya",
-"toplu"
-],
-[
-"alpin",
-"basari",
-"den",
-"helikopter",
-"ilk",
-"insansiz",
-"otonom",
-"tarihi",
-"ucusunu",
-"yapti",
-"yerli"
-],
-[
-"bakan",
-"bin",
-"duyurdu",
-"ilgilendiren",
-"imar",
-"karari",
-"kisiyi",
-"kurum",
-"tuzla"
-],
 [
 "derbisinde",
 "galatasaray",
@@ -8770,14 +8736,41 @@
 [
 "ispanya",
 "turkiye"
+],
+[
+"bicakli",
+"bursa",
+"kavga",
+"yarali"
+],
+[
+"alman",
+"audi",
+"binlerce",
+"cikariliyor",
+"devi",
+"isten",
+"kisi",
+"neler",
+"oluyor",
+"otomobil"
+],
+[
+"alinamiyor",
+"balik",
+"giden",
+"golu",
+"kisiden",
+"terkos",
+"tutmaya"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-07T21:56:00+00:00",
-"Sonsöz (Ankara)": "2026-12-07T21:42:00+00:00",
+"Haber Global": "2026-12-07T22:31:00+00:00",
+"Sonsöz (Ankara)": "2026-12-07T22:36:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T17:24:51+00:00",
-"Sözcü Son Dakika": "2026-12-07T22:00:56+00:00",
+"Sözcü Son Dakika": "2026-12-07T23:01:07+00:00",
 "Yeni Şafak Yerel": "2026-12-07T21:33:34+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T21:03:27+00:00",
