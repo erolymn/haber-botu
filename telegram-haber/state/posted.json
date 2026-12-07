@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"3bfa1678a7d2ccb6",
-"14952762d0d5e145",
-"5da3ee3b8b9fc2c7",
 "e0fb53c4cf09dec9",
 "631b5e2a4ce91df6",
 "9db81fa62c3ce0b1",
@@ -2999,36 +2996,12 @@
 "47b46b797e739254",
 "3d14cb5dc1192ff0",
 "141262616d77831e",
-"1156d29f897c80ac"
+"1156d29f897c80ac",
+"8eca5ae541ec2d34",
+"99d9edcb96adaea2",
+"d03e0833f417df9f"
 ],
 "imzalar": [
-[
-"destek",
-"filistin",
-"israil",
-"protestosu",
-"viyana",
-"yuruduler"
-],
-[
-"abdullah",
-"bicakli",
-"kara",
-"konya",
-"saldiri",
-"siginan",
-"yasindaki",
-"yerine"
-],
-[
-"acik",
-"arjantin",
-"ciftler",
-"ipek",
-"milli",
-"sampiyonu",
-"tenisci"
-],
 [
 "bulundu",
 "kadin",
@@ -8753,11 +8726,36 @@
 "parti",
 "sonunu",
 "surekleri"
+],
+[
+"asgari",
+"bugun",
+"emekliye",
+"kabine",
+"masada",
+"toplaniyor",
+"ucret",
+"zam"
+],
+[
+"ekipler",
+"gecti",
+"gemideki",
+"harekete",
+"karaya",
+"murettebat",
+"oturan"
+],
+[
+"basladi",
+"borsa",
+"dususle",
+"gune"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-07T05:53:00+00:00",
-"Sonsöz (Ankara)": "2026-12-07T01:04:00+00:00",
+"Haber Global": "2026-12-07T07:02:00+00:00",
+"Sonsöz (Ankara)": "2026-12-07T06:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
 "Sözcü Son Dakika": "2026-12-07T07:02:53+00:00",
@@ -8766,7 +8764,7 @@
 "Olay (Bursa)": "2026-12-07T06:55:34+00:00",
 "@islamasalya": "2026-12-06T15:40:21+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T03:50:18+00:00",
-"İstanbul Gazetesi": "2026-12-07T04:40:00+00:00",
+"İstanbul Gazetesi": "2026-12-07T06:51:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
 }
