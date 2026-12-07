@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e0cec4cf9e5b677b",
-"bc7be89693dde157",
-"e7e2e7eeb38244cf",
 "cfd2ec6a7b511057",
 "9b96cc90874d5b6f",
 "b3356a2deca59486",
@@ -2999,36 +2996,12 @@
 "98fbd8e4dd3f9cc0",
 "0b1d0faf16e79a29",
 "126e73ceafd69952",
-"5b2b0d1e65eee132"
+"5b2b0d1e65eee132",
+"3a8af4c20ad61cb2",
+"563b2642fba3f13b",
+"6a9bc40b311eb365"
 ],
 "imzalar": [
-[
-"gitti",
-"izmir",
-"kafilesi",
-"trabzonspor"
-],
-[
-"bagimliliginin",
-"bile",
-"dinlenirken",
-"isareti",
-"musunuz",
-"rahatlayamiyor",
-"stres"
-],
-[
-"acikalin",
-"birsel",
-"dan",
-"gulse",
-"peker",
-"sari",
-"sozler",
-"yilan",
-"zehir",
-"zemberek"
-],
 [
 "bolunuyor",
 "diger",
@@ -8773,15 +8746,38 @@
 "gencler",
 "night",
 "universiteli"
+],
+[
+"gorevli",
+"gozaltinda",
+"iki",
+"olumunde",
+"umut",
+"yasindaki"
+],
+[
+"hakimlik",
+"inceleme",
+"iran",
+"talimati",
+"yasagi",
+"yillik"
+],
+[
+"cagin",
+"cikiyor",
+"gurultusune",
+"karsi",
+"siirle"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T21:54:00+00:00",
-"Sonsöz (Ankara)": "2026-12-06T23:30:00+00:00",
+"Sonsöz (Ankara)": "2026-12-07T00:24:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T23:07:23+00:00",
-"Yeni Şafak Yerel": "2026-12-06T21:53:29+00:00",
+"Sözcü Son Dakika": "2026-12-07T00:46:46+00:00",
+"Yeni Şafak Yerel": "2026-12-07T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T21:01:08+00:00",
 "@islamasalya": "2026-12-06T15:40:21+00:00",
