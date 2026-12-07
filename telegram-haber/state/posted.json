@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7162d3d096466bd5",
-"7d0450887042cecc",
-"0d1b642fe75bf095",
 "0c0ef990ba3ca75a",
 "297647285a38e8ca",
 "c6a7e009653d48e5",
@@ -2999,41 +2996,12 @@
 "7d1c7a4bdb8b6738",
 "89a5bd0680713e73",
 "e39cec862ba36ead",
-"f3d4c461856e9fcf"
+"f3d4c461856e9fcf",
+"ee65e08eb2727f0a",
+"077c2d47c5dbb58e",
+"4b6c859ab2b9854f"
 ],
 "imzalar": [
-[
-"basladi",
-"bilinen",
-"hasat",
-"iklimiyle",
-"ilk",
-"karadeniz",
-"kiyisinda",
-"muz",
-"soguk",
-"ulkede",
-"uretimi",
-"yapildi"
-],
-[
-"akturkoglu",
-"kerem",
-"sok",
-"tepki"
-],
-[
-"akseki",
-"babaevine",
-"deki",
-"den",
-"donmuslerdi",
-"izmir",
-"kadinin",
-"sonu",
-"yangin",
-"yasli"
-],
 [
 "belli",
 "formula",
@@ -8757,19 +8725,41 @@
 "kadin",
 "kaymakam",
 "nin"
+],
+[
+"bestepe",
+"gundemle",
+"kabine",
+"toplaniyor",
+"yogun"
+],
+[
+"faciasi",
+"motosiklet",
+"olu",
+"soma"
+],
+[
+"115",
+"gemi",
+"karaya",
+"metre",
+"murettebatli",
+"oturdu",
+"uzunlugunda"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-07T02:51:00+00:00",
+"Haber Global": "2026-12-07T03:44:00+00:00",
 "Sonsöz (Ankara)": "2026-12-07T01:04:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
+"Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
 "Sözcü Son Dakika": "2026-12-07T02:35:11+00:00",
 "Yeni Şafak Yerel": "2026-12-07T01:09:24+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T02:52:30+00:00",
 "@islamasalya": "2026-12-06T15:40:21+00:00",
-"Yeni Asır (İzmir)": "2026-12-06T20:39:17+00:00",
+"Yeni Asır (İzmir)": "2026-12-07T03:50:18+00:00",
 "İstanbul Gazetesi": "2026-12-06T21:35:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
