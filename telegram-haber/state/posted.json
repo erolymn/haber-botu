@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"1f0348edde974ba2",
-"23cdfa1175e8af40",
-"047475adc8f9386d",
 "324d8803448b4a8f",
 "04da41d3ddf6b5af",
 "33f045f3da968e6c",
@@ -2999,37 +2996,12 @@
 "d03e0833f417df9f",
 "0de173e078d9d538",
 "679ef36383ae8b50",
-"f4436c1feccc4e15"
+"f4436c1feccc4e15",
+"d72b5bbd8c407004",
+"6d54f860bd65491a",
+"749fc07978d9ae79"
 ],
 "imzalar": [
-[
-"acildi",
-"blok",
-"goturuyor",
-"ispanya",
-"onde",
-"sag",
-"sandiklarin",
-"secimleri",
-"secimlerinde",
-"yuzde"
-],
-[
-"avrupa",
-"dunya",
-"gidemeyecek",
-"kupasi",
-"ucuncusu",
-"yunanistan"
-],
-[
-"gencler",
-"ruh",
-"sagligi",
-"yapay",
-"yoneliyor",
-"zekaya"
-],
 [
 "2027",
 "asgari",
@@ -8752,6 +8724,33 @@
 "protesto",
 "sandalye",
 "yurudu"
+],
+[
+"bitmedigi",
+"filistin",
+"tukenmedigi",
+"umudun",
+"yer",
+"zulmun"
+],
+[
+"cevdet",
+"gelecege",
+"guclu",
+"ilerleyecek",
+"mureffeh",
+"turkiye",
+"yilmaz"
+],
+[
+"bati",
+"cezaya",
+"den",
+"tepki",
+"trakya",
+"turklerine",
+"verilen",
+"ytb"
 ]
 ],
 "son_tarih": {
@@ -8760,10 +8759,10 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
 "Sözcü Son Dakika": "2026-12-07T07:53:05+00:00",
-"Yeni Şafak Yerel": "2026-12-07T08:02:59+00:00",
+"Yeni Şafak Yerel": "2026-12-07T09:03:30+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-07T06:55:34+00:00",
-"@islamasalya": "2026-12-06T15:40:21+00:00",
+"Olay (Bursa)": "2026-12-07T08:55:57+00:00",
+"@islamasalya": "2026-12-07T08:41:08+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T03:50:18+00:00",
 "İstanbul Gazetesi": "2026-12-07T06:51:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
