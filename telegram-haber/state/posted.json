@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b0e2a924323907a9",
-"72b6bd6f62f3f64f",
-"a5b8d61a59c95bdb",
 "50f234d1cf780b63",
 "2e2d4d139401d019",
 "b0e587be944b232d",
@@ -2999,52 +2996,12 @@
 "f37d3fc2a085e986",
 "363a7a3d761310d1",
 "de7e74021e227be4",
-"2b452a40936186b1"
+"2b452a40936186b1",
+"8921da1286527e67",
+"5d82aca8079c4b82",
+"50722ee638d173c1"
 ],
 "imzalar": [
-[
-"dakikalik",
-"dakikaya",
-"dusecek",
-"geliyor",
-"ici",
-"istanbul",
-"sehir",
-"tuneli",
-"uzun",
-"yol"
-],
-[
-"alejandro",
-"besiktas",
-"derbisinin",
-"galatasaray",
-"muniz",
-"ruiz"
-],
-[
-"adamlari",
-"araya",
-"bab",
-"binlerce",
-"bircok",
-"cagrisi",
-"cezayir",
-"den",
-"fecrin",
-"gazze",
-"getirdi",
-"islam",
-"kentinde",
-"mumini",
-"namazinda",
-"nin",
-"sabah",
-"suriye",
-"ulasan",
-"ulkesine",
-"yayilarak"
-],
 [
 "cevrildi",
 "ekonomisinde",
@@ -8788,17 +8745,48 @@
 "vargas",
 "yapilan",
 "yayinda"
+],
+[
+"degisti",
+"durumu",
+"karagumruk",
+"lig",
+"puan",
+"vanspor",
+"yendi"
+],
+[
+"cumhurbaskani",
+"erdogan",
+"erol",
+"mesaji",
+"musikisi",
+"paylasti",
+"sayan",
+"taziye",
+"turk",
+"yasta"
+],
+[
+"basina",
+"bursaspor",
+"gecti",
+"ligde",
+"stari",
+"super",
+"takimi",
+"tek"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-07T16:57:00+00:00",
+"Haber Global": "2026-12-07T20:11:00+00:00",
 "Sonsöz (Ankara)": "2026-12-07T16:43:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T17:24:51+00:00",
 "Sözcü Son Dakika": "2026-12-07T20:03:51+00:00",
-"Yeni Şafak Yerel": "2026-12-07T20:03:03+00:00",
+"Yeni Şafak Yerel": "2026-12-07T21:00:58+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-07T15:04:13+00:00",
+"Olay (Bursa)": "2026-12-07T21:03:27+00:00",
 "@islamasalya": "2026-12-07T19:14:03+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T15:54:31+00:00",
 "İstanbul Gazetesi": "2026-12-07T18:50:00+00:00",
