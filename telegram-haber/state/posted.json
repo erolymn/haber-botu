@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e77486bf51f76ad2",
-"a2108a7f8b9c4a73",
-"c043e1f64ee6b986",
 "a263f49dbb5fb3ac",
 "1990bc8f29effe4a",
 "0cd7f8ee8c843f06",
@@ -2999,35 +2996,12 @@
 "d9af772bcd726220",
 "226fbc56a805349e",
 "247d8d87bc9241ec",
-"2ed55849ddc0505d"
+"2ed55849ddc0505d",
+"31aae8888195d694",
+"f91af5463cb013c5",
+"a5a7c7fac4e0b5c3"
 ],
 "imzalar": [
-[
-"bicakli",
-"genc",
-"hayatini",
-"kavga",
-"kaybetti",
-"seydisehir",
-"yasindaki"
-],
-[
-"akaryakita",
-"asacak",
-"litresi",
-"motorinin",
-"vergi",
-"zammi"
-],
-[
-"aliskanlik",
-"bozuyor",
-"dikkat",
-"erteleyenler",
-"olabilir",
-"sagliginizi",
-"surekli"
-],
 [
 "700",
 "altin",
@@ -8757,6 +8731,40 @@
 "kucuk",
 "sessiz",
 "yanindaki"
+],
+[
+"alarmi",
+"arama",
+"bomba",
+"daki",
+"hirvatistan",
+"polis",
+"thy",
+"ucaginda",
+"yapti"
+],
+[
+"700",
+"aydin",
+"baskan",
+"bursa",
+"dan",
+"fethinin",
+"imza",
+"nin",
+"onemli",
+"yilinda"
+],
+[
+"altinda",
+"benli",
+"camlidere",
+"dronla",
+"goruntulendi",
+"kar",
+"kareler",
+"masalsi",
+"yaylasi"
 ]
 ],
 "son_tarih": {
@@ -8764,10 +8772,10 @@
 "Sonsöz (Ankara)": "2026-12-07T12:02:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
-"Sözcü Son Dakika": "2026-12-07T12:04:08+00:00",
-"Yeni Şafak Yerel": "2026-12-07T12:03:14+00:00",
+"Sözcü Son Dakika": "2026-12-07T13:02:01+00:00",
+"Yeni Şafak Yerel": "2026-12-07T13:03:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-07T12:03:21+00:00",
+"Olay (Bursa)": "2026-12-07T13:02:29+00:00",
 "@islamasalya": "2026-12-07T10:53:47+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T11:59:02+00:00",
 "İstanbul Gazetesi": "2026-12-07T06:51:00+00:00",
