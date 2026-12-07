@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"c4b5bafff2fdf575",
-"8a2544055ef64c8a",
-"5c206e1f2ff4d7b7",
 "006349f772d297d5",
 "7c65a6c6386ded03",
 "1f523f8e9cfd44e1",
@@ -2999,38 +2996,12 @@
 "eaaa91c2123eda10",
 "a31a80970fa1c90d",
 "e44e56b1177348a4",
-"cc6e5861218dbb97"
+"cc6e5861218dbb97",
+"0e007913b861f0bc",
+"db2daf2828065f5c",
+"f2e67371ddb3339a"
 ],
 "imzalar": [
-[
-"alaska",
-"arda",
-"art",
-"buyuklugunde",
-"depremler"
-],
-[
-"acildi",
-"avrupa",
-"degistirecek",
-"dengeleri",
-"kapilar",
-"karar",
-"resmen",
-"ulkeye"
-],
-[
-"besiktas",
-"derbi",
-"galatasaray",
-"iste",
-"kadrosunda",
-"leri",
-"muhtemel",
-"olacak",
-"osimhen",
-"victor"
-],
 [
 "dalga",
 "fon",
@@ -8785,18 +8756,36 @@
 "surpriz",
 "uefa",
 "uzman"
+],
+[
+"istanbul",
+"kar",
+"kilitledi",
+"trafigi",
+"yagisi"
+],
+[
+"allah"
+],
+[
+"erzan",
+"hakkinda",
+"hapis",
+"karari",
+"secil",
+"yil"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-07T12:00:00+00:00",
+"Haber Global": "2026-12-07T16:57:00+00:00",
 "Sonsöz (Ankara)": "2026-12-07T12:02:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
-"Sözcü Son Dakika": "2026-12-07T16:01:54+00:00",
+"Sözcü Son Dakika": "2026-12-07T17:02:41+00:00",
 "Yeni Şafak Yerel": "2026-12-07T15:57:37+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T15:04:13+00:00",
-"@islamasalya": "2026-12-07T10:53:47+00:00",
+"@islamasalya": "2026-12-07T17:00:17+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T15:54:31+00:00",
 "İstanbul Gazetesi": "2026-12-07T14:01:00+00:00",
 "Kandilli Rasathanesi": "2026-12-07T14:24:37+00:00"
