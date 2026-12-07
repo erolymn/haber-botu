@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e0fb53c4cf09dec9",
-"631b5e2a4ce91df6",
-"9db81fa62c3ce0b1",
 "1f0348edde974ba2",
 "23cdfa1175e8af40",
 "047475adc8f9386d",
@@ -2999,37 +2996,12 @@
 "1156d29f897c80ac",
 "8eca5ae541ec2d34",
 "99d9edcb96adaea2",
-"d03e0833f417df9f"
+"d03e0833f417df9f",
+"0de173e078d9d538",
+"679ef36383ae8b50",
+"f4436c1feccc4e15"
 ],
 "imzalar": [
-[
-"bulundu",
-"kadin",
-"kaybolan",
-"ormanda",
-"saat",
-"yasindaki"
-],
-[
-"balikesir",
-"firtina",
-"karaya",
-"tekne",
-"vurdu"
-],
-[
-"basbakanliga",
-"blok",
-"daki",
-"edebilir",
-"ispanya",
-"onde",
-"pedro",
-"sag",
-"sanchez",
-"secimde",
-"veda"
-],
 [
 "acildi",
 "blok",
@@ -8751,15 +8723,44 @@
 "borsa",
 "dususle",
 "gune"
+],
+[
+"aile",
+"arasinda",
+"gunde",
+"ilk",
+"kirdi",
+"rekor",
+"sinemasinda",
+"turk",
+"yil"
+],
+[
+"den",
+"gazze",
+"goruntu",
+"yakan",
+"yurek"
+],
+[
+"binlerce",
+"dagilim",
+"edildi",
+"kisi",
+"kurallari",
+"meksika",
+"protesto",
+"sandalye",
+"yurudu"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-07T07:02:00+00:00",
-"Sonsöz (Ankara)": "2026-12-07T06:21:00+00:00",
+"Sonsöz (Ankara)": "2026-12-07T07:56:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T03:54:13+00:00",
-"Sözcü Son Dakika": "2026-12-07T07:02:53+00:00",
-"Yeni Şafak Yerel": "2026-12-07T07:01:58+00:00",
+"Sözcü Son Dakika": "2026-12-07T07:53:05+00:00",
+"Yeni Şafak Yerel": "2026-12-07T08:02:59+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T06:55:34+00:00",
 "@islamasalya": "2026-12-06T15:40:21+00:00",
