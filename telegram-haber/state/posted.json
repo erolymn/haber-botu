@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"73ae037a6fc86e68",
-"fbacadd2f8cb23e6",
-"06d499f40db73a44",
 "e0cec4cf9e5b677b",
 "bc7be89693dde157",
 "e7e2e7eeb38244cf",
@@ -2999,38 +2996,12 @@
 "182557bc55ac0570",
 "1f180e916edee476",
 "5826300dae5771b9",
-"98fbd8e4dd3f9cc0"
+"98fbd8e4dd3f9cc0",
+"0b1d0faf16e79a29",
+"126e73ceafd69952",
+"5b2b0d1e65eee132"
 ],
 "imzalar": [
-[
-"cikarildi",
-"erzurumspor",
-"fenerbahce",
-"kadrosundan",
-"maci",
-"soku"
-],
-[
-"anadolu",
-"atesi",
-"dansla",
-"efsanesine",
-"nden",
-"troya",
-"yolculuk"
-],
-[
-"asamasindaki",
-"basti",
-"bosanma",
-"bursa",
-"donduran",
-"esinin",
-"evini",
-"kan",
-"olay",
-"satirla"
-],
 [
 "gitti",
 "izmir",
@@ -8775,20 +8746,47 @@
 "kktc",
 "ndan",
 "secimleri"
+],
+[
+"alevlere",
+"halindeki",
+"istanbul",
+"otomobil",
+"seyir",
+"teslim"
+],
+[
+"100",
+"alev",
+"halindeki",
+"karayolu",
+"nda",
+"otomobil",
+"seyir",
+"yandi"
+],
+[
+"baskent",
+"bulustu",
+"etkinliginde",
+"game",
+"gencler",
+"night",
+"universiteli"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-06T21:54:00+00:00",
-"Sonsöz (Ankara)": "2026-12-06T22:57:00+00:00",
+"Sonsöz (Ankara)": "2026-12-06T23:30:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-06T04:57:59+00:00",
-"Sözcü Son Dakika": "2026-12-06T22:55:32+00:00",
+"Sözcü Son Dakika": "2026-12-06T23:07:23+00:00",
 "Yeni Şafak Yerel": "2026-12-06T21:53:29+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-06T21:01:08+00:00",
 "@islamasalya": "2026-12-06T15:40:21+00:00",
 "Yeni Asır (İzmir)": "2026-12-06T20:39:17+00:00",
-"İstanbul Gazetesi": "2026-12-06T15:41:00+00:00",
+"İstanbul Gazetesi": "2026-12-06T21:35:00+00:00",
 "Kandilli Rasathanesi": "2026-12-05T03:28:59+00:00"
 }
 }
