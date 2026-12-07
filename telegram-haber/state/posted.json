@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ad56a835f26259ce",
-"4039c1ba4f0816f6",
-"bf8885ec599f7950",
 "7765c054f1c3bc0c",
 "7bc8d572456e26ea",
 "f994b27ff1717304",
@@ -2999,39 +2996,12 @@
 "87c06532b5d902de",
 "c1a6336f19308d6f",
 "9451cac8f5f4d176",
-"76d4f01cd05b69f7"
+"76d4f01cd05b69f7",
+"7a539f17347412f1",
+"f6a7031e3d652cf4",
+"f37d3fc2a085e986"
 ],
 "imzalar": [
-[
-"atti",
-"donem",
-"fark",
-"ilk",
-"macinda",
-"mestan",
-"turgutluspor",
-"yeni",
-"zeynep"
-],
-[
-"arkadasina",
-"bursa",
-"daki",
-"dehset",
-"evde",
-"kursun",
-"yagdirdi"
-],
-[
-"acil",
-"arda",
-"guler",
-"kodlu",
-"madrid",
-"real",
-"sonrasi",
-"uyari"
-],
 [
 "adresi",
 "belli",
@@ -8771,6 +8741,37 @@
 "nin",
 "yayinda",
 "yeni"
+],
+[
+"afetin",
+"bartin",
+"buyuk",
+"calgan",
+"dondugumuzu",
+"dusunuyorum",
+"kapisindan",
+"valisi"
+],
+[
+"altindaki",
+"bartin",
+"gocuk",
+"isci",
+"kurtarildi",
+"maden",
+"ocaginda",
+"patlama"
+],
+[
+"bingol",
+"carpisti",
+"feci",
+"kaza",
+"kisi",
+"minibus",
+"otobusu",
+"yaralandi",
+"yolcu"
 ]
 ],
 "son_tarih": {
@@ -8778,13 +8779,13 @@
 "Sonsöz (Ankara)": "2026-12-07T16:43:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T17:24:51+00:00",
-"Sözcü Son Dakika": "2026-12-07T17:57:16+00:00",
-"Yeni Şafak Yerel": "2026-12-07T18:01:21+00:00",
+"Sözcü Son Dakika": "2026-12-07T18:57:58+00:00",
+"Yeni Şafak Yerel": "2026-12-07T18:58:03+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T15:04:13+00:00",
 "@islamasalya": "2026-12-07T17:00:17+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T15:54:31+00:00",
-"İstanbul Gazetesi": "2026-12-07T16:43:00+00:00",
+"İstanbul Gazetesi": "2026-12-07T18:50:00+00:00",
 "Kandilli Rasathanesi": "2026-12-07T14:24:37+00:00"
 }
 }
