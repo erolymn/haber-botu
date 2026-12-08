@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fd6212aefda36061",
-"a0c2ddb645f81677",
-"6964fb815b846978",
 "9c61bc1d939e0230",
 "731c00f70bd3bd81",
 "f01dc11f16f0bfec",
@@ -2999,38 +2996,12 @@
 "64fc081acddb227a",
 "d17f349605ea57c1",
 "d40944dcaaa3aba1",
-"e2b4a0951e26f196"
+"e2b4a0951e26f196",
+"9b7dd0b063d27475",
+"17c3d76e0a2bfa8a",
+"4a3cd889464fa7d7"
 ],
 "imzalar": [
-[
-"galatasarayli",
-"gece",
-"paylasimi",
-"sorumlulugu",
-"tum",
-"ustleniyorum",
-"yarisi",
-"yildizdan"
-],
-[
-"birlesiyor",
-"dev",
-"markasi",
-"nin",
-"turkiye"
-],
-[
-"ankara",
-"basliklar",
-"basliyor",
-"bugun",
-"forumu",
-"iletisim",
-"kritik",
-"neler",
-"yapay",
-"zek"
-],
 [
 "aralik",
 "den",
@@ -8754,6 +8725,40 @@
 "ucagi",
 "yakalandi",
 "yillik"
+],
+[
+"agza",
+"atti",
+"geldi",
+"kisi",
+"kutahya",
+"otomobil",
+"takla",
+"tarlaya",
+"ucup",
+"yaralandi",
+"yurekler"
+],
+[
+"adim",
+"almanya",
+"dusmanca",
+"kizdirdi",
+"nin",
+"plani",
+"rusya"
+],
+[
+"aralandi",
+"ayrilik",
+"basinda",
+"buyuk",
+"fenerbahce",
+"gelmisti",
+"kapisi",
+"karar",
+"sezon",
+"umutlarla"
 ]
 ],
 "son_tarih": {
@@ -8761,12 +8766,12 @@
 "Sonsöz (Ankara)": "2026-12-08T15:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
-"Sözcü Son Dakika": "2026-12-08T16:05:43+00:00",
-"Yeni Şafak Yerel": "2026-12-08T14:59:32+00:00",
+"Sözcü Son Dakika": "2026-12-08T17:02:14+00:00",
+"Yeni Şafak Yerel": "2026-12-08T17:04:50+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T12:57:28+00:00",
 "@islamasalya": "2026-12-08T15:50:46+00:00",
-"Yeni Asır (İzmir)": "2026-12-07T21:20:22+00:00",
+"Yeni Asır (İzmir)": "2026-12-08T17:00:39+00:00",
 "İstanbul Gazetesi": "2026-12-08T08:01:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
