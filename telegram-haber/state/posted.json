@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"1b97263d189e2e37",
-"b5c0717c81a95b22",
-"f6094eab1d43b782",
 "cc68b591e0db60af",
 "9188963f9dcf55c3",
 "3ddd123b77eb2ae0",
@@ -2999,33 +2996,12 @@
 "cdb874515fc6b165",
 "fcc492778b02ce64",
 "6dc09541ea79f006",
-"d2aa178e6ebe6ae8"
+"d2aa178e6ebe6ae8",
+"cbfb17546e0a1780",
+"06c65f890944aca1",
+"dedc1157f48e6263"
 ],
 "imzalar": [
-[
-"derbisinde",
-"galatasaray",
-"gunun",
-"ilk",
-"kazanan"
-],
-[
-"cikti",
-"daki",
-"devasa",
-"faylar",
-"gecti",
-"harekete",
-"hatay",
-"nedeni",
-"ortaya",
-"uyarisi",
-"uzmanindan",
-"yariklarin"
-],
-[
-"kahh"
-],
 [
 "ilceye",
 "kolera",
@@ -8763,14 +8739,40 @@
 "kisiden",
 "terkos",
 "tutmaya"
+],
+[
+"engeli",
+"kar",
+"motosiklet",
+"samsun",
+"suruculerine"
+],
+[
+"amasra",
+"donuldu",
+"esiginden",
+"faciasinin",
+"isci",
+"kurtarildi",
+"maden"
+],
+[
+"ilk",
+"kareleri",
+"nasa",
+"nesil",
+"nin",
+"teleskobundan",
+"uzayin",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-07T22:31:00+00:00",
-"Sonsöz (Ankara)": "2026-12-07T22:36:00+00:00",
+"Haber Global": "2026-12-07T23:01:00+00:00",
+"Sonsöz (Ankara)": "2026-12-07T23:30:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T17:24:51+00:00",
-"Sözcü Son Dakika": "2026-12-07T23:01:07+00:00",
+"Sözcü Son Dakika": "2026-12-07T23:57:15+00:00",
 "Yeni Şafak Yerel": "2026-12-07T21:33:34+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-07T21:03:27+00:00",
