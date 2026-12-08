@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8949582d0a297a0b",
-"6d8d510a27056b12",
-"c0b030631f8887e0",
 "a3567094ba0d3787",
 "5afbb34af71a415f",
 "f520b006542807fd",
@@ -2999,38 +2996,12 @@
 "d1151a2804839c96",
 "b460bb390f9726d3",
 "1eee9f823917ba21",
-"853b434e78350f71"
+"853b434e78350f71",
+"51c31c54af53fefe",
+"80376bcfaa4551ee",
+"317069202d353dfb"
 ],
 "imzalar": [
-[
-"gazze",
-"isgalci",
-"israil",
-"itibariyle",
-"vuruyor"
-],
-[
-"cig",
-"dev",
-"gozaltinda",
-"koftecilerin",
-"meydan",
-"sahibi",
-"savasi",
-"zincirin"
-],
-[
-"aralik",
-"belli",
-"gunku",
-"hakemleri",
-"kupasi",
-"maclarin",
-"nda",
-"persembe",
-"turkiye",
-"ziraat"
-],
 [
 "gazze",
 "itibariyle"
@@ -8766,15 +8737,43 @@
 "sifresiz",
 "trt",
 "yayinlanacak"
+],
+[
+"aciklama",
+"daki",
+"getirildi",
+"ilgili",
+"konya",
+"kritik",
+"olayla",
+"rtuk",
+"ten",
+"yasagi",
+"yayin"
+],
+[
+"gol",
+"kart",
+"kirmizi",
+"macinda",
+"sabah",
+"villarreal"
+],
+[
+"adana",
+"bulundu",
+"cocuk",
+"gun",
+"kayip"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T07:57:00+00:00",
+"Haber Global": "2026-12-08T19:59:00+00:00",
 "Sonsöz (Ankara)": "2026-12-08T18:06:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
-"Sözcü Son Dakika": "2026-12-08T18:06:18+00:00",
-"Yeni Şafak Yerel": "2026-12-08T19:05:00+00:00",
+"Sözcü Son Dakika": "2026-12-08T20:04:34+00:00",
+"Yeni Şafak Yerel": "2026-12-08T19:54:37+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T12:57:28+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
