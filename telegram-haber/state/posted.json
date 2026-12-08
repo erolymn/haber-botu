@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"dbff3779a4312810",
-"ef6d9102bc0a15c7",
-"eb82bf7d4b8fdee8",
 "05996974a5ecdb16",
 "16267701fb83ab24",
 "8b96b8a81974bde4",
@@ -2999,38 +2996,12 @@
 "a937642727c85a9c",
 "a2060b7214c01885",
 "9a54bd4c2c81b9bb",
-"86eb4f1e82f9a6ec"
+"86eb4f1e82f9a6ec",
+"2b578afd37e47c9f",
+"f870468b2bb5f4be",
+"fb0e5fa05a7e4e0f"
 ],
 "imzalar": [
-[
-"carpici",
-"dan",
-"derbi",
-"italiano",
-"itirafi",
-"kazanabilirdik",
-"onu",
-"yapsak"
-],
-[
-"galatasaray",
-"gelmek",
-"istiyoruz",
-"italiano",
-"seviyesine",
-"vincenzo"
-],
-[
-"aci",
-"besiktas",
-"galatasaray",
-"geciren",
-"kalp",
-"krizi",
-"maci",
-"oncesi",
-"taraftardan"
-],
 [
 "kaldi",
 "kar",
@@ -8763,11 +8734,32 @@
 "sunuyor",
 "whatsapp",
 "yeni"
+],
+[
+"bugun",
+"hangi",
+"ligi",
+"maclar",
+"nde",
+"sampiyonlar"
+],
+[
+"kaza",
+"samsun",
+"zincirleme"
+],
+[
+"ates",
+"davada",
+"gelisme",
+"veyis",
+"yargilandigi",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T05:50:00+00:00",
-"Sonsöz (Ankara)": "2026-12-08T06:04:00+00:00",
+"Haber Global": "2026-12-08T07:57:00+00:00",
+"Sonsöz (Ankara)": "2026-12-08T07:58:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
 "Sözcü Son Dakika": "2026-12-08T08:03:05+00:00",
@@ -8776,7 +8768,7 @@
 "Olay (Bursa)": "2026-12-08T08:05:46+00:00",
 "@islamasalya": "2026-12-07T19:14:03+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T21:20:22+00:00",
-"İstanbul Gazetesi": "2026-12-07T21:34:00+00:00",
+"İstanbul Gazetesi": "2026-12-08T08:01:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
