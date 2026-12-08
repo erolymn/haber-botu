@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"701f8401dde39557",
-"bf2d97a75ccb4714",
-"f4e9ae8555f30a4b",
 "8949582d0a297a0b",
 "6d8d510a27056b12",
 "c0b030631f8887e0",
@@ -2999,40 +2996,12 @@
 "714719d996d0aacb",
 "f9140d723b61556d",
 "e99b49bcb1a758d9",
-"d1151a2804839c96"
+"d1151a2804839c96",
+"b460bb390f9726d3",
+"1eee9f823917ba21",
+"853b434e78350f71"
 ],
 "imzalar": [
-[
-"bursa",
-"cezaevine",
-"dehset",
-"gonderildi",
-"sacmisti"
-],
-[
-"bogazi",
-"brent",
-"cikti",
-"dolara",
-"etkili",
-"hurmuz",
-"ndaki",
-"petrolun",
-"saldirilar",
-"varili"
-],
-[
-"101",
-"dan",
-"duyurusu",
-"hissede",
-"iptali",
-"kisiye",
-"lisans",
-"spk",
-"suc",
-"yaptirim"
-],
 [
 "gazze",
 "isgalci",
@@ -8761,6 +8730,42 @@
 "hakan",
 "savas",
 "zamani"
+],
+[
+"aralik",
+"dikkat",
+"dondurucu",
+"durumu",
+"gunlere",
+"hava",
+"izmir",
+"soguk",
+"uyarisi",
+"yagmur"
+],
+[
+"500",
+"bakan",
+"bayraktar",
+"dolar",
+"hedefliyoruz",
+"milyar",
+"onumuzdeki",
+"yatirim",
+"yilda"
+],
+[
+"aek",
+"atina",
+"canli",
+"galatasaray",
+"hangi",
+"izle",
+"kanalda",
+"maci",
+"sifresiz",
+"trt",
+"yayinlanacak"
 ]
 ],
 "son_tarih": {
@@ -8769,12 +8774,12 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
 "Sözcü Son Dakika": "2026-12-08T18:06:18+00:00",
-"Yeni Şafak Yerel": "2026-12-08T18:04:57+00:00",
+"Yeni Şafak Yerel": "2026-12-08T19:05:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T12:57:28+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
-"Yeni Asır (İzmir)": "2026-12-08T17:00:39+00:00",
-"İstanbul Gazetesi": "2026-12-08T18:04:00+00:00",
+"Yeni Asır (İzmir)": "2026-12-08T18:40:31+00:00",
+"İstanbul Gazetesi": "2026-12-08T19:00:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
