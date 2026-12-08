@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"f5874da3c57e0814",
-"3866455ab2203f72",
-"fd17c84d957748a7",
 "fd6212aefda36061",
 "a0c2ddb645f81677",
 "6964fb815b846978",
@@ -2999,39 +2996,12 @@
 "eacf5a0861f1a873",
 "b7ebd0b9b9093947",
 "c87bc33216026f7e",
-"64fc081acddb227a"
+"64fc081acddb227a",
+"d17f349605ea57c1",
+"d40944dcaaa3aba1",
+"e2b4a0951e26f196"
 ],
 "imzalar": [
-[
-"apartmanin",
-"catisi",
-"coktu",
-"hasarli",
-"malatya",
-"olmadi",
-"yaralanan"
-],
-[
-"bitiyor",
-"diyenlerin",
-"edilecek",
-"elden",
-"iptal",
-"nakit",
-"odeme",
-"parayi",
-"satisi",
-"tapuda",
-"verdik"
-],
-[
-"altin",
-"basladi",
-"gram",
-"gunune",
-"sali",
-"yukselisle"
-],
 [
 "galatasarayli",
 "gece",
@@ -8759,18 +8729,43 @@
 "bicaklamisti",
 "boynundan",
 "cezasi"
+],
+[
+"cikti",
+"corum",
+"kavga",
+"macta"
+],
+[
+"altinda",
+"bombardiman",
+"gazze",
+"itibariyle",
+"siddetli"
+],
+[
+"bitiren",
+"dakikalar",
+"kala",
+"kaldirmasina",
+"kariyerini",
+"olay",
+"pilotluk",
+"ucagi",
+"yakalandi",
+"yillik"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-08T07:57:00+00:00",
-"Sonsöz (Ankara)": "2026-12-08T10:00:00+00:00",
+"Sonsöz (Ankara)": "2026-12-08T15:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
-"Sözcü Son Dakika": "2026-12-08T15:04:32+00:00",
+"Sözcü Son Dakika": "2026-12-08T16:05:43+00:00",
 "Yeni Şafak Yerel": "2026-12-08T14:59:32+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T12:57:28+00:00",
-"@islamasalya": "2026-12-08T14:00:22+00:00",
+"@islamasalya": "2026-12-08T15:50:46+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T21:20:22+00:00",
 "İstanbul Gazetesi": "2026-12-08T08:01:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
