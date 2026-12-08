@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"43261d3161f0ae8f",
-"4b748b0ee3bef96f",
-"945539b214e04d82",
 "9d2da6216967230a",
 "6e5483715b075ece",
 "e2eb969f8a01f0ef",
@@ -2999,34 +2996,12 @@
 "1725ddb6c615269f",
 "8d93103d6d12fa35",
 "6f4e4fdcd0567266",
-"3e967f462619e14c"
+"3e967f462619e14c",
+"60eaf3d12971d9ab",
+"5482c36c1d105741",
+"3bbfec1cdd5354c7"
 ],
 "imzalar": [
-[
-"abd",
-"duzenledi",
-"karayipler",
-"olu",
-"saldiri",
-"sayida",
-"tekneye"
-],
-[
-"abd",
-"karayipler",
-"kisi",
-"tekneyi",
-"vurdu"
-],
-[
-"bozcaada",
-"canakkale",
-"etkili",
-"firtina",
-"gokceada",
-"gundur",
-"ulasim"
-],
 [
 "ardindaki",
 "dualariniza",
@@ -8775,14 +8750,50 @@
 "kazanan",
 "ozet",
 "yikildi"
+],
+[
+"aek",
+"arkasinda",
+"ates",
+"bunlarin",
+"buruk",
+"maci",
+"okan",
+"puskurdu",
+"sonrasi"
+],
+[
+"barca",
+"bayern",
+"cokus",
+"dev",
+"gecenin",
+"ligi",
+"mac",
+"nde",
+"nin",
+"sampiyonlar",
+"sonuclari",
+"suruyor"
+],
+[
+"anne",
+"hik",
+"iki",
+"kizin",
+"nesil",
+"sanat",
+"tek",
+"timora",
+"yolculugu"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T22:02:00+00:00",
-"Sonsöz (Ankara)": "2026-12-08T18:06:00+00:00",
+"Haber Global": "2026-12-08T22:54:00+00:00",
+"Sonsöz (Ankara)": "2026-12-08T23:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
-"Sözcü Son Dakika": "2026-12-08T22:01:58+00:00",
+"Sözcü Son Dakika": "2026-12-08T22:49:34+00:00",
 "Yeni Şafak Yerel": "2026-12-08T22:02:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T12:57:28+00:00",
