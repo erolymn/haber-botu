@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"912ca66ff892e906",
-"c03ba1a0b147652a",
-"7f5a7961dba357b7",
 "21dbfe07e6193637",
 "319444e889c0499f",
 "8dfc6888cb2dc747",
@@ -2999,36 +2996,12 @@
 "05d99b0dc98fa901",
 "8b47923fd8f995cd",
 "6afb2b362c8a1b37",
-"c540d8d248e3117b"
+"c540d8d248e3117b",
+"3a73441d11408db3",
+"dbe82160c3da6223",
+"3350891e3613d195"
 ],
 "imzalar": [
-[
-"alper",
-"baris",
-"cikmali",
-"kart",
-"miydi",
-"mudahalesine",
-"ozcan",
-"salih",
-"yilmaz"
-],
-[
-"derbi",
-"istanbul",
-"oncesi",
-"trafik",
-"ulasti",
-"yogunlugu",
-"yuzde"
-],
-[
-"aciklamasi",
-"ceza",
-"imamoglu",
-"nden",
-"tevkifevleri"
-],
 [
 "derbiye",
 "devam",
@@ -8752,14 +8725,41 @@
 "ilgili",
 "yeni",
 "yilmaz"
+],
+[
+"aek",
+"belirledi",
+"buruk",
+"ilk",
+"kadrosunu",
+"macinin",
+"okan",
+"surpriz",
+"tercih"
+],
+[
+"bekir",
+"bozdag",
+"hayatini",
+"kaybetti"
+],
+[
+"aday",
+"cikti",
+"fenerbahce",
+"iki",
+"ortaya",
+"rota",
+"talisca",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T03:55:00+00:00",
-"Sonsöz (Ankara)": "2026-12-08T02:46:00+00:00",
+"Haber Global": "2026-12-08T05:50:00+00:00",
+"Sonsöz (Ankara)": "2026-12-08T06:04:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
-"Sözcü Son Dakika": "2026-12-08T05:01:15+00:00",
+"Sözcü Son Dakika": "2026-12-08T06:04:37+00:00",
 "Yeni Şafak Yerel": "2026-12-08T05:02:37+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T03:03:36+00:00",
