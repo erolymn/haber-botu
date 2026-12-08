@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"002296e6d29f5534",
-"309e5aab5f72a5e7",
-"9f83e3ca163e0500",
 "f82cdbce67980eb3",
 "5f5e2415897d46d5",
 "f9a075d75ef73d04",
@@ -2999,33 +2996,12 @@
 "b063561d1f3f61f7",
 "abc0147b1f042cb0",
 "d119dfdb26a546fb",
-"e62abb499d19e8ae"
+"e62abb499d19e8ae",
+"f63d9d1691b2e40c",
+"17d3357c704cd2f7",
+"760fd91822ebfc30"
 ],
 "imzalar": [
-[
-"bile",
-"gercek",
-"sahtesi"
-],
-[
-"blokta",
-"iki",
-"isci",
-"iskelelerde",
-"kalan",
-"kurtarildi",
-"mahsur"
-],
-[
-"arac",
-"hafif",
-"selimpasa",
-"silivri",
-"surucu",
-"ticari",
-"yandi",
-"yaralandi"
-],
 [
 "acikladi",
 "biba",
@@ -8758,6 +8734,32 @@
 "riva",
 "saldiri",
 "tff"
+],
+[
+"alin",
+"dunya",
+"gelismis",
+"size"
+],
+[
+"agbadou",
+"cikti",
+"kaza",
+"neden",
+"nun",
+"ortaya",
+"sakatligina"
+],
+[
+"altin",
+"asti",
+"esigi",
+"gozler",
+"gram",
+"kritik",
+"toplantida",
+"yapilacak",
+"yarin"
 ]
 ],
 "son_tarih": {
@@ -8766,10 +8768,10 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
 "Sözcü Son Dakika": "2026-12-08T11:04:39+00:00",
-"Yeni Şafak Yerel": "2026-12-08T11:05:47+00:00",
+"Yeni Şafak Yerel": "2026-12-08T12:03:52+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-08T10:05:09+00:00",
-"@islamasalya": "2026-12-08T10:55:30+00:00",
+"Olay (Bursa)": "2026-12-08T12:06:17+00:00",
+"@islamasalya": "2026-12-08T11:41:32+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T21:20:22+00:00",
 "İstanbul Gazetesi": "2026-12-08T08:01:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
