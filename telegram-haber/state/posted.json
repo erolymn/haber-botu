@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"9d2da6216967230a",
-"6e5483715b075ece",
 "e2eb969f8a01f0ef",
 "0605ac00c1f2e079",
 "73a915d9b55011fd",
@@ -2999,38 +2997,11 @@
 "3e967f462619e14c",
 "60eaf3d12971d9ab",
 "5482c36c1d105741",
-"3bbfec1cdd5354c7"
+"3bbfec1cdd5354c7",
+"98e3f9fb29e882cc",
+"089a8de4c76d0e6f"
 ],
 "imzalar": [
-[
-"ardindaki",
-"dualariniza",
-"durusunuza",
-"duyun",
-"esirlerin",
-"filistinli",
-"kalemlerinize",
-"kalmayin",
-"meydanlardaki",
-"muhtac",
-"onlar",
-"parmakliklar",
-"sesi",
-"sesini",
-"sesinize",
-"sessiz",
-"sizin",
-"susmayin",
-"unutturmayin"
-],
-[
-"cagri",
-"fenerbahce",
-"kaldirin",
-"maci",
-"trabzonspor",
-"yasagi"
-],
 [
 "ekipleri",
 "jandarma",
@@ -8786,6 +8757,22 @@
 "tek",
 "timora",
 "yolculugu"
+],
+[
+"arac",
+"cikan",
+"demir",
+"kirip",
+"kontrolden",
+"korkuluklari",
+"yan",
+"yatti"
+],
+[
+"alinamiyor",
+"cocuktan",
+"gundur",
+"kayip"
 ]
 ],
 "son_tarih": {
@@ -8796,10 +8783,10 @@
 "Sözcü Son Dakika": "2026-12-08T22:49:34+00:00",
 "Yeni Şafak Yerel": "2026-12-08T22:02:44+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-08T12:57:28+00:00",
+"Olay (Bursa)": "2026-12-08T22:16:31+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
 "Yeni Asır (İzmir)": "2026-12-08T18:40:31+00:00",
-"İstanbul Gazetesi": "2026-12-08T19:00:00+00:00",
+"İstanbul Gazetesi": "2026-12-08T21:40:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
