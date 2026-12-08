@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a3567094ba0d3787",
-"5afbb34af71a415f",
-"f520b006542807fd",
 "1046dc5cdb1ec3a3",
 "ca9a563a3e7a2a19",
 "fc8026f87838898e",
@@ -2999,32 +2996,12 @@
 "853b434e78350f71",
 "51c31c54af53fefe",
 "80376bcfaa4551ee",
-"317069202d353dfb"
+"317069202d353dfb",
+"3d462353308a338a",
+"baf53692dc9cece9",
+"1725ddb6c615269f"
 ],
 "imzalar": [
-[
-"gazze",
-"itibariyle"
-],
-[
-"500",
-"asgari",
-"bin",
-"lira",
-"olmali",
-"ozel",
-"ozgur",
-"ucret"
-],
-[
-"ani",
-"keserken",
-"manuel",
-"neuer",
-"pasta",
-"talihsiz",
-"yaralandi"
-],
 [
 "basliyor",
 "futbolda",
@@ -8765,15 +8742,46 @@
 "cocuk",
 "gun",
 "kayip"
+],
+[
+"bingol",
+"elazig",
+"esareti",
+"kaldi",
+"kar",
+"lar",
+"tir",
+"yolda",
+"yolunda"
+],
+[
+"budo",
+"hava",
+"kosullari",
+"nedeniyle",
+"nun",
+"olumsuz",
+"seferi",
+"yapilamayacak",
+"yarinki"
+],
+[
+"arda",
+"art",
+"egitime",
+"engeli",
+"geldi",
+"kar",
+"tatil"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T19:59:00+00:00",
+"Haber Global": "2026-12-08T20:54:00+00:00",
 "Sonsöz (Ankara)": "2026-12-08T18:06:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
-"Sözcü Son Dakika": "2026-12-08T20:04:34+00:00",
-"Yeni Şafak Yerel": "2026-12-08T19:54:37+00:00",
+"Sözcü Son Dakika": "2026-12-08T21:06:31+00:00",
+"Yeni Şafak Yerel": "2026-12-08T20:43:29+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T12:57:28+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
