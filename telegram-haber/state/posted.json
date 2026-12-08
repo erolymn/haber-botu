@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a1f2b1b4abd58adf",
-"761e14928396654e",
-"efc93656f6dc606c",
 "701f8401dde39557",
 "bf2d97a75ccb4714",
 "f4e9ae8555f30a4b",
@@ -2999,36 +2996,12 @@
 "4a3cd889464fa7d7",
 "dd64d149c07fba09",
 "b500eaacf86b2ba5",
-"714719d996d0aacb"
+"714719d996d0aacb",
+"f9140d723b61556d",
+"e99b49bcb1a758d9",
+"d1151a2804839c96"
 ],
 "imzalar": [
-[
-"feshetti",
-"kulubuyle",
-"lig",
-"sozlesmesini",
-"super",
-"yildizi"
-],
-[
-"akaryakita",
-"cifte",
-"geldi",
-"indirim",
-"lpg",
-"zam"
-],
-[
-"agir",
-"araclarin",
-"erzincan",
-"gecisine",
-"gecit",
-"kapatildi",
-"kar",
-"tonajli",
-"yagisi"
-],
 [
 "bursa",
 "cezaevine",
@@ -8756,20 +8729,52 @@
 "kalsam",
 "onlara",
 "tek"
+],
+[
+"bahis",
+"basildi",
+"dugmeye",
+"futbolcular",
+"futbolunda",
+"gozaltinda",
+"hakemler",
+"ilde",
+"operasyonu",
+"sike",
+"turk"
+],
+[
+"apiterapide",
+"aricilik",
+"beykoz",
+"hazirlaniyor",
+"merkez",
+"olmaya",
+"uluslararasi"
+],
+[
+"artik",
+"baris",
+"bolgede",
+"degil",
+"fidan",
+"hakan",
+"savas",
+"zamani"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-08T07:57:00+00:00",
 "Sonsöz (Ankara)": "2026-12-08T18:06:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
+"Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
 "Sözcü Son Dakika": "2026-12-08T18:06:18+00:00",
-"Yeni Şafak Yerel": "2026-12-08T17:04:50+00:00",
+"Yeni Şafak Yerel": "2026-12-08T18:04:57+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T12:57:28+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
 "Yeni Asır (İzmir)": "2026-12-08T17:00:39+00:00",
-"İstanbul Gazetesi": "2026-12-08T08:01:00+00:00",
+"İstanbul Gazetesi": "2026-12-08T18:04:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
