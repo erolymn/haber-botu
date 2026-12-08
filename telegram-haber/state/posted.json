@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"82306489f814d05d",
-"5533544cccddeb23",
-"bc2dd4c445cbbd24",
 "912ca66ff892e906",
 "c03ba1a0b147652a",
 "7f5a7961dba357b7",
@@ -2999,41 +2996,12 @@
 "8bf8e5504e311b80",
 "ef2429a2fb6a185e",
 "a274ab945a8ffbcd",
-"05d99b0dc98fa901"
+"05d99b0dc98fa901",
+"8b47923fd8f995cd",
+"6afb2b362c8a1b37",
+"c540d8d248e3117b"
 ],
 "imzalar": [
-[
-"aldilar",
-"ayri",
-"birden",
-"her",
-"parcalamak",
-"parcasi",
-"satilacak",
-"satin",
-"ucagi",
-"yolcu"
-],
-[
-"camilerde",
-"deki",
-"gazze",
-"gelen",
-"masallah",
-"namazina",
-"sabah",
-"yigitler"
-],
-[
-"aniden",
-"anlar",
-"damga",
-"degistirdi",
-"derbiye",
-"hakem",
-"kararini",
-"vuran"
-],
 [
 "alper",
 "baris",
@@ -8752,15 +8720,47 @@
 "ticaret",
 "trilyon",
 "ulasti"
+],
+[
+"gecede",
+"kactilar",
+"kaldi",
+"kapida",
+"kaydettirmistim",
+"ogrenciler",
+"okul",
+"ozel",
+"seneye",
+"skandali"
+],
+[
+"fenerbahce",
+"haftalar",
+"indirecek",
+"kostugu",
+"pesinde",
+"yildir",
+"yildizi"
+],
+[
+"aciklama",
+"ayligi",
+"cevdet",
+"dan",
+"duzenlemesiyle",
+"emekli",
+"ilgili",
+"yeni",
+"yilmaz"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-08T03:55:00+00:00",
 "Sonsöz (Ankara)": "2026-12-08T02:46:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-08T03:52:16+00:00",
-"Sözcü Son Dakika": "2026-12-08T04:01:32+00:00",
-"Yeni Şafak Yerel": "2026-12-08T01:00:00+00:00",
+"Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
+"Sözcü Son Dakika": "2026-12-08T05:01:15+00:00",
+"Yeni Şafak Yerel": "2026-12-08T05:02:37+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T03:03:36+00:00",
 "@islamasalya": "2026-12-07T19:14:03+00:00",
