@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"05996974a5ecdb16",
-"16267701fb83ab24",
-"8b96b8a81974bde4",
 "173cfbe2102d0771",
 "b874e848dce52fa0",
 "e0848a1dc33f5d51",
@@ -2999,44 +2996,12 @@
 "86eb4f1e82f9a6ec",
 "2b578afd37e47c9f",
 "f870468b2bb5f4be",
-"fb0e5fa05a7e4e0f"
+"fb0e5fa05a7e4e0f",
+"4941bcde32cdc320",
+"702960cba577110b",
+"08e6d8731ac4ca12"
 ],
 "imzalar": [
-[
-"kaldi",
-"kar",
-"kara",
-"kars",
-"susuz",
-"tirlar",
-"yagisi",
-"yogun",
-"yolda",
-"yolunda"
-],
-[
-"arasinda",
-"durumu",
-"fark",
-"galatasaray",
-"guncel",
-"guncellendi",
-"indi",
-"lig",
-"puan",
-"super",
-"trabzonspor"
-],
-[
-"artik",
-"asistanlar",
-"beklemeden",
-"dijital",
-"geciyor",
-"harekete",
-"komut",
-"neden"
-],
 [
 "342",
 "degeri",
@@ -8755,6 +8720,39 @@
 "veyis",
 "yargilandigi",
 "yeni"
+],
+[
+"dostum",
+"islam",
+"komutan",
+"makusi",
+"nin",
+"sehit",
+"videosu"
+],
+[
+"cikti",
+"etkisi",
+"herkesi",
+"icen",
+"ilgilendiriyor",
+"ortaya",
+"sigara",
+"yan",
+"yeni"
+],
+[
+"agri",
+"altinda",
+"araclar",
+"asti",
+"burasi",
+"kaldi",
+"kalinligi",
+"kar",
+"kars",
+"santimetreyi",
+"tum"
 ]
 ],
 "son_tarih": {
@@ -8762,11 +8760,11 @@
 "Sonsöz (Ankara)": "2026-12-08T07:58:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T04:56:13+00:00",
-"Sözcü Son Dakika": "2026-12-08T08:03:05+00:00",
-"Yeni Şafak Yerel": "2026-12-08T08:04:43+00:00",
+"Sözcü Son Dakika": "2026-12-08T09:05:02+00:00",
+"Yeni Şafak Yerel": "2026-12-08T09:06:11+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T08:05:46+00:00",
-"@islamasalya": "2026-12-07T19:14:03+00:00",
+"@islamasalya": "2026-12-08T08:56:23+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T21:20:22+00:00",
 "İstanbul Gazetesi": "2026-12-08T08:01:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
