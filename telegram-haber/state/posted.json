@@ -1,10 +1,5 @@
 {
 "gonderilen": [
-"9412c362ad8eee5f",
-"84c446d71f6df39c",
-"0b4b91d1c864dede",
-"d537f374dc0d8c6b",
-"17aaf3fcf7bcc5ea",
 "992042fb68fde459",
 "de6f6913c0829401",
 "baffc95186aa75f1",
@@ -2999,33 +2994,14 @@
 "dedc1157f48e6263",
 "ee6c66b495698579",
 "df2d616d9a18f237",
-"044c106e9be0773b"
+"044c106e9be0773b",
+"6712f38931a83356",
+"4eae4815be3a0def",
+"4d5866b73a5bce84",
+"b4a515a8f4e09b50",
+"b460905b0bf31566"
 ],
 "imzalar": [
-[
-"harflere",
-"katiyor",
-"ruhunu",
-"sanatin",
-"ulucanlar"
-],
-[
-"bisiklet",
-"cocuga",
-"dondu",
-"kabusa",
-"kopek",
-"sahipsiz",
-"saldirdi",
-"sivas",
-"turu",
-"yasindaki"
-],
-[
-"degil",
-"nedir",
-"soykirim"
-],
 [
 "aciklandi",
 "chp",
@@ -8762,20 +8738,44 @@
 "gorus",
 "hikayesi",
 "milli"
+],
+[
+"eyupsultan",
+"restorana",
+"saldiri",
+"silahli"
+],
+[
+"buyuklugunde",
+"deprem",
+"dikili",
+"izmir"
+],
+[
+"atmisti",
+"basliyor",
+"bursa",
+"cumhurbaskani",
+"dev",
+"erdogan",
+"mujde",
+"proje",
+"temelini",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T00:47:00+00:00",
+"Haber Global": "2026-12-08T01:27:00+00:00",
 "Sonsöz (Ankara)": "2026-12-08T00:46:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-07T17:24:51+00:00",
-"Sözcü Son Dakika": "2026-12-07T23:57:15+00:00",
+"Sözcü Son Dakika": "2026-12-08T01:46:55+00:00",
 "Yeni Şafak Yerel": "2026-12-08T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-07T21:03:27+00:00",
+"Olay (Bursa)": "2026-12-08T02:00:57+00:00",
 "@islamasalya": "2026-12-07T19:14:03+00:00",
 "Yeni Asır (İzmir)": "2026-12-07T21:20:22+00:00",
 "İstanbul Gazetesi": "2026-12-07T21:34:00+00:00",
-"Kandilli Rasathanesi": "2026-12-07T14:24:37+00:00"
+"Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
