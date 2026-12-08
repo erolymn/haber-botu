@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b1e7aad82c5366c5",
-"edbea2c525d6fbb0",
-"67d1efa33798bb36",
 "82306489f814d05d",
 "5533544cccddeb23",
 "bc2dd4c445cbbd24",
@@ -2999,38 +2996,12 @@
 "0fe079f66667cbc4",
 "0d333c10eb9ca107",
 "0816cd431e4ff059",
-"8bf8e5504e311b80"
+"8bf8e5504e311b80",
+"ef2429a2fb6a185e",
+"a274ab945a8ffbcd",
+"05d99b0dc98fa901"
 ],
 "imzalar": [
-[
-"anlatimi",
-"canli",
-"goztepe",
-"hafta",
-"lig",
-"maci",
-"super",
-"trabzonspor"
-],
-[
-"cip",
-"dan",
-"guvenlik",
-"hamlesi",
-"kacakciligina",
-"karsi",
-"nvidia",
-"yeni"
-],
-[
-"damga",
-"goztepe",
-"kaldi",
-"macina",
-"salah",
-"sasti",
-"vuran"
-],
 [
 "aldilar",
 "ayri",
@@ -8750,14 +8721,45 @@
 "sigindigi",
 "silahli",
 "yarali"
+],
+[
+"ayni",
+"cekmesin",
+"dayanamayip",
+"dikkat",
+"diye",
+"gelmiyorum",
+"gunlerdir",
+"isyan",
+"konu",
+"konusuluyor",
+"vali"
+],
+[
+"buz",
+"havuzun",
+"kugulu",
+"park",
+"taki",
+"tuttu",
+"yuzeyi"
+],
+[
+"cin",
+"dis",
+"dolara",
+"fazlasi",
+"ticaret",
+"trilyon",
+"ulasti"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T02:56:00+00:00",
+"Haber Global": "2026-12-08T03:55:00+00:00",
 "Sonsöz (Ankara)": "2026-12-08T02:46:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-07T17:24:51+00:00",
-"Sözcü Son Dakika": "2026-12-08T02:36:57+00:00",
+"Mynet Son Dakika": "2026-12-08T03:52:16+00:00",
+"Sözcü Son Dakika": "2026-12-08T04:01:32+00:00",
 "Yeni Şafak Yerel": "2026-12-08T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T03:03:36+00:00",
