@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"2391822237b400f9",
-"7c9a6524ce146661",
-"e4507bdb44e7c0d4",
 "1f9d83101e7ad9e8",
 "43a91ee99deff18a",
 "46b4380c56130336",
@@ -2999,48 +2996,12 @@
 "4b0bfbed04af0ab7",
 "39e17c213f07f91e",
 "8dbc85e72eb17d87",
-"cc8b8756dcffd4c7"
+"cc8b8756dcffd4c7",
+"ab0537a940f7559d",
+"3c28bde451a79384",
+"61513c32a9e65328"
 ],
 "imzalar": [
-[
-"aym",
-"den",
-"edildi",
-"finansman",
-"hukum",
-"iki",
-"iptal",
-"karar",
-"kritik",
-"sirketleri",
-"tasarruf"
-],
-[
-"aziz",
-"biri",
-"fenerbahce",
-"formasi",
-"forvet",
-"gecti",
-"giyecek",
-"golcusunden",
-"harekete",
-"iki",
-"lig",
-"super",
-"transferi",
-"yildirim"
-],
-[
-"araca",
-"carpti",
-"halindeki",
-"kayan",
-"otomobil",
-"park",
-"sariyer",
-"yarali"
-],
 [
 "aralik",
 "carsamba",
@@ -8757,20 +8718,50 @@
 "lask",
 "linz",
 "yayin"
+],
+[
+"atan",
+"cagdas",
+"genclerbirligi",
+"indi",
+"nde",
+"sahaya"
+],
+[
+"alinan",
+"darbetti",
+"gozaltina",
+"iliskin",
+"istanbul",
+"paylasimina",
+"polisi",
+"supheli",
+"tutuklandi"
+],
+[
+"altinda",
+"baska",
+"basladilar",
+"cikarmak",
+"karsilastilar",
+"petrol",
+"sondaja",
+"yerin",
+"zenginlikle"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T16:40:00+00:00",
+"Haber Global": "2026-12-09T17:51:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T16:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T11:46:44+00:00",
-"Sözcü Son Dakika": "2026-12-09T16:50:51+00:00",
+"Sözcü Son Dakika": "2026-12-09T17:54:04+00:00",
 "Yeni Şafak Yerel": "2026-12-09T16:55:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T15:38:52+00:00",
 "@islamasalya": "2026-12-09T12:33:12+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T16:32:41+00:00",
-"İstanbul Gazetesi": "2026-12-09T15:54:00+00:00",
+"İstanbul Gazetesi": "2026-12-09T17:53:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
