@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"622c8c99a2b1323f",
-"c151667cd1b548f4",
-"395297350e7a0d39",
 "704288762146f277",
 "9a21b2334e31a554",
 "5f44ed683d838e19",
@@ -2999,37 +2996,12 @@
 "a2cc8253ad82b5a5",
 "c921acd24bba3a9b",
 "804d7be18cc70c74",
-"707404b806021e08"
+"707404b806021e08",
+"99e53d87432e398d",
+"eb66f4af49484842",
+"e43cc6c284368bd1"
 ],
 "imzalar": [
-[
-"agzinda",
-"buyuk",
-"degisim",
-"dokuz",
-"futbolcu",
-"liverpool",
-"tam",
-"topun"
-],
-[
-"arsalari",
-"artirmak",
-"basladilar",
-"bedavaya",
-"koyun",
-"nufusunu",
-"vermeye"
-],
-[
-"den",
-"edildi",
-"kulup",
-"lig",
-"pfdk",
-"sevk",
-"super"
-],
 [
 "adali",
 "bakan",
@@ -8765,6 +8737,31 @@
 "okan",
 "skandal",
 "sozler"
+],
+[
+"duzeninde",
+"filo",
+"icinde",
+"ucabilir",
+"ucaklari",
+"yil",
+"yolcu"
+],
+[
+"galatasaraylilara",
+"polisinden",
+"saldiri",
+"video",
+"yunan"
+],
+[
+"asgari",
+"bin",
+"katilmiyor",
+"komisyona",
+"talebi",
+"turk",
+"ucret"
 ]
 ],
 "son_tarih": {
@@ -8772,10 +8769,10 @@
 "Sonsöz (Ankara)": "2026-12-09T01:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
-"Sözcü Son Dakika": "2026-12-09T05:50:12+00:00",
-"Yeni Şafak Yerel": "2026-12-09T05:50:30+00:00",
+"Sözcü Son Dakika": "2026-12-09T06:54:21+00:00",
+"Yeni Şafak Yerel": "2026-12-09T06:53:18+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-09T02:51:51+00:00",
+"Olay (Bursa)": "2026-12-09T06:51:36+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T05:40:10+00:00",
 "İstanbul Gazetesi": "2026-12-08T21:40:00+00:00",
