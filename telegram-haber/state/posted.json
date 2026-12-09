@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"51e11025bb4b241f",
-"56f9a96beaa4e8d6",
-"333b91f772b37352",
 "16eddce6686b7fde",
 "5c7f39e0aa3361d1",
 "fd6444cb406166fa",
@@ -2999,45 +2996,12 @@
 "e92e23b4a060a6bc",
 "8843f1e52a2f43fb",
 "ae5ae54d94f27616",
-"f25bfb1efac445f0"
+"f25bfb1efac445f0",
+"acf2634a59453c3b",
+"17c7649901b8502b",
+"a8fc0d5fb7d5a129"
 ],
 "imzalar": [
-[
-"altin",
-"basarisi",
-"cifte",
-"karinca",
-"nde",
-"nin",
-"odulleri",
-"umraniye"
-],
-[
-"fransa",
-"gosterdi",
-"macron",
-"sert",
-"sozleri",
-"tartisma",
-"tepki",
-"trump",
-"yaratti"
-],
-[
-"baldizina",
-"cekip",
-"donduran",
-"esini",
-"fotografini",
-"gonderdi",
-"izmir",
-"kan",
-"oldurdu",
-"savci",
-"soyledi",
-"sozu",
-"vahsette"
-],
 [
 "egitim",
 "eyalette",
@@ -8773,19 +8737,54 @@
 "davet",
 "futbolcuya",
 "milli"
+],
+[
+"altinda",
+"beklentisi",
+"belirleyici",
+"bin",
+"dolar",
+"fed",
+"olacak",
+"yonu"
+],
+[
+"alarma",
+"dunyayi",
+"duyuru",
+"gecirecek",
+"geldigi",
+"halki",
+"korumaliyiz",
+"microsoft",
+"nokta",
+"tan",
+"tum",
+"yapay",
+"zekanin"
+],
+[
+"devrilmesinin",
+"donumunde",
+"esad",
+"kildirdi",
+"namazi",
+"nci",
+"sabah",
+"yil"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T02:05:00+00:00",
+"Haber Global": "2026-12-09T03:41:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T01:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
-"Sözcü Son Dakika": "2026-12-09T02:12:11+00:00",
+"Sözcü Son Dakika": "2026-12-09T03:40:45+00:00",
 "Yeni Şafak Yerel": "2026-12-09T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T02:51:51+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
-"Yeni Asır (İzmir)": "2026-12-08T18:40:31+00:00",
+"Yeni Asır (İzmir)": "2026-12-09T03:50:16+00:00",
 "İstanbul Gazetesi": "2026-12-08T21:40:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
