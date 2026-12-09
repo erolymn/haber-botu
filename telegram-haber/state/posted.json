@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"336a9680939eb816",
-"edcc785df9487ec0",
-"92dc23f219af38b3",
 "22be2833c690f37f",
 "77ac5a206e5d47e4",
 "d16c2408b095c857",
@@ -2999,42 +2996,12 @@
 "e43cc6c284368bd1",
 "417766ef53e79793",
 "5d052251abfe039e",
-"61583bdc0ad8a145"
+"61583bdc0ad8a145",
+"cbce4c264cd90828",
+"7e9d7eed0999a4b4",
+"525b7dabc9566fb9"
 ],
 "imzalar": [
-[
-"bulgaristan",
-"dan",
-"karari",
-"karsi",
-"mucadele",
-"orgutlerine",
-"ortak",
-"suc",
-"turkiye",
-"yunanistan"
-],
-[
-"futbol",
-"kadin",
-"kamerun",
-"kaybetti",
-"mili",
-"takimi"
-],
-[
-"besiktas",
-"derbisinde",
-"futbolunda",
-"galatasaray",
-"gorulmemis",
-"kameralari",
-"kurulus",
-"olay",
-"sokuldu",
-"turk",
-"yayinci"
-],
 [
 "bin",
 "devrede",
@@ -8763,15 +8730,42 @@
 "pfdk",
 "sevk",
 "super"
+],
+[
+"ayida",
+"balikesir",
+"bariyerine",
+"carpti",
+"isci",
+"kopru",
+"olu",
+"servisi",
+"yarali"
+],
+[
+"gecede",
+"ili",
+"nin",
+"sibirya",
+"soguk",
+"soguklari",
+"turkiye",
+"vurdu"
+],
+[
+"aym",
+"baskani",
+"belli",
+"yeni"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T06:51:00+00:00",
+"Haber Global": "2026-12-09T07:52:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T06:34:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
-"Sözcü Son Dakika": "2026-12-09T06:54:21+00:00",
-"Yeni Şafak Yerel": "2026-12-09T06:53:18+00:00",
+"Sözcü Son Dakika": "2026-12-09T07:54:30+00:00",
+"Yeni Şafak Yerel": "2026-12-09T07:52:08+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T06:51:36+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
