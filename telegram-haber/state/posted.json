@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b0cfa3792bba6392",
-"a2d3f00fe3564405",
-"cdf200d6aee3eb8b",
 "6f681aff7974d1fc",
 "066557ab63d2c2a0",
 "93f8cf39cdd091b6",
@@ -2999,30 +2996,12 @@
 "d4b15d75e1621e06",
 "05dfc4ffdb9a51a6",
 "dd924f57c72003d1",
-"dbb03bd34ca60363"
+"dbb03bd34ca60363",
+"3c14682c8e8828cf",
+"884e45bb09809e6c",
+"aff214fc4558c662"
 ],
 "imzalar": [
-[
-"gazze",
-"itibariyla"
-],
-[
-"bursaspor",
-"dakikada",
-"gol",
-"kupa",
-"macinda"
-],
-[
-"acikladi",
-"cumhurbaskani",
-"erdogan",
-"faiz",
-"geliyor",
-"indirimi",
-"mujdeyi",
-"taksit"
-],
 [
 "allah",
 "gazze",
@@ -8758,20 +8737,46 @@
 "lask",
 "macinda",
 "tarihine"
+],
+[
+"cikardi",
+"fenerbahce",
+"ligi",
+"nde",
+"puanini",
+"sampiyonlar"
+],
+[
+"belozoglu",
+"bizdik",
+"direktoru",
+"eden",
+"emre",
+"fenerbahce",
+"hak",
+"kazanmayi",
+"taraf",
+"teknik"
+],
+[
+"istihdam",
+"tesviki",
+"uzatildi",
+"yil"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T22:50:00+00:00",
+"Haber Global": "2026-12-09T23:19:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T22:13:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
-"Sözcü Son Dakika": "2026-12-09T22:56:03+00:00",
+"Sözcü Son Dakika": "2026-12-09T23:49:35+00:00",
 "Yeni Şafak Yerel": "2026-12-09T21:48:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T21:06:06+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T16:32:41+00:00",
-"İstanbul Gazetesi": "2026-12-09T21:20:00+00:00",
+"İstanbul Gazetesi": "2026-12-09T23:19:00+00:00",
 "Kandilli Rasathanesi": "2026-12-09T22:35:03+00:00"
 }
 }
