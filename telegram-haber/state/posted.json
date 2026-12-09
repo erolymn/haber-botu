@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"e2eb969f8a01f0ef",
-"0605ac00c1f2e079",
-"73a915d9b55011fd",
 "b808039c5b7a4c23",
 "e47d5b68d3de5d52",
 "fc75f38fd8d914a8",
@@ -2999,33 +2996,12 @@
 "5482c36c1d105741",
 "3bbfec1cdd5354c7",
 "98e3f9fb29e882cc",
-"089a8de4c76d0e6f"
+"089a8de4c76d0e6f",
+"d51705a0a7a6b137",
+"970355b0528554de",
+"e92e23b4a060a6bc"
 ],
 "imzalar": [
-[
-"ekipleri",
-"jandarma",
-"kalan",
-"kars",
-"suruculere",
-"yardim",
-"yolda"
-],
-[
-"kahhar"
-],
-[
-"alarak",
-"burc",
-"destegini",
-"gozunden",
-"itibaren",
-"sadece",
-"turnayi",
-"vuruyor",
-"yarindan",
-"yildizlarin"
-],
 [
 "ekipleri",
 "halindeki",
@@ -8773,15 +8749,39 @@
 "cocuktan",
 "gundur",
 "kayip"
+],
+[
+"disina",
+"kacirdilar",
+"milyari",
+"yurt"
+],
+[
+"afad",
+"ekiplerince",
+"kalan",
+"kisi",
+"kurtarildi",
+"mahsur",
+"mus"
+],
+[
+"aydin",
+"domates",
+"dondan",
+"gece",
+"korunmak",
+"nobeti",
+"ureticilerinden"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-08T22:54:00+00:00",
-"Sonsöz (Ankara)": "2026-12-08T23:00:00+00:00",
+"Haber Global": "2026-12-09T01:11:00+00:00",
+"Sonsöz (Ankara)": "2026-12-09T01:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
 "Sözcü Son Dakika": "2026-12-08T22:49:34+00:00",
-"Yeni Şafak Yerel": "2026-12-08T22:02:44+00:00",
+"Yeni Şafak Yerel": "2026-12-09T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-08T22:16:31+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
