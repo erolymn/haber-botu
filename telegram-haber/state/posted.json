@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b22bc953fc4c8faa",
-"152d4e499709e2d5",
-"44663aeb6f459069",
 "3fe1762f2eccaf10",
 "ce395c8e65c9e5cc",
 "ebeb1f8716e50fd8",
@@ -2999,36 +2996,12 @@
 "61513c32a9e65328",
 "6541dc26aaded13f",
 "ec2fa6127585d714",
-"6e57087c1e71b342"
+"6e57087c1e71b342",
+"d5d19302b1400b76",
+"fe5fac9b556c2258",
+"f781d4ffdc3fd74e"
 ],
 "imzalar": [
-[
-"ara",
-"egitime",
-"ilcede",
-"kar",
-"sonrasi",
-"verildi",
-"yagisi"
-],
-[
-"gecen",
-"hafta",
-"ilk",
-"ligde",
-"tarihe",
-"yil"
-],
-[
-"dev",
-"gemi",
-"istanbul",
-"kaldi",
-"karaya",
-"mahsur",
-"murettebat",
-"oturdu"
-],
 [
 "alimi",
 "basladi",
@@ -8744,6 +8717,48 @@
 "tarama",
 "ulke",
 "uyari"
+],
+[
+"ayni",
+"buyuk",
+"degil",
+"dehasini",
+"esad",
+"essiz",
+"evladini",
+"filistin",
+"ilim",
+"insanini",
+"islam",
+"kaybetti",
+"kiymetli",
+"muhammed",
+"muhendislik",
+"sal",
+"sehadetiyle",
+"tabil",
+"ummeti",
+"yalnizca",
+"zamanda"
+],
+[
+"acigina",
+"baskanligindan",
+"guvenlik",
+"iliskin",
+"microsoft",
+"siber",
+"uyari",
+"yazilimindaki"
+],
+[
+"arda",
+"cekti",
+"derin",
+"farkli",
+"kazandi",
+"shakhtar",
+"turan"
 ]
 ],
 "son_tarih": {
@@ -8751,13 +8766,13 @@
 "Sonsöz (Ankara)": "2026-12-09T18:51:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T11:46:44+00:00",
-"Sözcü Son Dakika": "2026-12-09T17:54:04+00:00",
+"Sözcü Son Dakika": "2026-12-09T19:53:19+00:00",
 "Yeni Şafak Yerel": "2026-12-09T18:52:47+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T15:38:52+00:00",
-"@islamasalya": "2026-12-09T12:33:12+00:00",
+"@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T16:32:41+00:00",
-"İstanbul Gazetesi": "2026-12-09T17:53:00+00:00",
+"İstanbul Gazetesi": "2026-12-09T19:49:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
