@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"1f9d83101e7ad9e8",
-"43a91ee99deff18a",
-"46b4380c56130336",
 "b22bc953fc4c8faa",
 "152d4e499709e2d5",
 "44663aeb6f459069",
@@ -2999,44 +2996,12 @@
 "cc8b8756dcffd4c7",
 "ab0537a940f7559d",
 "3c28bde451a79384",
-"61513c32a9e65328"
+"61513c32a9e65328",
+"6541dc26aaded13f",
+"ec2fa6127585d714",
+"6e57087c1e71b342"
 ],
 "imzalar": [
-[
-"aralik",
-"carsamba",
-"den",
-"durumu",
-"hava",
-"illere",
-"kodlu",
-"kuvvetli",
-"meteoroloji",
-"olacak",
-"sari",
-"uyari"
-],
-[
-"2027",
-"aylik",
-"enflasyon",
-"kac",
-"kadar",
-"memur",
-"ocak",
-"olacak",
-"zammi"
-],
-[
-"cetelerine",
-"dahil",
-"darbe",
-"gozalti",
-"ilde",
-"istanbul",
-"sayida",
-"sokak"
-],
 [
 "ara",
 "egitime",
@@ -8748,15 +8713,46 @@
 "sondaja",
 "yerin",
 "zenginlikle"
+],
+[
+"alindi",
+"amasra",
+"daki",
+"faciasinda",
+"gelisme",
+"gozaltina",
+"kisi",
+"maden",
+"yeni"
+],
+[
+"adana",
+"dereceyi",
+"eksi",
+"gordu",
+"nin",
+"sibirya",
+"termometreler"
+],
+[
+"baskanligindan",
+"baslatildi",
+"genelinde",
+"guvenlik",
+"kritik",
+"siber",
+"tarama",
+"ulke",
+"uyari"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T17:51:00+00:00",
-"Sonsöz (Ankara)": "2026-12-09T16:45:00+00:00",
+"Haber Global": "2026-12-09T18:54:00+00:00",
+"Sonsöz (Ankara)": "2026-12-09T18:51:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T11:46:44+00:00",
 "Sözcü Son Dakika": "2026-12-09T17:54:04+00:00",
-"Yeni Şafak Yerel": "2026-12-09T16:55:00+00:00",
+"Yeni Şafak Yerel": "2026-12-09T18:52:47+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T15:38:52+00:00",
 "@islamasalya": "2026-12-09T12:33:12+00:00",
