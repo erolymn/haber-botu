@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"ad586451d27116ff",
-"c2a0bf0c488c458b",
-"ff5e597a5f4166af",
 "48fc18caf6ea91bf",
 "cc8a68a554622f24",
 "78d1d3b709a309b7",
@@ -2999,35 +2996,12 @@
 "f781d4ffdc3fd74e",
 "04d413e0597899c7",
 "5a61c4e129881162",
-"02b0a4eedf3584fc"
+"02b0a4eedf3584fc",
+"8f530f27f7baba05",
+"bce4feecd3a0b2e8",
+"7e4dd161c531c47f"
 ],
 "imzalar": [
-[
-"arasinda",
-"belozoglu",
-"cizdi",
-"devre",
-"emre",
-"futbolcunun",
-"gonderilecek",
-"ustunu",
-"yildiz"
-],
-[
-"acmayan",
-"kocaya",
-"kombiyi",
-"sok"
-],
-[
-"asirlik",
-"esini",
-"kizdi",
-"krem",
-"surmemesine",
-"terk",
-"yarim"
-],
 [
 "bursa",
 "nilufer",
@@ -8758,15 +8732,45 @@
 "silivri",
 "tahliye",
 "tutuklu"
+],
+[
+"baskani",
+"belediye",
+"birakildi",
+"gorevden",
+"serbest",
+"silivri",
+"sorusturmasinda",
+"tutuklanmisti",
+"uzaklastirilan",
+"yolsuzluk"
+],
+[
+"cekicilere",
+"erzincan",
+"kapandi",
+"kar",
+"tir",
+"ulasimi",
+"vurdu",
+"yol"
+],
+[
+"fenerbahce",
+"gecti",
+"kez",
+"one",
+"puana",
+"razi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T18:54:00+00:00",
+"Haber Global": "2026-12-09T21:50:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T18:51:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
-"Sözcü Son Dakika": "2026-12-09T19:53:19+00:00",
-"Yeni Şafak Yerel": "2026-12-09T20:51:19+00:00",
+"Sözcü Son Dakika": "2026-12-09T21:52:29+00:00",
+"Yeni Şafak Yerel": "2026-12-09T21:48:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T20:52:41+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
