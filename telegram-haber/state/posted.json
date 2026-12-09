@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"20727c9dd6a5942b",
-"3144df27f292393b",
-"4ea35e7e3386ddb8",
 "76879d0fb802f90f",
 "fa928a5e87daf53e",
 "2e6885208d191e6a",
@@ -2999,41 +2996,12 @@
 "b6bb084afa461135",
 "fd2be61c050c9fd1",
 "125fa8d9c364746e",
-"9d011cbb8263b78e"
+"9d011cbb8263b78e",
+"99df574254f3b6ab",
+"5e794ca397d98269",
+"68b4b9bfd87c1951"
 ],
 "imzalar": [
-[
-"cikti",
-"dedirtti",
-"grubu",
-"mesajlar",
-"mesajlari",
-"ogretmenlerin",
-"okulda",
-"ortaya",
-"pes",
-"rezil",
-"skandal",
-"whatsapp"
-],
-[
-"destekledigi",
-"gecti",
-"genel",
-"golan",
-"karari",
-"kurulu",
-"ndan",
-"nin",
-"turkiye"
-],
-[
-"askeri",
-"cikti",
-"libya",
-"pistten",
-"ucak"
-],
 [
 "gece",
 "kar",
@@ -8743,6 +8711,31 @@
 "ugurlaniyor",
 "yasadi",
 "yolculuguna"
+],
+[
+"bugun",
+"gazze"
+],
+[
+"aciklama",
+"atarken",
+"dan",
+"dikkat",
+"emsal",
+"iban",
+"karar",
+"para",
+"yargitay",
+"yazmayanlar"
+],
+[
+"bulusma",
+"bursa",
+"egitim",
+"kurumlari",
+"mart",
+"nda",
+"ozel"
 ]
 ],
 "son_tarih": {
@@ -8751,10 +8744,10 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T11:46:44+00:00",
 "Sözcü Son Dakika": "2026-12-09T11:52:17+00:00",
-"Yeni Şafak Yerel": "2026-12-09T11:52:39+00:00",
+"Yeni Şafak Yerel": "2026-12-09T12:52:42+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-09T11:45:36+00:00",
-"@islamasalya": "2026-12-09T11:48:17+00:00",
+"Olay (Bursa)": "2026-12-09T12:55:09+00:00",
+"@islamasalya": "2026-12-09T12:33:12+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T05:40:10+00:00",
 "İstanbul Gazetesi": "2026-12-09T06:33:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
