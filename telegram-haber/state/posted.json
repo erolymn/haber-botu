@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"48fc18caf6ea91bf",
-"cc8a68a554622f24",
-"78d1d3b709a309b7",
 "3021f79ef8ccc97c",
 "fffaf0e5edfdba8b",
 "41d9f37683103f78",
@@ -2999,34 +2996,12 @@
 "02b0a4eedf3584fc",
 "8f530f27f7baba05",
 "bce4feecd3a0b2e8",
-"7e4dd161c531c47f"
+"7e4dd161c531c47f",
+"e0242d2c79a9124c",
+"9de733299a889a12",
+"c8ed660ff89ff294"
 ],
 "imzalar": [
-[
-"bursa",
-"nilufer",
-"plan",
-"yeni"
-],
-[
-"cekin",
-"diplomasindan",
-"elinizi",
-"milletin"
-],
-[
-"altinda",
-"cadirlarinda",
-"calisiyor",
-"cocuklar",
-"dondurucu",
-"gazze",
-"hayata",
-"itibariyla",
-"soguk",
-"tutunmaya",
-"yagmur"
-],
 [
 "arsa",
 "feryatlar",
@@ -8762,20 +8737,42 @@
 "one",
 "puana",
 "razi"
+],
+[
+"bursasporlu",
+"futbolcunun",
+"sefasi",
+"uludag"
+],
+[
+"izmir",
+"operasyonu",
+"supheliden",
+"tutuklandi",
+"uyusturucu"
+],
+[
+"alanda",
+"arnavutkoy",
+"baskini",
+"ormanlik",
+"polis",
+"ticaretine",
+"uyusturucu"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-09T21:50:00+00:00",
-"Sonsöz (Ankara)": "2026-12-09T18:51:00+00:00",
+"Sonsöz (Ankara)": "2026-12-09T21:17:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
 "Sözcü Son Dakika": "2026-12-09T21:52:29+00:00",
 "Yeni Şafak Yerel": "2026-12-09T21:48:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-09T20:52:41+00:00",
+"Olay (Bursa)": "2026-12-09T21:06:06+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T16:32:41+00:00",
-"İstanbul Gazetesi": "2026-12-09T19:49:00+00:00",
+"İstanbul Gazetesi": "2026-12-09T21:20:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
