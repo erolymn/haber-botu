@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"eaf2c9e04e3ac5ba",
-"1c8154647bc70d4b",
-"0b3da1cbbf7d81cf",
 "29834109b12ca97b",
 "601b185bd5a5b52e",
 "9aad8bc5097218c2",
@@ -2999,33 +2996,12 @@
 "525b7dabc9566fb9",
 "0ba13fc5a8d189a1",
 "8c55b1895e46a3d8",
-"83f9dbc33d1f3b76"
+"83f9dbc33d1f3b76",
+"b1976d87e69fae95",
+"d3dfee9e3aca3baf",
+"db560d17f1342a9a"
 ],
 "imzalar": [
-[
-"gununde",
-"ilk",
-"kupasi",
-"mac",
-"nda",
-"oynandi",
-"tur",
-"turkiye",
-"ziraat"
-],
-[
-"odessa",
-"rusya",
-"vurdu"
-],
-[
-"cikti",
-"dan",
-"geldiler",
-"iran",
-"turkiye",
-"valizlerinden"
-],
 [
 "ahlaksiz",
 "bakalim",
@@ -8752,6 +8728,32 @@
 "kaldirildi",
 "kisi",
 "yanginda"
+],
+[
+"allah",
+"dayansin",
+"erkegin",
+"manzaraya",
+"musluman",
+"nasil",
+"yuregi"
+],
+[
+"bahis",
+"disi",
+"ilde",
+"operasyonu",
+"supheli",
+"tutuklandi",
+"yasa"
+],
+[
+"baslatti",
+"goruntuler",
+"inceleme",
+"meb",
+"tartisma",
+"yaratan"
 ]
 ],
 "son_tarih": {
@@ -8759,11 +8761,11 @@
 "Sonsöz (Ankara)": "2026-12-09T08:51:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
-"Sözcü Son Dakika": "2026-12-09T08:50:48+00:00",
+"Sözcü Son Dakika": "2026-12-09T09:54:07+00:00",
 "Yeni Şafak Yerel": "2026-12-09T08:49:45+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-09T06:51:36+00:00",
-"@islamasalya": "2026-12-08T17:32:13+00:00",
+"Olay (Bursa)": "2026-12-09T09:53:18+00:00",
+"@islamasalya": "2026-12-09T09:47:59+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T05:40:10+00:00",
 "İstanbul Gazetesi": "2026-12-09T06:33:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
