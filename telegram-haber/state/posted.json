@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fbdde80c6d47cf15",
-"614427a9160b8ac6",
-"21278283b1fc5f05",
 "20727c9dd6a5942b",
 "3144df27f292393b",
 "4ea35e7e3386ddb8",
@@ -2999,44 +2996,12 @@
 "db560d17f1342a9a",
 "ee182db86d0d89ac",
 "c81dad7f65ae3f5f",
-"b6bb084afa461135"
+"b6bb084afa461135",
+"fd2be61c050c9fd1",
+"125fa8d9c364746e",
+"9d011cbb8263b78e"
 ],
 "imzalar": [
-[
-"acti",
-"agzini",
-"aralik",
-"bankalar",
-"belli",
-"bin",
-"bitmeden",
-"emekliye",
-"firsat",
-"kesenin",
-"lik",
-"tarifesi",
-"yil"
-],
-[
-"galatasaray",
-"gozune",
-"kestirdi",
-"olmustu",
-"psg",
-"sezon",
-"transfer",
-"yildizini"
-],
-[
-"abd",
-"alarmi",
-"istihbarat",
-"nato",
-"nun",
-"paket",
-"supheli",
-"ussunde"
-],
 [
 "cikti",
 "dedirtti",
@@ -8751,17 +8716,44 @@
 "patlamada",
 "topraga",
 "verildi"
+],
+[
+"bursa",
+"dan",
+"dunya",
+"gururlandirdi",
+"ikincisi",
+"yildirim"
+],
+[
+"baslatildi",
+"hakkinda",
+"karar",
+"onlar",
+"sorusturma",
+"verildi"
+],
+[
+"anlar",
+"bekir",
+"bozdag",
+"cumhurbaskani",
+"duygusal",
+"erdogan",
+"ugurlaniyor",
+"yasadi",
+"yolculuguna"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-09T07:52:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T11:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
-"Sözcü Son Dakika": "2026-12-09T09:54:07+00:00",
+"Mynet Son Dakika": "2026-12-09T11:46:44+00:00",
+"Sözcü Son Dakika": "2026-12-09T11:52:17+00:00",
 "Yeni Şafak Yerel": "2026-12-09T11:52:39+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-09T09:53:18+00:00",
+"Olay (Bursa)": "2026-12-09T11:45:36+00:00",
 "@islamasalya": "2026-12-09T11:48:17+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T05:40:10+00:00",
 "İstanbul Gazetesi": "2026-12-09T06:33:00+00:00",
