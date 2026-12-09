@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"22be2833c690f37f",
-"77ac5a206e5d47e4",
-"d16c2408b095c857",
 "eaf2c9e04e3ac5ba",
 "1c8154647bc70d4b",
 "0b3da1cbbf7d81cf",
@@ -2999,41 +2996,12 @@
 "61583bdc0ad8a145",
 "cbce4c264cd90828",
 "7e9d7eed0999a4b4",
-"525b7dabc9566fb9"
+"525b7dabc9566fb9",
+"0ba13fc5a8d189a1",
+"8c55b1895e46a3d8",
+"83f9dbc33d1f3b76"
 ],
 "imzalar": [
-[
-"bin",
-"devrede",
-"dondurucu",
-"istanbul",
-"karsi",
-"kisi",
-"otellere",
-"soguga",
-"valilik",
-"yerlestirildi"
-],
-[
-"800",
-"bursa",
-"kalinligi",
-"kar",
-"mahallesinde",
-"nin",
-"rakimli",
-"santimetre"
-],
-[
-"arac",
-"carpisti",
-"hafif",
-"kastamonu",
-"pikap",
-"sayida",
-"ticari",
-"yarali"
-],
 [
 "gununde",
 "ilk",
@@ -8757,15 +8725,42 @@
 "baskani",
 "belli",
 "yeni"
+],
+[
+"bae",
+"den",
+"espressolab",
+"ortak",
+"satildi",
+"yeni",
+"yuzde"
+],
+[
+"acikladi",
+"adali",
+"ayrilacak",
+"besiktas",
+"resmen",
+"serdal",
+"tan",
+"vlahovic"
+],
+[
+"dumandan",
+"etkilenen",
+"hastaneye",
+"kaldirildi",
+"kisi",
+"yanginda"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-09T07:52:00+00:00",
-"Sonsöz (Ankara)": "2026-12-09T06:34:00+00:00",
+"Sonsöz (Ankara)": "2026-12-09T08:51:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
-"Sözcü Son Dakika": "2026-12-09T07:54:30+00:00",
-"Yeni Şafak Yerel": "2026-12-09T07:52:08+00:00",
+"Sözcü Son Dakika": "2026-12-09T08:50:48+00:00",
+"Yeni Şafak Yerel": "2026-12-09T08:49:45+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T06:51:36+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
