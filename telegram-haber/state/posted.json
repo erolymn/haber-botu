@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"16eddce6686b7fde",
-"5c7f39e0aa3361d1",
-"fd6444cb406166fa",
 "a52e7e863aa4e156",
 "04a8fb4462f1b348",
 "736544cb4c54fc40",
@@ -2999,42 +2996,12 @@
 "f25bfb1efac445f0",
 "acf2634a59453c3b",
 "17c7649901b8502b",
-"a8fc0d5fb7d5a129"
+"a8fc0d5fb7d5a129",
+"d2e7ab50e94a15a2",
+"46d7f5346e46cf05",
+"a2cc8253ad82b5a5"
 ],
 "imzalar": [
-[
-"egitim",
-"eyalette",
-"grip",
-"hizla",
-"iran",
-"karari",
-"salgini",
-"uzaktan",
-"yayiliyor"
-],
-[
-"2027",
-"basvuru",
-"ekrani",
-"kac",
-"kaymakamlik",
-"nasil",
-"sinavi",
-"ucreti",
-"yapilir"
-],
-[
-"adeta",
-"aksam",
-"dayandi",
-"istanbul",
-"kilitlendi",
-"saatlerinde",
-"trafik",
-"yogunluk",
-"yuzde"
-],
 [
 "aldilar",
 "ayda",
@@ -8772,15 +8739,46 @@
 "nci",
 "sabah",
 "yil"
+],
+[
+"bulundu",
+"dagi",
+"kulveren",
+"olu",
+"tirmaniyordu"
+],
+[
+"cagla",
+"cinayetinde",
+"gelisme",
+"gozaltinda",
+"ilde",
+"operasyon",
+"supheli",
+"tugaltay",
+"yil"
+],
+[
+"boykot",
+"buyuyor",
+"dinmedi",
+"kedi",
+"mulk",
+"nda",
+"nisantasi",
+"rest",
+"sahibinden",
+"skandali",
+"tepkileri"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-09T03:41:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T01:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
-"Sözcü Son Dakika": "2026-12-09T03:40:45+00:00",
-"Yeni Şafak Yerel": "2026-12-09T01:00:00+00:00",
+"Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
+"Sözcü Son Dakika": "2026-12-09T04:53:10+00:00",
+"Yeni Şafak Yerel": "2026-12-09T04:42:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T02:51:51+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
