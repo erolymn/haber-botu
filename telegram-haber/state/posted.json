@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"29834109b12ca97b",
-"601b185bd5a5b52e",
-"9aad8bc5097218c2",
 "fbdde80c6d47cf15",
 "614427a9160b8ac6",
 "21278283b1fc5f05",
@@ -2999,43 +2996,12 @@
 "83f9dbc33d1f3b76",
 "b1976d87e69fae95",
 "d3dfee9e3aca3baf",
-"db560d17f1342a9a"
+"db560d17f1342a9a",
+"ee182db86d0d89ac",
+"c81dad7f65ae3f5f",
+"b6bb084afa461135"
 ],
 "imzalar": [
-[
-"ahlaksiz",
-"bakalim",
-"cikti",
-"dayanacak",
-"ifadeler",
-"iftiralar",
-"kadar",
-"konusmalari",
-"ogretmenlerin",
-"ortaya",
-"utandiran",
-"whatsapp",
-"zorbalama",
-"zorbalamama"
-],
-[
-"ankara",
-"korkutan",
-"yangin"
-],
-[
-"aciklamasi",
-"bakan",
-"bolat",
-"butun",
-"ceken",
-"dikkat",
-"filistin",
-"gucumuzle",
-"olacagiz",
-"tan",
-"yanlarinda"
-],
 [
 "acti",
 "agzini",
@@ -8754,18 +8720,49 @@
 "meb",
 "tartisma",
 "yaratan"
+],
+[
+"devam",
+"ediyor",
+"gazze",
+"isgalci",
+"israil",
+"itibariyle",
+"katliam",
+"soykirima"
+],
+[
+"guzergahlari",
+"hamlesi",
+"kacis",
+"kapan",
+"kapatilacak",
+"otesi",
+"sinir",
+"suclularin",
+"ulkeden"
+],
+[
+"bartin",
+"isci",
+"maden",
+"ocagindaki",
+"olen",
+"patlamada",
+"topraga",
+"verildi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-09T07:52:00+00:00",
-"Sonsöz (Ankara)": "2026-12-09T08:51:00+00:00",
+"Sonsöz (Ankara)": "2026-12-09T11:53:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
 "Sözcü Son Dakika": "2026-12-09T09:54:07+00:00",
-"Yeni Şafak Yerel": "2026-12-09T08:49:45+00:00",
+"Yeni Şafak Yerel": "2026-12-09T11:52:39+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T09:53:18+00:00",
-"@islamasalya": "2026-12-09T09:47:59+00:00",
+"@islamasalya": "2026-12-09T11:48:17+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T05:40:10+00:00",
 "İstanbul Gazetesi": "2026-12-09T06:33:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
