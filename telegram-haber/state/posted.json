@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a52e7e863aa4e156",
-"04a8fb4462f1b348",
-"736544cb4c54fc40",
 "622c8c99a2b1323f",
 "c151667cd1b548f4",
 "395297350e7a0d39",
@@ -2999,46 +2996,12 @@
 "a8fc0d5fb7d5a129",
 "d2e7ab50e94a15a2",
 "46d7f5346e46cf05",
-"a2cc8253ad82b5a5"
+"a2cc8253ad82b5a5",
+"c921acd24bba3a9b",
+"804d7be18cc70c74",
+"707404b806021e08"
 ],
 "imzalar": [
-[
-"aldilar",
-"ayda",
-"gemilerini",
-"pes",
-"pese",
-"savas",
-"sayilari",
-"teslim",
-"ulasti"
-],
-[
-"2027",
-"ayliklar",
-"hesaplandi",
-"iste",
-"maaslari",
-"memur",
-"meslek",
-"ocak",
-"yeni",
-"yeniden"
-],
-[
-"196",
-"alan",
-"bin",
-"davasinda",
-"deki",
-"gormustu",
-"hektar",
-"izmir",
-"karar",
-"orman",
-"yangini",
-"zarar"
-],
 [
 "agzinda",
 "buyuk",
@@ -8770,6 +8733,38 @@
 "sahibinden",
 "skandali",
 "tepkileri"
+],
+[
+"alimi",
+"bakanligi",
+"basvuru",
+"belli",
+"bin",
+"geri",
+"personel",
+"saglik",
+"sartlar",
+"sayim",
+"tarihi"
+],
+[
+"geldi",
+"guzel",
+"mevduat",
+"ten",
+"tuik",
+"yatirimcisina"
+],
+[
+"aek",
+"asti",
+"baskani",
+"buruk",
+"haddini",
+"ndan",
+"okan",
+"skandal",
+"sozler"
 ]
 ],
 "son_tarih": {
@@ -8777,12 +8772,12 @@
 "Sonsöz (Ankara)": "2026-12-09T01:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
-"Sözcü Son Dakika": "2026-12-09T04:53:10+00:00",
-"Yeni Şafak Yerel": "2026-12-09T04:42:15+00:00",
+"Sözcü Son Dakika": "2026-12-09T05:50:12+00:00",
+"Yeni Şafak Yerel": "2026-12-09T05:50:30+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T02:51:51+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
-"Yeni Asır (İzmir)": "2026-12-09T03:50:16+00:00",
+"Yeni Asır (İzmir)": "2026-12-09T05:40:10+00:00",
 "İstanbul Gazetesi": "2026-12-08T21:40:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
