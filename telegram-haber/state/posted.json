@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"282db4f571491c3d",
-"fba4376e61a7a024",
-"465a7798b89a24fb",
 "b6d6500836a6a065",
 "d317b00f7a16246a",
 "673a3c79491b9c36",
@@ -2999,38 +2996,12 @@
 "327ba512c4793ce1",
 "97d8c8f29c215533",
 "4ecdf6b3df4a52a7",
-"65ec83cf5c514b39"
+"65ec83cf5c514b39",
+"c6bb7379592f4ef4",
+"1535d99721355125",
+"4b0bfbed04af0ab7"
 ],
 "imzalar": [
-[
-"edildi",
-"evi",
-"heyelan",
-"kandira",
-"kisi",
-"tahliye",
-"vurdu"
-],
-[
-"ankara",
-"baskent",
-"basladi",
-"kar",
-"yagisi"
-],
-[
-"adi",
-"bursa",
-"dev",
-"gordu",
-"goremedi",
-"halini",
-"insaatini",
-"istedi",
-"nin",
-"projesinde",
-"yasatilmali"
-],
 [
 "bircok",
 "duyurdu",
@@ -8760,15 +8731,45 @@
 "sampiyonasi",
 "vakifbank",
 "yari"
+],
+[
+"ankaralilara",
+"aski",
+"den",
+"hayati",
+"uyari"
+],
+[
+"agbadou",
+"ameliyat",
+"besiktas",
+"edildi",
+"yildizi"
+],
+[
+"bratislava",
+"canli",
+"donetsk",
+"hangi",
+"izle",
+"izleme",
+"kanalda",
+"linki",
+"maci",
+"shakhtar",
+"sifresiz",
+"slovan",
+"spor",
+"tabii"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-09T07:52:00+00:00",
-"Sonsöz (Ankara)": "2026-12-09T14:55:00+00:00",
+"Sonsöz (Ankara)": "2026-12-09T16:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T11:46:44+00:00",
-"Sözcü Son Dakika": "2026-12-09T15:50:23+00:00",
-"Yeni Şafak Yerel": "2026-12-09T15:52:29+00:00",
+"Sözcü Son Dakika": "2026-12-09T16:50:51+00:00",
+"Yeni Şafak Yerel": "2026-12-09T16:55:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T13:53:29+00:00",
 "@islamasalya": "2026-12-09T12:33:12+00:00",
