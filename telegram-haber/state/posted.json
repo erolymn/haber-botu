@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"704288762146f277",
-"9a21b2334e31a554",
-"5f44ed683d838e19",
 "336a9680939eb816",
 "edcc785df9487ec0",
 "92dc23f219af38b3",
@@ -2999,33 +2996,12 @@
 "707404b806021e08",
 "99e53d87432e398d",
 "eb66f4af49484842",
-"e43cc6c284368bd1"
+"e43cc6c284368bd1",
+"417766ef53e79793",
+"5d052251abfe039e",
+"61583bdc0ad8a145"
 ],
 "imzalar": [
-[
-"adali",
-"bakan",
-"baskani",
-"besiktas",
-"gorustu",
-"kurum",
-"serdal"
-],
-[
-"feto",
-"firari",
-"hukumlusu",
-"iki",
-"mugla",
-"yakalandi"
-],
-[
-"besob",
-"borsalara",
-"oda",
-"tan",
-"ziyaret"
-],
 [
 "bulgaristan",
 "dan",
@@ -8762,11 +8738,36 @@
 "talebi",
 "turk",
 "ucret"
+],
+[
+"bakanligi",
+"ihracati",
+"ilin",
+"ticaret",
+"yukseldi"
+],
+[
+"asgari",
+"gelisme",
+"gorusmelerinde",
+"kritik",
+"masaya",
+"oturmayacak",
+"turk",
+"ucret"
+],
+[
+"edildi",
+"kulubu",
+"lig",
+"pfdk",
+"sevk",
+"super"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T03:41:00+00:00",
-"Sonsöz (Ankara)": "2026-12-09T01:42:00+00:00",
+"Haber Global": "2026-12-09T06:51:00+00:00",
+"Sonsöz (Ankara)": "2026-12-09T06:34:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T04:31:45+00:00",
 "Sözcü Son Dakika": "2026-12-09T06:54:21+00:00",
@@ -8775,7 +8776,7 @@
 "Olay (Bursa)": "2026-12-09T06:51:36+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T05:40:10+00:00",
-"İstanbul Gazetesi": "2026-12-08T21:40:00+00:00",
+"İstanbul Gazetesi": "2026-12-09T06:33:00+00:00",
 "Kandilli Rasathanesi": "2026-12-08T01:54:11+00:00"
 }
 }
