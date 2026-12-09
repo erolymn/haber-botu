@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"b808039c5b7a4c23",
-"e47d5b68d3de5d52",
-"fc75f38fd8d914a8",
 "51e11025bb4b241f",
 "56f9a96beaa4e8d6",
 "333b91f772b37352",
@@ -2999,37 +2996,12 @@
 "089a8de4c76d0e6f",
 "d51705a0a7a6b137",
 "970355b0528554de",
-"e92e23b4a060a6bc"
+"e92e23b4a060a6bc",
+"8843f1e52a2f43fb",
+"ae5ae54d94f27616",
+"f25bfb1efac445f0"
 ],
 "imzalar": [
-[
-"ekipleri",
-"halindeki",
-"itfaiye",
-"kesan",
-"otomobilde",
-"park",
-"sondurdu",
-"yangin"
-],
-[
-"buyuk",
-"guzel",
-"iman",
-"rabbi",
-"sahidiz",
-"teslimiyet"
-],
-[
-"biraktilar",
-"degisti",
-"galatasaray",
-"geride",
-"istanbul",
-"iyi",
-"liseleri",
-"lisesi"
-],
 [
 "altin",
 "basarisi",
@@ -8773,17 +8745,45 @@
 "korunmak",
 "nobeti",
 "ureticilerinden"
+],
+[
+"aek",
+"birisi",
+"direktoru",
+"kotu",
+"macta",
+"nikolic",
+"rol",
+"teknik",
+"vardi",
+"yapan"
+],
+[
+"centre",
+"gordu",
+"hasar",
+"husilerin",
+"kingdom",
+"riyad",
+"saldirisinda",
+"tower"
+],
+[
+"bursasporlu",
+"davet",
+"futbolcuya",
+"milli"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T01:11:00+00:00",
+"Haber Global": "2026-12-09T02:05:00+00:00",
 "Sonsöz (Ankara)": "2026-12-09T01:42:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-08T17:53:43+00:00",
-"Sözcü Son Dakika": "2026-12-08T22:49:34+00:00",
+"Sözcü Son Dakika": "2026-12-09T02:12:11+00:00",
 "Yeni Şafak Yerel": "2026-12-09T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-08T22:16:31+00:00",
+"Olay (Bursa)": "2026-12-09T02:51:51+00:00",
 "@islamasalya": "2026-12-08T17:32:13+00:00",
 "Yeni Asır (İzmir)": "2026-12-08T18:40:31+00:00",
 "İstanbul Gazetesi": "2026-12-08T21:40:00+00:00",
