@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"c4894cd30aa91707",
-"c91264f5a6fe7e7c",
-"78bf376fcab794df",
 "a75e4620eac049ef",
 "b6aa6ecfe6414c06",
 "2ddc7babe7d02bef",
@@ -2999,24 +2996,12 @@
 "d62b0decf3254f82",
 "b8945ebfff71c848",
 "fb0c2560a2a284a4",
-"d5e7ed821cd7dedf"
+"d5e7ed821cd7dedf",
+"2442f53a270cb41e",
+"a7668325d1caec36",
+"5a0c43511c9f4660"
 ],
 "imzalar": [
-[
-"gazze"
-],
-[
-"bursa",
-"karla",
-"mucadele"
-],
-[
-"aciklandi",
-"finalinin",
-"kupa",
-"stadi",
-"super"
-],
 [
 "aciklama",
 "afganistanli",
@@ -8764,19 +8749,46 @@
 "ofisini",
 "oncesi",
 "oylamasi"
+],
+[
+"cin",
+"uydularini",
+"yaogan",
+"yerlestirdi",
+"yorungeye"
+],
+[
+"agir",
+"ankara",
+"cevreyolunda",
+"eskisehir",
+"feci",
+"kaza",
+"yaralandi",
+"yaya"
+],
+[
+"chp",
+"davasina",
+"kurultay",
+"nin",
+"ret",
+"usulden",
+"verdi",
+"yargitay"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-10T01:23:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T01:36:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T03:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
-"Sözcü Son Dakika": "2026-12-10T02:42:58+00:00",
+"Sözcü Son Dakika": "2026-12-10T03:27:22+00:00",
 "Yeni Şafak Yerel": "2026-12-10T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T02:10:11+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-09T16:32:41+00:00",
+"Yeni Asır (İzmir)": "2026-12-10T03:50:16+00:00",
 "İstanbul Gazetesi": "2026-12-09T23:19:00+00:00",
 "Kandilli Rasathanesi": "2026-12-10T00:17:26+00:00"
 }
