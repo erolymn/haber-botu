@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d726fd9f4b6cf917",
-"5af5db6c7e4de0e0",
-"f46fa2593ac1b632",
 "454eafed3130b071",
 "02f0212bc39d97c1",
 "4bdde9d4d535d49b",
@@ -2999,43 +2996,12 @@
 "45b98654ac69ea6d",
 "817574ecdb0974d2",
 "08ed38142842dad0",
-"9b2c18c5e337a4ee"
+"9b2c18c5e337a4ee",
+"ce1f0b118e918a78",
+"7d094085fbf725ab",
+"ce1c6300a044f2ad"
 ],
 "imzalar": [
-[
-"calismalari",
-"ertelendi",
-"gemide",
-"kaldi",
-"karaya",
-"kilyos",
-"kurtarma",
-"mahsur",
-"murettebat",
-"oturan",
-"yarina"
-],
-[
-"aciklama",
-"den",
-"geldi",
-"gemide",
-"gul",
-"kaldi",
-"karaya",
-"mahsur",
-"oturan",
-"personel",
-"sariyer",
-"vali"
-],
-[
-"baskan",
-"istifa",
-"kurulu",
-"sivasspor",
-"yonetim"
-],
 [
 "buyuyor",
 "tehlikesi",
@@ -8769,6 +8735,38 @@
 "nun",
 "sucundan",
 "yargilandigi"
+],
+[
+"baskani",
+"btso",
+"bursa",
+"dan",
+"matli",
+"nin",
+"ovgu",
+"restoranlarina",
+"yildizli"
+],
+[
+"damga",
+"halil",
+"kararlar",
+"ligi",
+"meler",
+"nde",
+"sampiyonlar",
+"tepkisi",
+"umut",
+"verdigi",
+"vurdu"
+],
+[
+"bidonlarla",
+"cikardi",
+"cocuklar",
+"karin",
+"keyfini",
+"poset"
 ]
 ],
 "son_tarih": {
@@ -8776,10 +8774,10 @@
 "Sonsöz (Ankara)": "2026-12-10T08:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T07:56:49+00:00",
-"Yeni Şafak Yerel": "2026-12-10T08:55:13+00:00",
+"Sözcü Son Dakika": "2026-12-10T09:55:36+00:00",
+"Yeni Şafak Yerel": "2026-12-10T09:57:19+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T08:54:29+00:00",
+"Olay (Bursa)": "2026-12-10T09:53:31+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T03:50:16+00:00",
 "İstanbul Gazetesi": "2026-12-10T07:53:00+00:00",
