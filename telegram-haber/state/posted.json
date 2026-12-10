@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"6f681aff7974d1fc",
-"066557ab63d2c2a0",
-"93f8cf39cdd091b6",
-"f52501427976f93d",
 "a9acfad3baf3dad8",
 "18d80ba07af8101b",
 "d4d50d1d07b0d4e2",
@@ -2999,34 +2995,13 @@
 "dbb03bd34ca60363",
 "3c14682c8e8828cf",
 "884e45bb09809e6c",
-"aff214fc4558c662"
+"aff214fc4558c662",
+"4976c60e21882490",
+"44cb18b06f400256",
+"ee26c727c02d7df4",
+"bff81947c0ddfa99"
 ],
 "imzalar": [
-[
-"allah",
-"gazze",
-"sahibi"
-],
-[
-"aciklamasina",
-"baskan",
-"dan",
-"erdogan",
-"ilk",
-"trump",
-"yorum"
-],
-[
-"adi",
-"ahmet",
-"karsiyaka",
-"kazada",
-"nin",
-"olen",
-"sarikaya",
-"taraftar",
-"yasayacak"
-],
 [
 "bursa",
 "daima",
@@ -8763,20 +8738,51 @@
 "tesviki",
 "uzatildi",
 "yil"
+],
+[
+"ankara",
+"fabrikasinda",
+"kereste",
+"palet",
+"siteler",
+"yangin"
+],
+[
+"atti",
+"direktoru",
+"fenerbahce",
+"firsatlari",
+"gol",
+"kuhbauer",
+"lask",
+"olmamasina",
+"ragmen",
+"teknik"
+],
+[
+"bircok",
+"edildi",
+"hava",
+"ilcede",
+"kosullari",
+"nedeniyle",
+"okullar",
+"olumsuz",
+"tatil"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-09T23:19:00+00:00",
-"Sonsöz (Ankara)": "2026-12-09T22:13:00+00:00",
+"Haber Global": "2026-12-10T00:36:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T00:36:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
-"Sözcü Son Dakika": "2026-12-09T23:49:35+00:00",
+"Sözcü Son Dakika": "2026-12-10T00:46:41+00:00",
 "Yeni Şafak Yerel": "2026-12-09T21:48:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T21:06:06+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T16:32:41+00:00",
 "İstanbul Gazetesi": "2026-12-09T23:19:00+00:00",
-"Kandilli Rasathanesi": "2026-12-09T22:35:03+00:00"
+"Kandilli Rasathanesi": "2026-12-10T00:17:26+00:00"
 }
 }
