@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"81d0975ab7ab739d",
-"6dd079b70219102b",
-"82a03d7e4e9ab4a9",
 "21bfbf22c7581f00",
 "3b6e7ad20ef30dc5",
 "3502241233e0813f",
@@ -2999,40 +2996,12 @@
 "3e1550a164c0da0a",
 "72f91c3eef9a7aed",
 "af0d272791d6248a",
-"8a5dba05dba7ddc1"
+"8a5dba05dba7ddc1",
+"a0e815fc806feda7",
+"c7f49dc4bf682769",
+"cfad06fb51f0b3af"
 ],
 "imzalar": [
-[
-"istanbul",
-"korkutan",
-"manzara"
-],
-[
-"abdullah",
-"acil",
-"aksu",
-"aslan",
-"baskan",
-"bekleniyor",
-"buyuk",
-"cagri",
-"dan",
-"facia",
-"ibb",
-"istanbul",
-"nda",
-"nuri",
-"otogari",
-"vekili"
-],
-[
-"aralik",
-"bulusma",
-"kadin",
-"kadinlar",
-"kalecik",
-"zirvede"
-],
 [
 "alindi",
 "cafer",
@@ -8769,17 +8738,47 @@
 "ortaya",
 "otopside",
 "yalani"
+],
+[
+"bakan",
+"devrim",
+"hastanesi",
+"memisoglu",
+"mujde",
+"ndan",
+"niteliginde",
+"saglikta",
+"sehir",
+"yapilacak",
+"yeni"
+],
+[
+"bakan",
+"baskanlarina",
+"belediye",
+"dan",
+"kurum",
+"mazeret",
+"siralamayin",
+"tum"
+],
+[
+"belediyesi",
+"beypazari",
+"dagitti",
+"kandil",
+"simidi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-10T07:52:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T11:53:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T12:56:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
 "Sözcü Son Dakika": "2026-12-10T11:56:19+00:00",
-"Yeni Şafak Yerel": "2026-12-10T11:56:11+00:00",
+"Yeni Şafak Yerel": "2026-12-10T12:51:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T09:53:31+00:00",
+"Olay (Bursa)": "2026-12-10T12:52:49+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T10:53:22+00:00",
 "İstanbul Gazetesi": "2026-12-10T07:53:00+00:00",
