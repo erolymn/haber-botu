@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"bd07013206b0bf65",
-"1f3fb04f9199df0b",
-"c20356bda4f2d0b1",
 "7ca22f28c33eec52",
 "ae97374142a2dcb7",
 "920f5e8789d131f8",
@@ -2999,46 +2996,12 @@
 "3794e57d72649b2c",
 "64e34eff04852af3",
 "65e788f40f16607a",
-"6e2a7f4318ced1e0"
+"6e2a7f4318ced1e0",
+"837424a2f47de23b",
+"a400d85fd15e2826",
+"6423f0476906ccf0"
 ],
 "imzalar": [
-[
-"carpisti",
-"iett",
-"mecidiyekoy",
-"otobusu",
-"otomobil",
-"yaralilar"
-],
-[
-"aliriz",
-"arabayla",
-"arac",
-"deki",
-"hatirlatti",
-"hemen",
-"ici",
-"iki",
-"iscilik",
-"kameraya",
-"lastik",
-"olayini",
-"oto",
-"saat",
-"sisli",
-"tur",
-"ucreti",
-"verme",
-"yansidi"
-],
-[
-"aciklamasi",
-"asgari",
-"bakan",
-"dan",
-"isikhan",
-"ucret"
-],
 [
 "bahcelievler",
 "coktu",
@@ -8774,17 +8737,47 @@
 "sahil",
 "takildi",
 "yerine"
+],
+[
+"benzine",
+"degisecek",
+"gece",
+"geliyor",
+"tabelalar",
+"zam"
+],
+[
+"ayda",
+"bursa",
+"ceken",
+"dikkat",
+"iste",
+"milyon",
+"rakamlar",
+"yolcu"
+],
+[
+"asgari",
+"fazla",
+"her",
+"karari",
+"mesai",
+"odenecek",
+"saati",
+"ucretliye",
+"yuzde",
+"zamli"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-10T05:49:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T03:40:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T06:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T05:54:46+00:00",
+"Sözcü Son Dakika": "2026-12-10T06:55:22+00:00",
 "Yeni Şafak Yerel": "2026-12-10T05:56:34+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T02:10:11+00:00",
+"Olay (Bursa)": "2026-12-10T06:51:11+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T03:50:16+00:00",
 "İstanbul Gazetesi": "2026-12-09T23:19:00+00:00",
