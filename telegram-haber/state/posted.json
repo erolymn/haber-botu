@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7ca22f28c33eec52",
-"ae97374142a2dcb7",
-"920f5e8789d131f8",
 "28b46b5359ac4e10",
 "81a4ef2fb8f87a46",
 "223216e5e0dff366",
@@ -2999,42 +2996,12 @@
 "6e2a7f4318ced1e0",
 "837424a2f47de23b",
 "a400d85fd15e2826",
-"6423f0476906ccf0"
+"6423f0476906ccf0",
+"0d144cd416759db1",
+"f9ee4c0f66a775ae",
+"98298907a80c4023"
 ],
 "imzalar": [
-[
-"bahcelievler",
-"coktu",
-"duvari",
-"ilkokulun",
-"istinat"
-],
-[
-"ali",
-"atandi",
-"hayati",
-"haydar",
-"nin",
-"parti",
-"yazici",
-"yerine",
-"yildiz"
-],
-[
-"anlatmaya",
-"bazen",
-"bile",
-"eksik",
-"firtinalari",
-"insanin",
-"kalacak",
-"kelimeler",
-"kopan",
-"soylesem",
-"vallahi",
-"yetmiyor",
-"yureginde"
-],
 [
 "acildi",
 "dosyasi",
@@ -8767,6 +8734,40 @@
 "ucretliye",
 "yuzde",
 "zamli"
+],
+[
+"artti",
+"bazda",
+"ekimde",
+"endeksi",
+"sanayi",
+"uretim",
+"yillik"
+],
+[
+"anlarini",
+"anlatti",
+"caldiginda",
+"dehset",
+"her",
+"kadin",
+"kapi",
+"motokurye",
+"saldirisina",
+"ugrayan"
+],
+[
+"anlatti",
+"dehseti",
+"gozunde",
+"isitme",
+"kadin",
+"kaybi",
+"kulaginda",
+"kuryenin",
+"saldirdigi",
+"yasadigi",
+"yirtik"
 ]
 ],
 "son_tarih": {
@@ -8774,10 +8775,10 @@
 "Sonsöz (Ankara)": "2026-12-10T06:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T06:55:22+00:00",
-"Yeni Şafak Yerel": "2026-12-10T05:56:34+00:00",
+"Sözcü Son Dakika": "2026-12-10T07:54:10+00:00",
+"Yeni Şafak Yerel": "2026-12-10T07:56:28+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T06:51:11+00:00",
+"Olay (Bursa)": "2026-12-10T07:53:48+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T03:50:16+00:00",
 "İstanbul Gazetesi": "2026-12-09T23:19:00+00:00",
