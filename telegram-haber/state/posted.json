@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"aa20ebb6de8796cc",
-"7a453464259a6bb1",
-"c838649ddbfaf9f8",
 "28567734146f50d5",
 "e9fc541e1ae18b57",
 "557a82bc9d8d0842",
@@ -2999,38 +2996,12 @@
 "cfad06fb51f0b3af",
 "2b6a2932136ba8bd",
 "2430c93f7a39c008",
-"b40a9793b9f16bd0"
+"b40a9793b9f16bd0",
+"fb777a3482692ade",
+"14662fba51954933",
+"7d636ba279693bd1"
 ],
 "imzalar": [
-[
-"altinda",
-"araclar",
-"evler",
-"kerkuk",
-"sel",
-"sular",
-"yerleri"
-],
-[
-"devrildi",
-"mersin",
-"surucu",
-"sut",
-"tankeri",
-"yasamini",
-"yitirdi"
-],
-[
-"anlasmazligi",
-"bagdat",
-"donustu",
-"duellosuna",
-"erbil",
-"gerilim",
-"hattinda",
-"petrol",
-"soz"
-],
 [
 "cankaya",
 "ekipler",
@@ -8775,6 +8746,34 @@
 "sahibi",
 "ugurcan",
 "zirvenin"
+],
+[
+"bircok",
+"kar",
+"meteoroloji",
+"uyardi",
+"uyarisi"
+],
+[
+"abd",
+"bozdu",
+"erdogan",
+"hamlesi",
+"iran",
+"israil",
+"planini"
+],
+[
+"anne",
+"atti",
+"burnunda",
+"cicegi",
+"dizdar",
+"ilk",
+"merve",
+"ogluyla",
+"sahil",
+"turunu"
 ]
 ],
 "son_tarih": {
@@ -8782,10 +8781,10 @@
 "Sonsöz (Ankara)": "2026-12-10T12:56:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T12:34:55+00:00",
-"Sözcü Son Dakika": "2026-12-10T12:51:06+00:00",
-"Yeni Şafak Yerel": "2026-12-10T12:51:16+00:00",
+"Sözcü Son Dakika": "2026-12-10T13:56:20+00:00",
+"Yeni Şafak Yerel": "2026-12-10T13:54:40+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T12:52:49+00:00",
+"Olay (Bursa)": "2026-12-10T13:52:52+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T10:53:22+00:00",
 "İstanbul Gazetesi": "2026-12-10T07:53:00+00:00",
