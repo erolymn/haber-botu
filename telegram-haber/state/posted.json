@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7a4696947e1ea2ce",
-"9f781066d315d8e6",
-"8fc4e114e09736ca",
 "8e8be2dff8042d7a",
 "6d904d35eaafeb91",
 "e562f201b54145e6",
@@ -2999,38 +2996,12 @@
 "e743cb4a17a703f2",
 "b372faf265882839",
 "2ca76eef159d9c4c",
-"d1e8f3165b2ec364"
+"d1e8f3165b2ec364",
+"2875e90e5180506d",
+"3118c577160737df",
+"d42fd0c74d2cf784"
 ],
 "imzalar": [
-[
-"dursun",
-"filistin",
-"ozbek",
-"ten",
-"tepkisi",
-"uefa"
-],
-[
-"apec",
-"araya",
-"cinping",
-"geldi",
-"kapsaminda",
-"trump",
-"zirvesi"
-],
-[
-"arkadasi",
-"boyle",
-"hayvanlardan",
-"kiz",
-"korunmus",
-"saat",
-"savasi",
-"verdi",
-"yabani",
-"yasam"
-],
 [
 "bursa",
 "engelsiz",
@@ -8811,15 +8782,41 @@
 "kotu",
 "trossard",
 "verdi"
+],
+[
+"cabral",
+"gelisiyoruz",
+"hafta",
+"hedefimiz",
+"her",
+"ilk",
+"lopes",
+"sidny"
+],
+[
+"agir",
+"aldi",
+"besiktas",
+"kartal",
+"leverkusen",
+"ozet",
+"yara"
+],
+[
+"bicakli",
+"eskisehir",
+"kavga",
+"kisi",
+"yaralandi"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T21:50:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T20:55:00+00:00",
+"Haber Global": "2026-12-10T21:58:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T22:12:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T22:16:36+00:00",
 "Sözcü Son Dakika": "2026-12-10T22:36:14+00:00",
-"Yeni Şafak Yerel": "2026-12-10T21:46:22+00:00",
+"Yeni Şafak Yerel": "2026-12-10T22:06:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
