@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8caba4e54e31608e",
-"c1a463a655c9427e",
-"9fbb185c2b64be3e",
 "bd07013206b0bf65",
 "1f3fb04f9199df0b",
 "c20356bda4f2d0b1",
@@ -2999,36 +2996,12 @@
 "5a0c43511c9f4660",
 "5312f6a8381fd7ee",
 "84a798067d72ce08",
-"3794e57d72649b2c"
+"3794e57d72649b2c",
+"64e34eff04852af3",
+"65e788f40f16607a",
+"6e2a7f4318ced1e0"
 ],
 "imzalar": [
-[
-"onlara",
-"rab",
-"sabir",
-"ver"
-],
-[
-"agaclarin",
-"altindan",
-"bile",
-"gecenler",
-"gunesli",
-"havalarda",
-"yagmura",
-"yakalaniyor"
-],
-[
-"ali",
-"atandi",
-"baskanligina",
-"haydar",
-"hukuki",
-"isler",
-"parti",
-"siyasi",
-"yildiz"
-],
 [
 "carpisti",
 "iett",
@@ -8770,15 +8743,46 @@
 "parmak",
 "sosyeteye",
 "vefasi"
+],
+[
+"cephanelik",
+"cikti",
+"diyarbakir",
+"evde"
+],
+[
+"acikladi",
+"asgari",
+"ayni",
+"ikisi",
+"isaret",
+"rakami",
+"ucrete",
+"yapay",
+"yapilacak",
+"zammi",
+"zek"
+],
+[
+"agina",
+"balikcilarin",
+"ceset",
+"ekipleri",
+"guvenlik",
+"kostu",
+"olay",
+"sahil",
+"takildi",
+"yerine"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T01:23:00+00:00",
+"Haber Global": "2026-12-10T05:49:00+00:00",
 "Sonsöz (Ankara)": "2026-12-10T03:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T04:50:58+00:00",
-"Yeni Şafak Yerel": "2026-12-10T04:28:17+00:00",
+"Sözcü Son Dakika": "2026-12-10T05:54:46+00:00",
+"Yeni Şafak Yerel": "2026-12-10T05:56:34+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T02:10:11+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
