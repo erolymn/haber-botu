@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"1c47ad21c1bb7f89",
-"b026836f01d6312b",
-"7aaa8ecb972d4b7c",
 "8cb6e6ff3fbd532d",
 "b5695ab0073a0935",
 "83f24708016b74b6",
@@ -2999,37 +2996,12 @@
 "8816b1e009d163ce",
 "a8c9df8ab8850afd",
 "2988cdb2f896c68b",
-"68f7868302b38df3"
+"68f7868302b38df3",
+"2dc040824da5b2a5",
+"abd2c3c634fc2178",
+"7163f284f6ff7226"
 ],
 "imzalar": [
-[
-"aydin",
-"baskani",
-"belediye",
-"dan",
-"hapis",
-"ilk",
-"kararina",
-"osmangazi",
-"siyasi",
-"yasak",
-"yorum"
-],
-[
-"aciklanacak",
-"bugun",
-"enflasyonu",
-"kasim"
-],
-[
-"alabora",
-"balikci",
-"hayatini",
-"izmir",
-"kaybetti",
-"teknesi",
-"yasindaki"
-],
 [
 "asti",
 "brent",
@@ -8786,15 +8758,45 @@
 "esnaf",
 "esnafa",
 "projesiyle"
+],
+[
+"agabeyinin",
+"ankara",
+"aracini",
+"atese",
+"parcalayip",
+"sandalyeyle",
+"verdi"
+],
+[
+"ayrildi",
+"basbakanlik",
+"boyle",
+"devrin",
+"israil",
+"nden",
+"netanyahu",
+"ofisi",
+"sonu"
+],
+[
+"bin",
+"denizden",
+"kaya",
+"kiyiya",
+"korumak",
+"koyu",
+"ton",
+"yigacaklar"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-10T12:48:00+00:00",
 "Sonsöz (Ankara)": "2026-12-10T12:56:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-10T12:34:55+00:00",
-"Sözcü Son Dakika": "2026-12-10T14:54:28+00:00",
-"Yeni Şafak Yerel": "2026-12-10T15:45:15+00:00",
+"Mynet Son Dakika": "2026-12-10T16:44:42+00:00",
+"Sözcü Son Dakika": "2026-12-10T16:48:43+00:00",
+"Yeni Şafak Yerel": "2026-12-10T16:44:07+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
