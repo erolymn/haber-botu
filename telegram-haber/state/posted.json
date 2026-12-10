@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"3e3cc3e566c6431f",
-"d333de01511c44fd",
-"593f5058ad201159",
 "6121f7449b685b48",
 "af43d882e94ed978",
 "48849a5177cb6bea",
@@ -2999,41 +2996,12 @@
 "7163f284f6ff7226",
 "c208bc7140fa1396",
 "c427bfe4a805de32",
-"3ec6e7afb4901a60"
+"3ec6e7afb4901a60",
+"2f8216aa08788474",
+"ea111a99ca928f6e",
+"457ea2bb84aeb326"
 ],
 "imzalar": [
-[
-"demirel",
-"den",
-"ediyor",
-"fenerbahce",
-"hamle",
-"iki",
-"nin",
-"transfer",
-"volkan",
-"yildizini"
-],
-[
-"ankara",
-"avci",
-"desifre",
-"erkeklere",
-"fahis",
-"hesap",
-"kiz",
-"oyunu",
-"tuzagi"
-],
-[
-"araci",
-"carpisti",
-"gaziosmanpasa",
-"iett",
-"otobusu",
-"servis",
-"yarali"
-],
 [
 "evine",
 "gecerli",
@@ -8792,15 +8760,42 @@
 "rize",
 "yakalandi",
 "zanlisi"
+],
+[
+"bayer",
+"besiktas",
+"canli",
+"leverkusen",
+"yayin"
+],
+[
+"2027",
+"arti",
+"ayinda",
+"enflasyon",
+"farki",
+"gelecek",
+"kadar",
+"maaslarina",
+"memur",
+"ocak",
+"sozlesme",
+"toplu",
+"zam"
+],
+[
+"mardin",
+"olum",
+"supheli"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T12:48:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T12:56:00+00:00",
+"Haber Global": "2026-12-10T17:26:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T17:49:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T16:44:42+00:00",
 "Sözcü Son Dakika": "2026-12-10T17:57:12+00:00",
-"Yeni Şafak Yerel": "2026-12-10T16:44:07+00:00",
+"Yeni Şafak Yerel": "2026-12-10T17:31:27+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
