@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"28b46b5359ac4e10",
-"81a4ef2fb8f87a46",
-"223216e5e0dff366",
 "a1744b70d04b009c",
 "ec29f83b8e546aea",
 "28690ada397855de",
@@ -2999,39 +2996,12 @@
 "6423f0476906ccf0",
 "0d144cd416759db1",
 "f9ee4c0f66a775ae",
-"98298907a80c4023"
+"98298907a80c4023",
+"1a03031c8e8480aa",
+"6a90c3caaf4551ea",
+"45b98654ac69ea6d"
 ],
 "imzalar": [
-[
-"acildi",
-"dosyasi",
-"kayip",
-"konya",
-"yeniden",
-"yillik"
-],
-[
-"cemberinde",
-"ekibine",
-"guven",
-"guveniyor",
-"imamoglu",
-"nun",
-"ozel",
-"ozgur",
-"parti",
-"tutuklu",
-"yonetimi"
-],
-[
-"2128197780393136396",
-"com",
-"https",
-"isra",
-"rzhd",
-"status",
-"tq2pq3lzmw2aca"
-],
 [
 "aldi",
 "altina",
@@ -8768,20 +8738,48 @@
 "saldirdigi",
 "yasadigi",
 "yirtik"
+],
+[
+"antibiyotikler",
+"artik",
+"basit",
+"bile",
+"enfeksiyonlar",
+"etkisini",
+"kaybediyor",
+"tehlikeli"
+],
+[
+"aylik",
+"bebegin",
+"hayatini",
+"ilk",
+"kurtardi",
+"mudahalesi",
+"telefondaki",
+"yardim"
+],
+[
+"bostaydi",
+"calimbay",
+"donuyor",
+"geri",
+"riza",
+"yildir"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T05:49:00+00:00",
+"Haber Global": "2026-12-10T07:52:00+00:00",
 "Sonsöz (Ankara)": "2026-12-10T06:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T07:54:10+00:00",
+"Sözcü Son Dakika": "2026-12-10T07:56:49+00:00",
 "Yeni Şafak Yerel": "2026-12-10T07:56:28+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T07:53:48+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T03:50:16+00:00",
-"İstanbul Gazetesi": "2026-12-09T23:19:00+00:00",
+"İstanbul Gazetesi": "2026-12-10T07:53:00+00:00",
 "Kandilli Rasathanesi": "2026-12-10T00:17:26+00:00"
 }
 }
