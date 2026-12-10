@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"21bfbf22c7581f00",
-"3b6e7ad20ef30dc5",
-"3502241233e0813f",
 "aa20ebb6de8796cc",
 "7a453464259a6bb1",
 "c838649ddbfaf9f8",
@@ -2999,32 +2996,12 @@
 "8a5dba05dba7ddc1",
 "a0e815fc806feda7",
 "c7f49dc4bf682769",
-"cfad06fb51f0b3af"
+"cfad06fb51f0b3af",
+"2b6a2932136ba8bd",
+"2430c93f7a39c008",
+"b40a9793b9f16bd0"
 ],
 "imzalar": [
-[
-"alindi",
-"cafer",
-"gozaltina",
-"hakan",
-"kursad",
-"mahiroglu",
-"oguz",
-"sorusturmasinda"
-],
-[
-"alabora",
-"izmir",
-"olu",
-"tekne"
-],
-[
-"kalinligi",
-"kar",
-"sakarya",
-"santimetreye",
-"ulasti"
-],
 [
 "altinda",
 "araclar",
@@ -8768,14 +8745,44 @@
 "dagitti",
 "kandil",
 "simidi"
+],
+[
+"eritre",
+"girisini",
+"ilk",
+"ingiltere",
+"tarihte",
+"ulkeye",
+"vatandaslarinin",
+"yasakladi"
+],
+[
+"2016",
+"anildi",
+"besiktas",
+"olanlar",
+"saldirisinda",
+"sehit",
+"teror",
+"yilindaki"
+],
+[
+"berke",
+"birakti",
+"cakir",
+"geride",
+"ozer",
+"sahibi",
+"ugurcan",
+"zirvenin"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T07:52:00+00:00",
+"Haber Global": "2026-12-10T12:48:00+00:00",
 "Sonsöz (Ankara)": "2026-12-10T12:56:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T11:56:19+00:00",
+"Mynet Son Dakika": "2026-12-10T12:34:55+00:00",
+"Sözcü Son Dakika": "2026-12-10T12:51:06+00:00",
 "Yeni Şafak Yerel": "2026-12-10T12:51:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T12:52:49+00:00",
