@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a9acfad3baf3dad8",
-"18d80ba07af8101b",
-"d4d50d1d07b0d4e2",
 "a910a727f1897e97",
 "23bcc5454834d032",
 "8808dd4463c971ae",
@@ -2999,36 +2996,12 @@
 "4976c60e21882490",
 "44cb18b06f400256",
 "ee26c727c02d7df4",
-"bff81947c0ddfa99"
+"bff81947c0ddfa99",
+"21fca09286ac2ecf",
+"ff5ac1f7facedf4f",
+"d62b0decf3254f82"
 ],
 "imzalar": [
-[
-"bursa",
-"daima",
-"farkindalik",
-"konseri",
-"muzigi",
-"tarafindan",
-"toplulugu",
-"turk"
-],
-[
-"ceza",
-"dan",
-"fenerbahce",
-"geldi",
-"uefa"
-],
-[
-"agirlayacak",
-"erciyes",
-"fsk",
-"goztepe",
-"kupasi",
-"nda",
-"turkiye",
-"ziraat"
-],
 [
 "518",
 "acil",
@@ -8769,14 +8742,39 @@
 "okullar",
 "olumsuz",
 "tatil"
+],
+[
+"abd",
+"baskani",
+"iran",
+"net",
+"tan",
+"trump",
+"uyari"
+],
+[
+"beraberlik",
+"den",
+"fenerbahce",
+"karsisinda",
+"lask",
+"lik"
+],
+[
+"faiz",
+"fed",
+"kararina",
+"tan",
+"tepki",
+"trump"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T00:36:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T00:36:00+00:00",
+"Haber Global": "2026-12-10T01:23:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T01:36:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
-"Sözcü Son Dakika": "2026-12-10T00:46:41+00:00",
+"Sözcü Son Dakika": "2026-12-10T01:47:09+00:00",
 "Yeni Şafak Yerel": "2026-12-09T21:48:16+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-09T21:06:06+00:00",
