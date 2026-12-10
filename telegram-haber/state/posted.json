@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8e8be2dff8042d7a",
-"6d904d35eaafeb91",
-"e562f201b54145e6",
 "b14b61dfecab6056",
 "3c4ba00cb3854a06",
 "fd1a7b9cf1ba6508",
@@ -2999,36 +2996,12 @@
 "d1e8f3165b2ec364",
 "2875e90e5180506d",
 "3118c577160737df",
-"d42fd0c74d2cf784"
+"d42fd0c74d2cf784",
+"bec58926cecbfcf3",
+"7ed5ce2c2d379e01",
+"72b61f598d5cd0ab"
 ],
 "imzalar": [
-[
-"bursa",
-"engelsiz",
-"gelecek",
-"obam",
-"uyeleri",
-"yurudu"
-],
-[
-"848",
-"ayda",
-"bin",
-"den",
-"duzce",
-"edildi",
-"findik",
-"ihrac",
-"ton"
-],
-[
-"altin",
-"azaldi",
-"nin",
-"rezervi",
-"tcmb",
-"ton"
-],
 [
 "bursa",
 "eglendi",
@@ -8808,14 +8781,39 @@
 "kavga",
 "kisi",
 "yaralandi"
+],
+[
+"aydin",
+"saldiri",
+"tufekli"
+],
+[
+"gecerli",
+"geliyor",
+"hangi",
+"kalacak",
+"karekod",
+"kosulda",
+"mevcut",
+"plakalar",
+"plakalara"
+],
+[
+"engelleyen",
+"iran",
+"meclisi",
+"onayladi",
+"saldirilari",
+"tasariyi",
+"temsilciler"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T21:58:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T22:12:00+00:00",
+"Haber Global": "2026-12-10T23:53:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T23:12:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T22:16:36+00:00",
-"Sözcü Son Dakika": "2026-12-10T22:36:14+00:00",
+"Sözcü Son Dakika": "2026-12-10T23:38:58+00:00",
 "Yeni Şafak Yerel": "2026-12-10T22:06:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
