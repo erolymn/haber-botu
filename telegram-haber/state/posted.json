@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"d2ea02e65b97521a",
-"f1bb7d92cd8ce625",
-"3fac1b5ebb21dc57",
-"2e49aedb1c43faaa",
 "c545deeb637a927a",
 "60c8db68808ceeeb",
 "47fc336c1755dc27",
@@ -2999,33 +2995,13 @@
 "457ea2bb84aeb326",
 "6a0676806ff8166f",
 "9e6da4d6a3829f54",
-"321fd99598deafcb"
+"321fd99598deafcb",
+"69c61781765bf484",
+"b9bd778b2f55387c",
+"55393356a2e7a693",
+"6e6858b93ecac90b"
 ],
 "imzalar": [
-[
-"araniyordu",
-"firari",
-"hukumlu",
-"kadina",
-"siddet",
-"sucundan",
-"uyusturucu",
-"yakalandi"
-],
-[
-"baki",
-"cagrildi",
-"ebru",
-"gozde",
-"ifadeye",
-"seker"
-],
-[
-"kadar",
-"kalinligi",
-"kar",
-"uludag"
-],
 [
 "cografi",
 "hatay",
@@ -8796,6 +8772,41 @@
 "maci",
 "trabzonspor",
 "uefa"
+],
+[
+"aslan",
+"bekcisi",
+"boga",
+"burc",
+"burcunuzun",
+"gezgin",
+"hangi",
+"hangisi",
+"kadim",
+"kova",
+"meslegi",
+"sir",
+"yay"
+],
+[
+"abd",
+"aglar",
+"alindi",
+"hedef",
+"ici",
+"komutanligina",
+"kurum",
+"saldiri",
+"siber"
+],
+[
+"aciklama",
+"bahceli",
+"den",
+"devlet",
+"durumuna",
+"iliskin",
+"saglik"
 ]
 ],
 "son_tarih": {
@@ -8803,13 +8814,13 @@
 "Sonsöz (Ankara)": "2026-12-10T17:49:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T18:34:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T18:58:05+00:00",
-"Yeni Şafak Yerel": "2026-12-10T18:54:51+00:00",
+"Sözcü Son Dakika": "2026-12-10T19:57:01+00:00",
+"Yeni Şafak Yerel": "2026-12-10T19:40:56+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-10T17:49:32+00:00",
+"Yeni Asır (İzmir)": "2026-12-10T18:16:12+00:00",
 "İstanbul Gazetesi": "2026-12-10T17:56:00+00:00",
-"Kandilli Rasathanesi": "2026-12-10T00:17:26+00:00"
+"Kandilli Rasathanesi": "2026-12-10T18:57:27+00:00"
 }
 }
