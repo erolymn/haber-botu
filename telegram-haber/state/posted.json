@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8cb6e6ff3fbd532d",
-"b5695ab0073a0935",
-"83f24708016b74b6",
 "3e3cc3e566c6431f",
 "d333de01511c44fd",
 "593f5058ad201159",
@@ -2999,35 +2996,12 @@
 "68f7868302b38df3",
 "2dc040824da5b2a5",
 "abd2c3c634fc2178",
-"7163f284f6ff7226"
+"7163f284f6ff7226",
+"c208bc7140fa1396",
+"c427bfe4a805de32",
+"3ec6e7afb4901a60"
 ],
 "imzalar": [
-[
-"asti",
-"brent",
-"dolari",
-"petrol"
-],
-[
-"bastirdi",
-"buz",
-"dag",
-"fena",
-"gemi",
-"kara",
-"karaya",
-"kis",
-"oturdu",
-"tuttu"
-],
-[
-"cetesine",
-"degistiren",
-"estetikle",
-"operasyon",
-"pasaport",
-"yuz"
-],
 [
 "demirel",
 "den",
@@ -8788,6 +8762,36 @@
 "koyu",
 "ton",
 "yigacaklar"
+],
+[
+"375",
+"alkol",
+"ele",
+"etil",
+"gecirildi",
+"izmir",
+"litre",
+"operasyonu",
+"sahte"
+],
+[
+"camilerinde",
+"camlica",
+"dualarla",
+"edildi",
+"eyupsultan",
+"idrak",
+"kandili",
+"regaip"
+],
+[
+"ali",
+"apar",
+"deki",
+"katil",
+"rize",
+"yakalandi",
+"zanlisi"
 ]
 ],
 "son_tarih": {
@@ -8795,13 +8799,13 @@
 "Sonsöz (Ankara)": "2026-12-10T12:56:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T16:44:42+00:00",
-"Sözcü Son Dakika": "2026-12-10T16:48:43+00:00",
+"Sözcü Son Dakika": "2026-12-10T17:57:12+00:00",
 "Yeni Şafak Yerel": "2026-12-10T16:44:07+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-10T10:53:22+00:00",
-"İstanbul Gazetesi": "2026-12-10T15:57:00+00:00",
+"Yeni Asır (İzmir)": "2026-12-10T17:49:32+00:00",
+"İstanbul Gazetesi": "2026-12-10T17:56:00+00:00",
 "Kandilli Rasathanesi": "2026-12-10T00:17:26+00:00"
 }
 }
