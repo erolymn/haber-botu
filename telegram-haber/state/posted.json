@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"748db15bb8b7bfb2",
-"752821789c5bc4b7",
-"a5401c329ede04ec",
 "a242a34f5f4176e2",
 "daa6c3898d1b5cba",
 "f7965b2c56fedbf5",
@@ -2999,40 +2996,12 @@
 "6e6858b93ecac90b",
 "dcc8832c8c70051a",
 "594f164f3554ba33",
-"b28e49f2fe78547b"
+"b28e49f2fe78547b",
+"ba08a618dea0842d",
+"8b8507e56ac43086",
+"e743cb4a17a703f2"
 ],
 "imzalar": [
-[
-"bulusma",
-"bursa",
-"dunya",
-"engelleri",
-"ikinciligi",
-"ozel",
-"sporculardan",
-"unutturan"
-],
-[
-"2027",
-"aralik",
-"bildirdi",
-"etkisi",
-"nino",
-"ocakta",
-"surecek",
-"ulasacak",
-"wmo",
-"zirveye"
-],
-[
-"galatasaray",
-"galibiyet",
-"istiyor",
-"karsisinda",
-"rizespor",
-"serisini",
-"surdurmek"
-],
 [
 "bakan",
 "degerlendirmesi",
@@ -8812,15 +8781,49 @@
 "macina",
 "sakatlar",
 "trossard"
+],
+[
+"atama",
+"cumhurbaskani",
+"erdogan",
+"gazete",
+"gorev",
+"isme",
+"kararlari",
+"kritik",
+"resmi",
+"yakinindaki"
+],
+[
+"antalya",
+"aranan",
+"bakan",
+"bultenle",
+"eski",
+"kirmizi",
+"mit",
+"operasyonuyla",
+"rus",
+"yakalandi"
+],
+[
+"atmayi",
+"cevap",
+"dan",
+"fabinho",
+"gol",
+"istiyordum",
+"kaptanlik",
+"sorusuna"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T17:26:00+00:00",
+"Haber Global": "2026-12-10T21:50:00+00:00",
 "Sonsöz (Ankara)": "2026-12-10T20:55:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T18:34:39+00:00",
-"Sözcü Son Dakika": "2026-12-10T20:57:35+00:00",
-"Yeni Şafak Yerel": "2026-12-10T20:56:31+00:00",
+"Sözcü Son Dakika": "2026-12-10T21:36:23+00:00",
+"Yeni Şafak Yerel": "2026-12-10T21:46:22+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
