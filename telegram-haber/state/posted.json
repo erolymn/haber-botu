@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a75e4620eac049ef",
-"b6aa6ecfe6414c06",
-"2ddc7babe7d02bef",
 "8caba4e54e31608e",
 "c1a463a655c9427e",
 "9fbb185c2b64be3e",
@@ -2999,41 +2996,12 @@
 "d5e7ed821cd7dedf",
 "2442f53a270cb41e",
 "a7668325d1caec36",
-"5a0c43511c9f4660"
+"5a0c43511c9f4660",
+"5312f6a8381fd7ee",
+"84a798067d72ce08",
+"3794e57d72649b2c"
 ],
 "imzalar": [
-[
-"aciklama",
-"afganistanli",
-"ailesine",
-"bakan",
-"ciftci",
-"den",
-"iliskin",
-"iscinin",
-"maden",
-"ocaginda",
-"olen",
-"zonguldak"
-],
-[
-"corum",
-"kapti",
-"moukoko",
-"sov",
-"turu",
-"yapti"
-],
-[
-"bursa",
-"ekibine",
-"kupaya",
-"lig",
-"super",
-"takimi",
-"veda",
-"yenilen"
-],
 [
 "onlara",
 "rab",
@@ -8776,15 +8744,41 @@
 "usulden",
 "verdi",
 "yargitay"
+],
+[
+"egitime",
+"engeli",
+"iki",
+"ilcesinde",
+"kar",
+"nun",
+"ordu"
+],
+[
+"arasinda",
+"besim",
+"dutlulu",
+"ipler",
+"kopuyor",
+"ozel",
+"ozgur"
+],
+[
+"amerikali",
+"gelinin",
+"isirtti",
+"parmak",
+"sosyeteye",
+"vefasi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-10T01:23:00+00:00",
 "Sonsöz (Ankara)": "2026-12-10T03:40:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
-"Sözcü Son Dakika": "2026-12-10T03:27:22+00:00",
-"Yeni Şafak Yerel": "2026-12-10T01:00:00+00:00",
+"Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
+"Sözcü Son Dakika": "2026-12-10T04:50:58+00:00",
+"Yeni Şafak Yerel": "2026-12-10T04:28:17+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T02:10:11+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
