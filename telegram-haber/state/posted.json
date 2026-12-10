@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a1744b70d04b009c",
-"ec29f83b8e546aea",
-"28690ada397855de",
 "d726fd9f4b6cf917",
 "5af5db6c7e4de0e0",
 "f46fa2593ac1b632",
@@ -2999,34 +2996,12 @@
 "98298907a80c4023",
 "1a03031c8e8480aa",
 "6a90c3caaf4551ea",
-"45b98654ac69ea6d"
+"45b98654ac69ea6d",
+"817574ecdb0974d2",
+"08ed38142842dad0",
+"9b2c18c5e337a4ee"
 ],
 "imzalar": [
-[
-"aldi",
-"altina",
-"ekipler",
-"etkisi",
-"kar",
-"tekirdag",
-"teyakkuzda",
-"yagisi"
-],
-[
-"akilalmaz",
-"alip",
-"kactilar",
-"ton",
-"tuzak",
-"ureticisine",
-"urunu",
-"zeytin"
-],
-[
-"hesabimi",
-"kapattilar",
-"kez"
-],
 [
 "calismalari",
 "ertelendi",
@@ -8766,17 +8741,45 @@
 "geri",
 "riza",
 "yildir"
+],
+[
+"aciklayacak",
+"bankasi",
+"bugun",
+"faiz",
+"kararini",
+"merkez",
+"yilin"
+],
+[
+"aciliyor",
+"bugun",
+"dakikaya",
+"dusecek",
+"yol"
+],
+[
+"aciklandi",
+"canan",
+"cumhurbaskanina",
+"davada",
+"hakaret",
+"kaftancioglu",
+"karar",
+"nun",
+"sucundan",
+"yargilandigi"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-10T07:52:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T06:45:00+00:00",
+"Sonsöz (Ankara)": "2026-12-10T08:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T04:39:39+00:00",
 "Sözcü Son Dakika": "2026-12-10T07:56:49+00:00",
-"Yeni Şafak Yerel": "2026-12-10T07:56:28+00:00",
+"Yeni Şafak Yerel": "2026-12-10T08:55:13+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T07:53:48+00:00",
+"Olay (Bursa)": "2026-12-10T08:54:29+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T03:50:16+00:00",
 "İstanbul Gazetesi": "2026-12-10T07:53:00+00:00",
