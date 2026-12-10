@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"52e51c53bacdf3f9",
-"75988de08a126082",
-"1e90766655e37c57",
 "1c47ad21c1bb7f89",
 "b026836f01d6312b",
 "7aaa8ecb972d4b7c",
@@ -2999,29 +2996,12 @@
 "7d636ba279693bd1",
 "6eac97e76d5b9c16",
 "3ca5d2eb6e18d177",
-"8816b1e009d163ce"
+"8816b1e009d163ce",
+"a8c9df8ab8850afd",
+"2988cdb2f896c68b",
+"68f7868302b38df3"
 ],
 "imzalar": [
-[
-"carptigi",
-"hayatini",
-"izmir",
-"kadin",
-"kamyonun",
-"kaybetti"
-],
-[
-"firari",
-"hukumluler",
-"kirikkale",
-"yakalandi"
-],
-[
-"bacasinda",
-"elazig",
-"lokanta",
-"yangin"
-],
 [
 "aydin",
 "baskani",
@@ -8779,6 +8759,33 @@
 "premier",
 "turan",
 "yildizina"
+],
+[
+"aldigi",
+"ceza",
+"esini",
+"kazara",
+"sasirtti",
+"vurmustu",
+"yil"
+],
+[
+"cumhurbaskani",
+"dan",
+"dunya",
+"erdogan",
+"gunu",
+"haklari",
+"insan",
+"mesaji"
+],
+[
+"destegi",
+"dijitalde",
+"dijitallesme",
+"esnaf",
+"esnafa",
+"projesiyle"
 ]
 ],
 "son_tarih": {
@@ -8787,12 +8794,12 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T12:34:55+00:00",
 "Sözcü Son Dakika": "2026-12-10T14:54:28+00:00",
-"Yeni Şafak Yerel": "2026-12-10T14:51:34+00:00",
+"Yeni Şafak Yerel": "2026-12-10T15:45:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T13:52:52+00:00",
+"Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T10:53:22+00:00",
-"İstanbul Gazetesi": "2026-12-10T14:54:00+00:00",
+"İstanbul Gazetesi": "2026-12-10T15:57:00+00:00",
 "Kandilli Rasathanesi": "2026-12-10T00:17:26+00:00"
 }
 }
