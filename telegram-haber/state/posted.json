@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6121f7449b685b48",
-"af43d882e94ed978",
-"48849a5177cb6bea",
 "d2ea02e65b97521a",
 "f1bb7d92cd8ce625",
 "3fac1b5ebb21dc57",
@@ -2999,33 +2996,12 @@
 "3ec6e7afb4901a60",
 "2f8216aa08788474",
 "ea111a99ca928f6e",
-"457ea2bb84aeb326"
+"457ea2bb84aeb326",
+"6a0676806ff8166f",
+"9e6da4d6a3829f54",
+"321fd99598deafcb"
 ],
 "imzalar": [
-[
-"evine",
-"gecerli",
-"gonderilecek",
-"herkesin",
-"maasi",
-"ocak",
-"olacak",
-"tutarin",
-"uzerinde",
-"yazi"
-],
-[
-"cezalarina",
-"firsati",
-"taksit",
-"trafik"
-],
-[
-"altin",
-"basladi",
-"gune",
-"hareketli"
-],
 [
 "araniyordu",
 "firari",
@@ -8787,15 +8763,48 @@
 "mardin",
 "olum",
 "supheli"
+],
+[
+"besim",
+"dutlulu",
+"hakkinda",
+"ilk",
+"kez",
+"konustu",
+"meseleyi",
+"oynayarak",
+"ozel",
+"ozgur",
+"partili",
+"psikolojisiyle",
+"yeni",
+"yoguruyorlar"
+],
+[
+"carpisan",
+"jandarma",
+"kamyonetle",
+"otomobildeki",
+"sehit"
+],
+[
+"anlatimi",
+"canli",
+"jablonec",
+"konferans",
+"ligi",
+"maci",
+"trabzonspor",
+"uefa"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-10T17:26:00+00:00",
 "Sonsöz (Ankara)": "2026-12-10T17:49:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-10T16:44:42+00:00",
-"Sözcü Son Dakika": "2026-12-10T17:57:12+00:00",
-"Yeni Şafak Yerel": "2026-12-10T17:31:27+00:00",
+"Mynet Son Dakika": "2026-12-10T18:34:39+00:00",
+"Sözcü Son Dakika": "2026-12-10T18:58:05+00:00",
+"Yeni Şafak Yerel": "2026-12-10T18:54:51+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
