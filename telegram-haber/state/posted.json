@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a910a727f1897e97",
-"23bcc5454834d032",
-"8808dd4463c971ae",
 "c4894cd30aa91707",
 "c91264f5a6fe7e7c",
 "78bf376fcab794df",
@@ -2999,36 +2996,12 @@
 "bff81947c0ddfa99",
 "21fca09286ac2ecf",
 "ff5ac1f7facedf4f",
-"d62b0decf3254f82"
+"d62b0decf3254f82",
+"b8945ebfff71c848",
+"fb0c2560a2a284a4",
+"d5e7ed821cd7dedf"
 ],
 "imzalar": [
-[
-"518",
-"acil",
-"calisani",
-"denizli",
-"hizmet",
-"istasyonunda",
-"saglik",
-"veriyor"
-],
-[
-"bartin",
-"donemeyen",
-"kapatti",
-"lng",
-"tankeri",
-"trafige",
-"viraji",
-"yolu"
-],
-[
-"billah",
-"havle",
-"illa",
-"kuvvete",
-"vela"
-],
 [
 "gazze"
 ],
@@ -8767,6 +8740,30 @@
 "tan",
 "tepki",
 "trump"
+],
+[
+"atina",
+"cocuk",
+"gibi",
+"simarik"
+],
+[
+"bursa",
+"dev",
+"saglik",
+"turizmi",
+"zirve"
+],
+[
+"bosaltmasi",
+"dan",
+"guven",
+"israil",
+"istendi",
+"netanyahu",
+"ofisini",
+"oncesi",
+"oylamasi"
 ]
 ],
 "son_tarih": {
@@ -8774,10 +8771,10 @@
 "Sonsöz (Ankara)": "2026-12-10T01:36:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-09T20:54:07+00:00",
-"Sözcü Son Dakika": "2026-12-10T01:47:09+00:00",
-"Yeni Şafak Yerel": "2026-12-09T21:48:16+00:00",
+"Sözcü Son Dakika": "2026-12-10T02:42:58+00:00",
+"Yeni Şafak Yerel": "2026-12-10T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-09T21:06:06+00:00",
+"Olay (Bursa)": "2026-12-10T02:10:11+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-09T16:32:41+00:00",
 "İstanbul Gazetesi": "2026-12-09T23:19:00+00:00",
