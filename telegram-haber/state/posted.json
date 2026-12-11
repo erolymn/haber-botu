@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"87ff641e76cc6567",
-"067148a0f13adb54",
-"b124ebccf4e659d6",
 "cc10d1b2b69e30cd",
 "370434d7b8074268",
 "b4188ecfb23dbccd",
@@ -2999,34 +2996,12 @@
 "d49270a13362c2f3",
 "c5e85e69a8586ffb",
 "08036cf3ccb856c6",
-"97116f518db5da39"
+"97116f518db5da39",
+"322fae42e2f6f0ea",
+"1f98eed4481ef83a",
+"9e0bc11cc8e905fb"
 ],
 "imzalar": [
-[
-"aracinin",
-"aradi",
-"caldi",
-"facebook",
-"kesif",
-"musteri",
-"tekerlegini"
-],
-[
-"cozum",
-"hakkaniyetli",
-"vurgusu"
-],
-[
-"donustu",
-"hatay",
-"hortum",
-"kaldi",
-"mahsur",
-"olustu",
-"saganak",
-"sele",
-"vatandaslar"
-],
 [
 "banka",
 "buyuyor",
@@ -8790,11 +8765,40 @@
 "dan",
 "farkli",
 "galibiyet"
+],
+[
+"218",
+"aydin",
+"kilo",
+"operasyon",
+"uyusturucu",
+"yakalandilar"
+],
+[
+"cem",
+"danismani",
+"eski",
+"hakkinda",
+"karari",
+"ozel",
+"ozgur",
+"tahliye",
+"yuzer"
+],
+[
+"baskani",
+"bolgesel",
+"dogru",
+"etmeli",
+"ihtiyaclari",
+"ozvar",
+"teshis",
+"universiteler"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T18:26:00+00:00",
-"Sonsöz (Ankara)": "2026-12-11T13:00:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T18:23:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
 "Sözcü Son Dakika": "2026-12-11T18:58:06+00:00",
@@ -8802,8 +8806,8 @@
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T13:55:16+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-11T13:01:58+00:00",
-"İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
+"Yeni Asır (İzmir)": "2026-12-11T18:21:45+00:00",
+"İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
 }
 }
