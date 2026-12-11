@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"cac3882118908679",
-"b942ff4f3b073b8e",
-"f5216096103b489f",
 "605f46e4d45f1acf",
 "0be19eb004027f14",
 "82889fed710a6e7e",
@@ -2999,38 +2996,12 @@
 "845853b1b985be5f",
 "607ac5628ddb1b42",
 "caa40b596332c92f",
-"c68487338c38d5ec"
+"c68487338c38d5ec",
+"fd3629f6ceae3d22",
+"f5253f4f1fac5adf",
+"62055b268d1416a8"
 ],
 "imzalar": [
-[
-"calisiyor",
-"giyiyor",
-"herkes",
-"mont",
-"onlar",
-"tisortle"
-],
-[
-"apartmani",
-"ari",
-"davasinda",
-"depremde",
-"durusma",
-"goruldu",
-"hayatini",
-"ilk",
-"kaybettigi",
-"kisinin"
-],
-[
-"milyonluk",
-"sahte",
-"sitesiyle",
-"toki",
-"tutuklandi",
-"vurgun",
-"zanlilar"
-],
 [
 "bakanlik",
 "belcika",
@@ -8795,15 +8766,46 @@
 "mesaj",
 "ozguvene",
 "sahibiz"
+],
+[
+"ask",
+"aydin",
+"basindan",
+"iddiasi",
+"kocasini",
+"sevgilisi",
+"vurdu",
+"yasak"
+],
+[
+"duyurdu",
+"edildi",
+"ilde",
+"okullar",
+"pes",
+"pese",
+"sayida",
+"tatil",
+"valilikler"
+],
+[
+"bile",
+"caliyor",
+"canlari",
+"gorev",
+"hayvanlara",
+"orduda",
+"savas",
+"verecekler"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T03:09:00+00:00",
 "Sonsöz (Ankara)": "2026-12-11T03:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-11T03:42:29+00:00",
-"Sözcü Son Dakika": "2026-12-11T03:46:04+00:00",
-"Yeni Şafak Yerel": "2026-12-10T22:06:00+00:00",
+"Mynet Son Dakika": "2026-12-11T04:43:59+00:00",
+"Sözcü Son Dakika": "2026-12-11T04:58:40+00:00",
+"Yeni Şafak Yerel": "2026-12-11T04:55:57+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T02:15:06+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
