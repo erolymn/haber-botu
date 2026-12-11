@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"a7f575a744d3def0",
-"8e2e34540fe1f3ce",
-"392dd88c524489b6",
 "cd8b3a0439ff072f",
 "e9ea234524022809",
 "869fac5b17c6111e",
@@ -2999,36 +2996,12 @@
 "9b05bd24ec6d26de",
 "3059aeece96c09b5",
 "f0facf0b96f4e9fc",
-"e93baf85ba6fce30"
+"e93baf85ba6fce30",
+"df30003fe55889b3",
+"a65ce1b047d4b4ad",
+"3e6cac5a95ec218c"
 ],
 "imzalar": [
-[
-"136",
-"bankasi",
-"dolar",
-"merkez",
-"milyar",
-"rezervleri"
-],
-[
-"arac",
-"asker",
-"askeri",
-"carpisti",
-"minibus",
-"nevsehir",
-"sehit",
-"yaralandi"
-],
-[
-"bankacilik",
-"hacmi",
-"kredi",
-"liraya",
-"sektorunde",
-"trilyon",
-"yaklasti"
-],
 [
 "2026",
 "barcelona",
@@ -8807,17 +8780,42 @@
 "nden",
 "temsilciler",
 "trump"
+],
+[
+"dan",
+"gemilere",
+"hurmuz",
+"iran",
+"israil",
+"ugrayan",
+"yasagi"
+],
+[
+"donen",
+"esi",
+"isten",
+"kanli",
+"kocaya",
+"pusu",
+"sevgilisi",
+"tutuklandi"
+],
+[
+"bursa",
+"geliyor",
+"ozdag",
+"umit"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-11T00:56:00+00:00",
+"Haber Global": "2026-12-11T02:11:00+00:00",
 "Sonsöz (Ankara)": "2026-12-11T01:01:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T22:16:36+00:00",
-"Sözcü Son Dakika": "2026-12-11T01:11:05+00:00",
+"Sözcü Son Dakika": "2026-12-11T02:11:52+00:00",
 "Yeni Şafak Yerel": "2026-12-10T22:06:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-10T15:51:45+00:00",
+"Olay (Bursa)": "2026-12-11T02:15:06+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-10T18:16:12+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
