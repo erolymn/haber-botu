@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"cc10d1b2b69e30cd",
-"370434d7b8074268",
-"b4188ecfb23dbccd",
 "2551bceabc9185e1",
 "281a88e1328d366c",
 "33ee584043ba0d08",
@@ -2999,40 +2996,12 @@
 "97116f518db5da39",
 "322fae42e2f6f0ea",
 "1f98eed4481ef83a",
-"9e0bc11cc8e905fb"
+"9e0bc11cc8e905fb",
+"b8fdd837c3b0bd57",
+"000ce9bbfcdcd918",
+"f2650e7b49247019"
 ],
 "imzalar": [
-[
-"banka",
-"buyuyor",
-"hesaplari",
-"kisisel",
-"panik",
-"sifreler",
-"tehlike",
-"veriler",
-"yapmayin"
-],
-[
-"dan",
-"degerler",
-"durdurdu",
-"faaliyetlerini",
-"karar",
-"menkul",
-"metro",
-"spk",
-"sureyle",
-"yil"
-],
-[
-"alarmi",
-"bitcoin",
-"dususu",
-"kuantum",
-"sert",
-"yilin"
-],
 [
 "alarmi",
 "anda",
@@ -8794,6 +8763,36 @@
 "ozvar",
 "teshis",
 "universiteler"
+],
+[
+"255",
+"den",
+"eurofighter",
+"hamlesi",
+"ingiltere",
+"lara",
+"liralik",
+"milyar",
+"yatirim"
+],
+[
+"bayrak",
+"den",
+"rus",
+"sporculara",
+"yasagi"
+],
+[
+"baskan",
+"baskani",
+"erdogan",
+"federal",
+"halk",
+"kabul",
+"meclisi",
+"nur",
+"parlamentosu",
+"somali"
 ]
 ],
 "son_tarih": {
@@ -8801,12 +8800,12 @@
 "Sonsöz (Ankara)": "2026-12-11T18:23:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T18:58:06+00:00",
-"Yeni Şafak Yerel": "2026-12-11T18:57:51+00:00",
+"Sözcü Son Dakika": "2026-12-11T19:52:20+00:00",
+"Yeni Şafak Yerel": "2026-12-11T19:51:26+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T13:55:16+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-11T18:21:45+00:00",
+"Yeni Asır (İzmir)": "2026-12-11T19:52:43+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
 }
