@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"7c5d0eef38b66326",
-"13e5c12875f2fa41",
-"fb4b557537fe8377",
 "f0bbf2ae44ada3b1",
 "5d887051a044e000",
 "7c3eac00f4df25ff",
@@ -2999,38 +2996,12 @@
 "f2650e7b49247019",
 "deba408cf8ea7cf8",
 "907981a056f0db47",
-"d2a3980f1af2f81d"
+"d2a3980f1af2f81d",
+"7bfb74be692663db",
+"4d8e743677a2a3ad",
+"b08df95079dec02a"
 ],
 "imzalar": [
-[
-"akimi",
-"canindan",
-"cekirdegi",
-"genc",
-"kayisi",
-"tiktok",
-"yiyen",
-"yuzunden"
-],
-[
-"ilk",
-"izleme",
-"kez",
-"komisyonu",
-"terorsuz",
-"toplanacak",
-"turkiye"
-],
-[
-"alarmi",
-"altin",
-"degisiyor",
-"dengeler",
-"kritik",
-"oncesi",
-"piyasalarda",
-"veri"
-],
 [
 "cami",
 "eriyor",
@@ -8792,18 +8763,50 @@
 "duyurdu",
 "emniyeti",
 "noktalara"
+],
+[
+"aksam",
+"bombaladi",
+"edilmis",
+"filistinli",
+"gazze",
+"gazzeli",
+"israil",
+"kentinde",
+"okulu",
+"olurken",
+"saldirida",
+"sayida",
+"sehit",
+"sigindigi",
+"sivillerin",
+"siyonist",
+"yaralandi",
+"yerinden"
+],
+[
+"bilim",
+"bozan",
+"dunyasinda",
+"ezber",
+"kesif"
+],
+[
+"bursaspor",
+"guvence",
+"numara"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T18:26:00+00:00",
-"Sonsöz (Ankara)": "2026-12-11T18:23:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T22:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
 "Sözcü Son Dakika": "2026-12-11T20:52:10+00:00",
 "Yeni Şafak Yerel": "2026-12-11T20:58:23+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-11T21:00:33+00:00",
-"@islamasalya": "2026-12-09T19:14:54+00:00",
+"Olay (Bursa)": "2026-12-11T22:00:15+00:00",
+"@islamasalya": "2026-12-11T21:49:05+00:00",
 "Yeni Asır (İzmir)": "2026-12-11T19:52:43+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
