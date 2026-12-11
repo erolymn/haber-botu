@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"32c0eb7f9ba3da48",
-"622d6f52c0b3f266",
-"db3441065dc2573e",
 "aef9808ab0609f0d",
 "80f329fd120d3e93",
 "dd19be628dfcdff1",
@@ -2999,42 +2996,12 @@
 "722803106cf74fbb",
 "e92a3085f2d7ad02",
 "e235ed087913aef9",
-"71b007e27acd419c"
+"71b007e27acd419c",
+"9ea70cd36f9e5196",
+"b6911f523e72a9d9",
+"c52335036f9fddeb"
 ],
 "imzalar": [
-[
-"arasinda",
-"avrupa",
-"havalimani",
-"iki",
-"istanbul",
-"nin",
-"yogunlari"
-],
-[
-"ankara",
-"basliyor",
-"boyunca",
-"film",
-"gun",
-"gunleri",
-"keyfi",
-"sinema",
-"ucretsiz"
-],
-[
-"cocuklarin",
-"goruntuleri",
-"gundem",
-"kangal",
-"kar",
-"kopegi",
-"medyada",
-"nesesine",
-"ortak",
-"sosyal",
-"tomur"
-],
 [
 "caykur",
 "galatasaray",
@@ -8796,19 +8763,45 @@
 "turkiye",
 "yakalanmasina",
 "yaptigi"
+],
+[
+"belediye",
+"butcesi",
+"cekti",
+"dikkat",
+"doga",
+"izmir",
+"kazanc",
+"kazandi",
+"lik",
+"milyon",
+"rahatladi"
+],
+[
+"aci",
+"bartin",
+"daki",
+"faciasindan",
+"maden"
+],
+[
+"bursaspor",
+"den",
+"kotu",
+"tff"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T03:09:00+00:00",
-"Sonsöz (Ankara)": "2026-12-11T03:54:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T06:59:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T04:43:59+00:00",
 "Sözcü Son Dakika": "2026-12-11T05:59:07+00:00",
 "Yeni Şafak Yerel": "2026-12-11T05:50:08+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-11T02:15:06+00:00",
+"Olay (Bursa)": "2026-12-11T06:59:13+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-11T05:25:53+00:00",
+"Yeni Asır (İzmir)": "2026-12-11T06:58:00+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T05:01:57+00:00"
 }
