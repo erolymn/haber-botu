@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"04abfa2d66ab1936",
-"130572bbc33c18b7",
-"7e821fa9523fc148",
 "1e7e970b2bb49064",
 "cedb5f9fc14f670f",
 "fee4543cfb0f7523",
@@ -2999,48 +2996,12 @@
 "c52335036f9fddeb",
 "1993886392470af4",
 "3be8781cb51adb34",
-"351dbce182cfff81"
+"351dbce182cfff81",
+"3619b20ae2b3b667",
+"a53fb6f37474224d",
+"548c012bd7be4d5a"
 ],
 "imzalar": [
-[
-"borclari",
-"edildi",
-"gss",
-"kabul",
-"prim",
-"siliniyor",
-"tbmm",
-"teklif"
-],
-[
-"akl",
-"anina",
-"catismalara",
-"gazze",
-"goruntuleri",
-"halil",
-"iliskin",
-"kassam",
-"kuzey",
-"muhammed",
-"nde",
-"sehadet",
-"sehit",
-"seridi",
-"tugaylari",
-"verdigi",
-"yayinladi"
-],
-[
-"bot",
-"kalan",
-"kurtarildi",
-"mahsur",
-"makinesiyle",
-"samandag",
-"sel",
-"vatandaslar"
-],
 [
 "acikladi",
 "basbakani",
@@ -8791,6 +8752,33 @@
 "sorusturmasinda",
 "supheli",
 "trafigi"
+],
+[
+"acikladi",
+"colak",
+"nedenini",
+"olay",
+"osimhen",
+"oynatilmama",
+"tan",
+"tanju"
+],
+[
+"baskani",
+"daire",
+"daireye",
+"gorevi",
+"ibb",
+"maasi",
+"raporunda",
+"sayistay",
+"tespiti",
+"yonetici"
+],
+[
+"kurtulmus",
+"numan",
+"suriye"
 ]
 ],
 "son_tarih": {
@@ -8798,10 +8786,10 @@
 "Sonsöz (Ankara)": "2026-12-11T06:59:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T04:43:59+00:00",
-"Sözcü Son Dakika": "2026-12-11T07:58:04+00:00",
-"Yeni Şafak Yerel": "2026-12-11T07:59:25+00:00",
+"Sözcü Son Dakika": "2026-12-11T08:55:09+00:00",
+"Yeni Şafak Yerel": "2026-12-11T08:57:01+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-11T07:58:35+00:00",
+"Olay (Bursa)": "2026-12-11T08:57:54+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-11T06:58:00+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
