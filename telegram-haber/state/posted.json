@@ -1,9 +1,5 @@
 {
 "gonderilen": [
-"605f46e4d45f1acf",
-"0be19eb004027f14",
-"82889fed710a6e7e",
-"fce3ff1f789f350f",
 "32c0eb7f9ba3da48",
 "622d6f52c0b3f266",
 "db3441065dc2573e",
@@ -2999,43 +2995,13 @@
 "c68487338c38d5ec",
 "fd3629f6ceae3d22",
 "f5253f4f1fac5adf",
-"62055b268d1416a8"
+"62055b268d1416a8",
+"722803106cf74fbb",
+"e92a3085f2d7ad02",
+"e235ed087913aef9",
+"71b007e27acd419c"
 ],
 "imzalar": [
-[
-"bakanlik",
-"belcika",
-"devrede",
-"diplomasi",
-"ekrem",
-"imamoglu",
-"kritik",
-"nun",
-"soru"
-],
-[
-"arasina",
-"bina",
-"cikan",
-"fatih",
-"iki",
-"kontrolden",
-"panelvan",
-"uctu"
-],
-[
-"adini",
-"cikti",
-"fenerbahce",
-"gibi",
-"gizli",
-"gorusme",
-"hollanda",
-"ortaya",
-"sakliyordu",
-"sir",
-"yapilan"
-],
 [
 "arasinda",
 "avrupa",
@@ -8797,6 +8763,39 @@
 "orduda",
 "savas",
 "verecekler"
+],
+[
+"acikladi",
+"afad",
+"bolu",
+"buyuklugu",
+"deprem",
+"korkutan"
+],
+[
+"arac",
+"basladi",
+"donem",
+"kdv",
+"odemelerinde",
+"sarti",
+"sefer",
+"sigortalarinda",
+"tazminat",
+"tek",
+"yeni"
+],
+[
+"firari",
+"gunlerce",
+"hata",
+"katili",
+"kiskivrak",
+"konusmustu",
+"neden",
+"turkiye",
+"yakalanmasina",
+"yaptigi"
 ]
 ],
 "son_tarih": {
@@ -8804,13 +8803,13 @@
 "Sonsöz (Ankara)": "2026-12-11T03:54:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T04:43:59+00:00",
-"Sözcü Son Dakika": "2026-12-11T04:58:40+00:00",
-"Yeni Şafak Yerel": "2026-12-11T04:55:57+00:00",
+"Sözcü Son Dakika": "2026-12-11T05:59:07+00:00",
+"Yeni Şafak Yerel": "2026-12-11T05:50:08+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T02:15:06+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-11T03:50:18+00:00",
+"Yeni Asır (İzmir)": "2026-12-11T05:25:53+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
-"Kandilli Rasathanesi": "2026-12-10T18:57:27+00:00"
+"Kandilli Rasathanesi": "2026-12-11T05:01:57+00:00"
 }
 }
