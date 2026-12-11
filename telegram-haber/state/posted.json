@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"f0bbf2ae44ada3b1",
-"5d887051a044e000",
-"7c3eac00f4df25ff",
 "b2edda7092501e3a",
 "291f074228fd155f",
 "5908c74ca9d880ab",
@@ -2999,41 +2996,12 @@
 "d2a3980f1af2f81d",
 "7bfb74be692663db",
 "4d8e743677a2a3ad",
-"b08df95079dec02a"
+"b08df95079dec02a",
+"e1c9f1a8819d64c6",
+"a8372a93fbfe53a2",
+"0c8f067f7d26126f"
 ],
 "imzalar": [
-[
-"cami",
-"eriyor",
-"hasret",
-"karakoy",
-"sona",
-"tarihi",
-"yapiliyor",
-"yeniden",
-"yillik"
-],
-[
-"ayaga",
-"fransa",
-"gorusme",
-"hazirlaniyor",
-"iddiasi",
-"ingiltere",
-"kaldiran",
-"nukleer",
-"rusya",
-"savasa"
-],
-[
-"burnham",
-"diyalog",
-"macron",
-"mumkun",
-"olmayacak",
-"rusya",
-"yurutmek"
-],
 [
 "aglardi",
 "bilseydi",
@@ -8795,15 +8763,44 @@
 "bursaspor",
 "guvence",
 "numara"
+],
+[
+"bekir",
+"bozdag",
+"cezaevine",
+"emekli",
+"goturdu",
+"ogretmen",
+"paylasim",
+"tutuklandi",
+"yonelik"
+],
+[
+"anlasma",
+"basladi",
+"dijital",
+"gizli",
+"muzik",
+"platformlarinda",
+"sorusturma"
+],
+[
+"abd",
+"camiye",
+"hayatini",
+"kaybetti",
+"kisi",
+"saldiri",
+"silahli"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T18:26:00+00:00",
-"Sonsöz (Ankara)": "2026-12-11T22:00:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T22:06:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T20:52:10+00:00",
-"Yeni Şafak Yerel": "2026-12-11T20:58:23+00:00",
+"Sözcü Son Dakika": "2026-12-11T22:37:58+00:00",
+"Yeni Şafak Yerel": "2026-12-11T21:45:26+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T22:00:15+00:00",
 "@islamasalya": "2026-12-11T21:49:05+00:00",
