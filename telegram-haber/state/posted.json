@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"da7b583b174a0e8a",
-"67143c2087e8e858",
-"39e8a5514da0e71f",
 "5eab51ab81cf2bc3",
 "bbf6cf8fe3bbd929",
 "cca583fd00b9361d",
@@ -2999,33 +2996,12 @@
 "4386e2b5fb6e59b7",
 "42720a801eb4c0eb",
 "d5f8c04bfc7eba3d",
-"ace9092c865e6acd"
+"ace9092c865e6acd",
+"6514de3e0a3bf7fe",
+"d5db01466a4aed26",
+"df60210cf4cc9a2d"
 ],
 "imzalar": [
-[
-"117",
-"alacak",
-"personel",
-"sekiz",
-"universite"
-],
-[
-"bursaspor",
-"deki",
-"karar",
-"lig",
-"rakibinden"
-],
-[
-"belli",
-"dunya",
-"efeleri",
-"filenin",
-"kupasi",
-"ndaki",
-"nin",
-"rakipleri"
-],
 [
 "cikti",
 "degildi",
@@ -8775,17 +8751,47 @@
 "erzurum",
 "galibiyet",
 "kasimpasa"
+],
+[
+"bursa",
+"daki",
+"devi",
+"dunya",
+"hak",
+"sendikal",
+"sirkete",
+"tepkisi"
+],
+[
+"aracindan",
+"bile",
+"carptigi",
+"diplomatin",
+"gobeginde",
+"inmedi",
+"istanbul",
+"kurye",
+"rus"
+],
+[
+"gelmisti",
+"gitme",
+"gonderme",
+"netanyahu",
+"tan",
+"trump",
+"vakti"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T10:56:00+00:00",
-"Sonsöz (Ankara)": "2026-12-11T10:35:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T13:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T11:50:13+00:00",
+"Sözcü Son Dakika": "2026-12-11T12:56:37+00:00",
 "Yeni Şafak Yerel": "2026-12-11T11:55:53+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-11T09:59:31+00:00",
+"Olay (Bursa)": "2026-12-11T12:55:42+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-11T08:46:48+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
