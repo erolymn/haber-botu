@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"2551bceabc9185e1",
-"281a88e1328d366c",
-"33ee584043ba0d08",
 "7c5d0eef38b66326",
 "13e5c12875f2fa41",
 "fb4b557537fe8377",
@@ -2999,41 +2996,12 @@
 "9e0bc11cc8e905fb",
 "b8fdd837c3b0bd57",
 "000ce9bbfcdcd918",
-"f2650e7b49247019"
+"f2650e7b49247019",
+"deba408cf8ea7cf8",
+"907981a056f0db47",
+"d2a3980f1af2f81d"
 ],
 "imzalar": [
-[
-"alarmi",
-"anda",
-"aralik",
-"ayni",
-"den",
-"firtina",
-"geliyor",
-"kar",
-"meteoroloji",
-"saganak"
-],
-[
-"acikladi",
-"akom",
-"beklenen",
-"buz",
-"hava",
-"kar",
-"kesecek",
-"tarihi"
-],
-[
-"dalga",
-"gozalti",
-"hakkinda",
-"karari",
-"kisi",
-"sarigul",
-"sorusturmasinda",
-"yeni"
-],
 [
 "akimi",
 "canindan",
@@ -8793,6 +8761,37 @@
 "nur",
 "parlamentosu",
 "somali"
+],
+[
+"amedspor",
+"ballet",
+"besnik",
+"den",
+"direktoru",
+"gercekten",
+"hasi",
+"kizginim",
+"sonrasi",
+"teknik",
+"tepki"
+],
+[
+"abd",
+"etkisiz",
+"getirildi",
+"hale",
+"islami",
+"merkeze",
+"saldirganin",
+"saldiri",
+"vurularak"
+],
+[
+"bursa",
+"dikkat",
+"duyurdu",
+"emniyeti",
+"noktalara"
 ]
 ],
 "son_tarih": {
@@ -8800,10 +8799,10 @@
 "Sonsöz (Ankara)": "2026-12-11T18:23:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T19:52:20+00:00",
-"Yeni Şafak Yerel": "2026-12-11T19:51:26+00:00",
+"Sözcü Son Dakika": "2026-12-11T20:52:10+00:00",
+"Yeni Şafak Yerel": "2026-12-11T20:58:23+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-11T13:55:16+00:00",
+"Olay (Bursa)": "2026-12-11T21:00:33+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-11T19:52:43+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
