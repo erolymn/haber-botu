@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"4815a91c5c063979",
-"0ec3d4ab38d77e54",
-"b375c98b111c5aba",
 "da7b583b174a0e8a",
 "67143c2087e8e858",
 "39e8a5514da0e71f",
@@ -2999,47 +2996,12 @@
 "bdaf929f4324584d",
 "d2867e7d6b366543",
 "0f9f71869bf26ff6",
-"4386e2b5fb6e59b7"
+"4386e2b5fb6e59b7",
+"42720a801eb4c0eb",
+"d5f8c04bfc7eba3d",
+"ace9092c865e6acd"
 ],
 "imzalar": [
-[
-"101",
-"adayina",
-"atama",
-"gazete",
-"hakim",
-"hsk",
-"iliskin",
-"karari",
-"nin",
-"resmi",
-"savci"
-],
-[
-"borsasi",
-"gunu",
-"kapatti",
-"karisik",
-"new",
-"seyirle",
-"york"
-],
-[
-"alkol",
-"buyuyor",
-"cikti",
-"hakaret",
-"iddiasi",
-"mesajlari",
-"okulda",
-"once",
-"ortaya",
-"para",
-"simdi",
-"skandal",
-"whatsapp",
-"yeni"
-],
 [
 "117",
 "alacak",
@@ -8788,15 +8750,40 @@
 "pes",
 "savunmasi",
 "sikisan"
+],
+[
+"ayrilanlara",
+"cagrisi",
+"chp",
+"den",
+"donus",
+"geri",
+"kilicdaroglu",
+"ndan"
+],
+[
+"belli",
+"donecegi",
+"osimhen",
+"sahalara",
+"tarih",
+"victor"
+],
+[
+"ariyor",
+"deplasmaninda",
+"erzurum",
+"galibiyet",
+"kasimpasa"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T10:56:00+00:00",
-"Sonsöz (Ankara)": "2026-12-11T06:59:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T10:35:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T10:59:17+00:00",
-"Yeni Şafak Yerel": "2026-12-11T10:59:31+00:00",
+"Sözcü Son Dakika": "2026-12-11T11:50:13+00:00",
+"Yeni Şafak Yerel": "2026-12-11T11:55:53+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T09:59:31+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
