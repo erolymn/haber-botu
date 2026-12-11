@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"fd1a7b9cf1ba6508",
-"8c7ec88eda2df9ba",
-"dd780128405b66f9",
 "a7f575a744d3def0",
 "8e2e34540fe1f3ce",
 "392dd88c524489b6",
@@ -2999,40 +2996,12 @@
 "7ed5ce2c2d379e01",
 "72b61f598d5cd0ab",
 "24df631c1ec73725",
-"9b05bd24ec6d26de"
+"9b05bd24ec6d26de",
+"3059aeece96c09b5",
+"f0facf0b96f4e9fc",
+"e93baf85ba6fce30"
 ],
 "imzalar": [
-[
-"386",
-"ayda",
-"bin",
-"duyan",
-"giriyor",
-"isi",
-"kazandiriyor",
-"siraya",
-"yapmak"
-],
-[
-"amasya",
-"buyuklugunde",
-"corum",
-"deprem",
-"hissedildi",
-"ilcesinde",
-"iskilip"
-],
-[
-"corum",
-"daki",
-"den",
-"deprem",
-"ilk",
-"okan",
-"prof",
-"tuysuz",
-"yorum"
-],
 [
 "136",
 "bankasi",
@@ -8809,14 +8778,43 @@
 "oynadik",
 "takima",
 "teknik"
+],
+[
+"degisikligi",
+"degistirmez",
+"hamas",
+"hukumet",
+"isgalin",
+"israil",
+"niteligini"
+],
+[
+"bayrami",
+"beypazari",
+"dervisoglu",
+"etkinliklerine",
+"fisek",
+"katildi",
+"musavat",
+"nda"
+],
+[
+"abd",
+"iran",
+"karari",
+"kizdiracak",
+"meclisi",
+"nden",
+"temsilciler",
+"trump"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-11T00:15:00+00:00",
-"Sonsöz (Ankara)": "2026-12-11T00:00:00+00:00",
+"Haber Global": "2026-12-11T00:56:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T01:01:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T22:16:36+00:00",
-"Sözcü Son Dakika": "2026-12-10T23:38:58+00:00",
+"Sözcü Son Dakika": "2026-12-11T01:11:05+00:00",
 "Yeni Şafak Yerel": "2026-12-10T22:06:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-10T15:51:45+00:00",
