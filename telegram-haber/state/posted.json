@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"5eab51ab81cf2bc3",
-"bbf6cf8fe3bbd929",
-"cca583fd00b9361d",
 "8ae8ac30425dcffb",
 "e66e1a16d841078b",
 "c6164380aadbac7e",
@@ -2999,43 +2996,12 @@
 "ace9092c865e6acd",
 "6514de3e0a3bf7fe",
 "d5db01466a4aed26",
-"df60210cf4cc9a2d"
+"df60210cf4cc9a2d",
+"6664235f3493f9c8",
+"18f6690d888d6d9b",
+"79fb5d9a282a8cdc"
 ],
 "imzalar": [
-[
-"cikti",
-"degildi",
-"etmem",
-"gozde",
-"halk",
-"ifadeleri",
-"mudahale",
-"mumkun",
-"ortaya",
-"seda",
-"seker",
-"selek",
-"spikerleri"
-],
-[
-"aciklama",
-"den",
-"mesaji",
-"msb",
-"suriye",
-"taziye",
-"turkiye"
-],
-[
-"406",
-"alacak",
-"baraji",
-"bazi",
-"dkmp",
-"kadrolarda",
-"kpss",
-"personel"
-],
 [
 "den",
 "finansal",
@@ -8781,6 +8747,36 @@
 "tan",
 "trump",
 "vakti"
+],
+[
+"baskan",
+"bozamayacak",
+"erdogan",
+"kardesligi",
+"kimse"
+],
+[
+"arasi",
+"atamalar",
+"bagli",
+"belli",
+"ici",
+"iller",
+"mazerete",
+"meb",
+"ogretmenlerin",
+"takvimi",
+"tayin",
+"yapilacak",
+"zaman"
+],
+[
+"altinda",
+"gun",
+"iste",
+"rakamlar",
+"sonu",
+"yeni"
 ]
 ],
 "son_tarih": {
@@ -8789,11 +8785,11 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
 "Sözcü Son Dakika": "2026-12-11T12:56:37+00:00",
-"Yeni Şafak Yerel": "2026-12-11T11:55:53+00:00",
+"Yeni Şafak Yerel": "2026-12-11T13:55:12+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-11T12:55:42+00:00",
+"Olay (Bursa)": "2026-12-11T13:55:16+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-11T08:46:48+00:00",
+"Yeni Asır (İzmir)": "2026-12-11T13:01:58+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T05:01:57+00:00"
 }
