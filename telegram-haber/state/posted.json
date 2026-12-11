@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"b14b61dfecab6056",
-"3c4ba00cb3854a06",
 "fd1a7b9cf1ba6508",
 "8c7ec88eda2df9ba",
 "dd780128405b66f9",
@@ -2999,25 +2997,11 @@
 "d42fd0c74d2cf784",
 "bec58926cecbfcf3",
 "7ed5ce2c2d379e01",
-"72b61f598d5cd0ab"
+"72b61f598d5cd0ab",
+"24df631c1ec73725",
+"9b05bd24ec6d26de"
 ],
 "imzalar": [
-[
-"bursa",
-"eglendi",
-"hem",
-"minikler",
-"ogrendi"
-],
-[
-"asirlik",
-"gelenegini",
-"guguklu",
-"saat",
-"usta",
-"yarim",
-"yasatiyor"
-],
 [
 "386",
 "ayda",
@@ -8806,11 +8790,30 @@
 "saldirilari",
 "tasariyi",
 "temsilciler"
+],
+[
+"alindi",
+"atama",
+"gazete",
+"gorevden",
+"kararlari",
+"muduru",
+"resmi"
+],
+[
+"direktoru",
+"iyi",
+"karsi",
+"leverkusen",
+"novell",
+"oynadik",
+"takima",
+"teknik"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-10T23:53:00+00:00",
-"Sonsöz (Ankara)": "2026-12-10T23:12:00+00:00",
+"Haber Global": "2026-12-11T00:15:00+00:00",
+"Sonsöz (Ankara)": "2026-12-11T00:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-10T22:16:36+00:00",
 "Sözcü Son Dakika": "2026-12-10T23:38:58+00:00",
