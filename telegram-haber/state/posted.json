@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"d2d59a4a77e754a1",
-"489e306fb5b9b559",
-"faa21d41e0623c3c",
 "892f030914a4a1d3",
 "260f1b87ffa4a93a",
 "f6e005f996fc17a4",
@@ -2999,41 +2996,12 @@
 "548c012bd7be4d5a",
 "dd3a2fbcff757ae9",
 "1202b4d8f9b2ab2b",
-"91d80a3047a01273"
+"91d80a3047a01273",
+"a39f6e90a8230773",
+"c60036f682d89ddc",
+"bdaf929f4324584d"
 ],
 "imzalar": [
-[
-"avcilik",
-"disi",
-"ekiplere",
-"giden",
-"ihbarina",
-"iki",
-"personel",
-"saldiri",
-"yaralandi",
-"yasa"
-],
-[
-"alevler",
-"balkonu",
-"buydu",
-"dediler",
-"dokuldu",
-"mahalle",
-"olacagi",
-"sardi",
-"sokaga",
-"sonunda"
-],
-[
-"cami",
-"ispanya",
-"kentinde",
-"kundaklandi",
-"nin",
-"zaragoza"
-],
 [
 "devrik",
 "esad",
@@ -8780,6 +8748,43 @@
 "turk",
 "yeniden",
 "yil"
+],
+[
+"altini",
+"dan",
+"delip",
+"dev",
+"gecmek",
+"gecti",
+"karsiya",
+"kat",
+"makine",
+"marmaray",
+"surecek",
+"uzun"
+],
+[
+"ayaga",
+"firari",
+"gunlerce",
+"hata",
+"kacti",
+"kaldirdi",
+"katili",
+"rize",
+"yakalatmis"
+],
+[
+"bilge",
+"chatgpt",
+"claude",
+"dan",
+"farki",
+"kullanima",
+"sunuldu",
+"turk",
+"yapay",
+"zekasi"
 ]
 ],
 "son_tarih": {
@@ -8787,10 +8792,10 @@
 "Sonsöz (Ankara)": "2026-12-11T06:59:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T08:55:09+00:00",
-"Yeni Şafak Yerel": "2026-12-11T08:57:01+00:00",
+"Sözcü Son Dakika": "2026-12-11T09:58:47+00:00",
+"Yeni Şafak Yerel": "2026-12-11T09:59:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-11T08:57:54+00:00",
+"Olay (Bursa)": "2026-12-11T09:59:31+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
 "Yeni Asır (İzmir)": "2026-12-11T08:46:48+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
