@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8a0d813ed78eb482",
-"c72888f676b9f07f",
-"77bf9f057807acb3",
 "87ff641e76cc6567",
 "067148a0f13adb54",
 "b124ebccf4e659d6",
@@ -2999,30 +2996,12 @@
 "ed696a41420206f1",
 "f3270080241a1458",
 "3fe11cbfad1d7afa",
-"d49270a13362c2f3"
+"d49270a13362c2f3",
+"c5e85e69a8586ffb",
+"08036cf3ccb856c6",
+"97116f518db5da39"
 ],
 "imzalar": [
-[
-"aciklarinda",
-"antalya",
-"buyuklugunde",
-"deprem"
-],
-[
-"ayin",
-"kavuklu",
-"musameresi",
-"pisekar",
-"semeresi"
-],
-[
-"bursa",
-"calisma",
-"dan",
-"olacak",
-"ornek",
-"turkiye"
-],
 [
 "aracinin",
 "aradi",
@@ -8777,15 +8756,49 @@
 "seri",
 "ulasiyor",
 "uretim"
+],
+[
+"aciklama",
+"baskonsoloslugu",
+"carptigi",
+"diplomatin",
+"geldi",
+"hayatini",
+"ilk",
+"kaybetti",
+"motosikletli",
+"ndan",
+"rus",
+"rusya"
+],
+[
+"den",
+"getirdiniz",
+"ibb",
+"kadarini",
+"ogrenci",
+"partili",
+"sozunuzun",
+"tepkisi",
+"vaadi",
+"yerine",
+"yuce"
+],
+[
+"amedspor",
+"corum",
+"dan",
+"farkli",
+"galibiyet"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-11T17:56:00+00:00",
+"Haber Global": "2026-12-11T18:26:00+00:00",
 "Sonsöz (Ankara)": "2026-12-11T13:00:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T17:55:03+00:00",
-"Yeni Şafak Yerel": "2026-12-11T17:58:05+00:00",
+"Sözcü Son Dakika": "2026-12-11T18:58:06+00:00",
+"Yeni Şafak Yerel": "2026-12-11T18:57:51+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T13:55:16+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
