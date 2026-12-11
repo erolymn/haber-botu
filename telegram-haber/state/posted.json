@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"1e7e970b2bb49064",
-"cedb5f9fc14f670f",
-"fee4543cfb0f7523",
 "d2d59a4a77e754a1",
 "489e306fb5b9b559",
 "faa21d41e0623c3c",
@@ -2999,37 +2996,12 @@
 "351dbce182cfff81",
 "3619b20ae2b3b667",
 "a53fb6f37474224d",
-"548c012bd7be4d5a"
+"548c012bd7be4d5a",
+"dd3a2fbcff757ae9",
+"1202b4d8f9b2ab2b",
+"91d80a3047a01273"
 ],
 "imzalar": [
-[
-"acikladi",
-"basbakani",
-"degisecek",
-"duzen",
-"ermenistan",
-"iran",
-"sinirinda",
-"turkiye",
-"yillik"
-],
-[
-"borclari",
-"gecti",
-"gss",
-"meclis",
-"siliniyor",
-"ten"
-],
-[
-"liderini",
-"mit",
-"organize",
-"orgutu",
-"suc",
-"suriye",
-"yakaladi"
-],
 [
 "avcilik",
 "disi",
@@ -8779,19 +8751,48 @@
 "kurtulmus",
 "numan",
 "suriye"
+],
+[
+"aydir",
+"cari",
+"denge",
+"fazla",
+"veriyor"
+],
+[
+"2027",
+"asgari",
+"belli",
+"iste",
+"kadar",
+"olacak",
+"senaryosu",
+"tahminler",
+"ucret",
+"zam"
+],
+[
+"ahmet",
+"baskanligi",
+"belediye",
+"koltuguna",
+"oturdu",
+"turk",
+"yeniden",
+"yil"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-11T03:09:00+00:00",
+"Haber Global": "2026-12-11T08:44:00+00:00",
 "Sonsöz (Ankara)": "2026-12-11T06:59:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-11T04:43:59+00:00",
+"Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
 "Sözcü Son Dakika": "2026-12-11T08:55:09+00:00",
 "Yeni Şafak Yerel": "2026-12-11T08:57:01+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T08:57:54+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
-"Yeni Asır (İzmir)": "2026-12-11T06:58:00+00:00",
+"Yeni Asır (İzmir)": "2026-12-11T08:46:48+00:00",
 "İstanbul Gazetesi": "2026-12-10T22:34:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T05:01:57+00:00"
 }
