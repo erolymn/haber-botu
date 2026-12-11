@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"892f030914a4a1d3",
-"260f1b87ffa4a93a",
-"f6e005f996fc17a4",
 "4815a91c5c063979",
 "0ec3d4ab38d77e54",
 "b375c98b111c5aba",
@@ -2999,39 +2996,12 @@
 "91d80a3047a01273",
 "a39f6e90a8230773",
 "c60036f682d89ddc",
-"bdaf929f4324584d"
+"bdaf929f4324584d",
+"d2867e7d6b366543",
+"0f9f71869bf26ff6",
+"4386e2b5fb6e59b7"
 ],
 "imzalar": [
-[
-"devrik",
-"esad",
-"fransa",
-"kolu",
-"lider",
-"sag",
-"yakalandi"
-],
-[
-"deniz",
-"gordu",
-"hortum",
-"karaya",
-"olusan",
-"ulasti",
-"yerleri",
-"zarar"
-],
-[
-"acikladi",
-"alti",
-"altin",
-"bakan",
-"bayraktar",
-"nin",
-"rezervini",
-"turkiye",
-"yer"
-],
 [
 "101",
 "adayina",
@@ -8785,15 +8755,48 @@
 "turk",
 "yapay",
 "zekasi"
+],
+[
+"amacli",
+"edilen",
+"heyelan",
+"nedeniyle",
+"sayisi",
+"sinop",
+"tahliye",
+"tedbir",
+"yukseldi"
+],
+[
+"cikti",
+"edecek",
+"kuba",
+"liderleri",
+"ortaya",
+"plani",
+"surgun",
+"trump",
+"turkiye"
+],
+[
+"atip",
+"atm",
+"cebine",
+"dedirtti",
+"gitti",
+"parayi",
+"pes",
+"savunmasi",
+"sikisan"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-11T08:44:00+00:00",
+"Haber Global": "2026-12-11T10:56:00+00:00",
 "Sonsöz (Ankara)": "2026-12-11T06:59:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T09:58:47+00:00",
-"Yeni Şafak Yerel": "2026-12-11T09:59:00+00:00",
+"Sözcü Son Dakika": "2026-12-11T10:59:17+00:00",
+"Yeni Şafak Yerel": "2026-12-11T10:59:31+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-11T09:59:31+00:00",
 "@islamasalya": "2026-12-09T19:14:54+00:00",
