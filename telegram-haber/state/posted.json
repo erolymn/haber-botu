@@ -1,7 +1,5 @@
 {
 "gonderilen": [
-"16701c9bbdbae492",
-"2da5291158f9d67b",
 "deddadba65fe18fa",
 "5e4d708ac5b0f1ba",
 "22c660220e304c2e",
@@ -2999,31 +2997,11 @@
 "3b72fd9576505b24",
 "035d06d4e84d9537",
 "eb54dd93ee0256a6",
-"018c0d40fa2d2c63"
+"018c0d40fa2d2c63",
+"54789450b6dc90aa",
+"19c29210dfb4aba2"
 ],
 "imzalar": [
-[
-"adalari",
-"anlasti",
-"forumu",
-"guclendirmede",
-"isbirligini",
-"japonya",
-"pasifik",
-"ulkeleri"
-],
-[
-"altinda",
-"can",
-"caresizligin",
-"degil",
-"gazze",
-"insanlar",
-"oluyor",
-"selin",
-"veriyor",
-"yagmurun"
-],
 [
 "aciklandi",
 "fiat",
@@ -8779,17 +8757,36 @@
 "genc",
 "onlarca",
 "ulkeden"
+],
+[
+"bekliyor",
+"bursa",
+"gunler",
+"kapida",
+"sikintili",
+"vatandasi",
+"zor"
+],
+[
+"ayda",
+"dolarlik",
+"gelir",
+"kirdi",
+"milyar",
+"rekor",
+"turizmde",
+"turkiye"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-11T18:26:00+00:00",
-"Sonsöz (Ankara)": "2026-12-12T01:05:00+00:00",
+"Sonsöz (Ankara)": "2026-12-12T02:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
 "Sözcü Son Dakika": "2026-12-11T23:55:16+00:00",
 "Yeni Şafak Yerel": "2026-12-12T01:00:00+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-12T01:55:44+00:00",
+"Olay (Bursa)": "2026-12-12T02:10:41+00:00",
 "@islamasalya": "2026-12-11T21:49:05+00:00",
 "Yeni Asır (İzmir)": "2026-12-11T23:10:27+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
