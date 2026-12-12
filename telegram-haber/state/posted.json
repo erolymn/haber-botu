@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"5a70dd5aafe43b7d",
-"6ee9d49cf86739d0",
-"0b210e8a70cb5396",
 "5f9d49fddfc9771f",
 "a9654b4f24055970",
 "c054ccd42b4e82a9",
@@ -2999,42 +2996,12 @@
 "e2f06927bcfdf2c6",
 "14687ad2c90298d4",
 "c9041c78481e021c",
-"1b172d3277a229e5"
+"1b172d3277a229e5",
+"114d2f5b1c860286",
+"1bcabcb56baedebd",
+"28249e89564ca1f0"
 ],
 "imzalar": [
-[
-"degilim",
-"elebasindan",
-"iyi",
-"izmir",
-"olarak",
-"orgutu",
-"psikolojik",
-"sasirtan",
-"savunma",
-"suc"
-],
-[
-"aldi",
-"birakma",
-"cikacak",
-"eski",
-"futbolu",
-"galatasaray",
-"karari",
-"macina",
-"yildizi"
-],
-[
-"acikladi",
-"asgari",
-"basmufettisi",
-"kulis",
-"rakami",
-"sgk",
-"ucret",
-"zammi"
-],
 [
 "kapandi",
 "koy",
@@ -8793,19 +8760,47 @@
 "tatile",
 "tek",
 "yargitaydan"
+],
+[
+"akaryakit",
+"aralik",
+"belli",
+"benzin",
+"fiyatlari",
+"kac",
+"lpg",
+"motorin"
+],
+[
+"fabrikasinda",
+"patlama",
+"sanayii",
+"savunma",
+"sirbistan"
+],
+[
+"arac",
+"basladi",
+"donem",
+"elektrikli",
+"istasyonlarinda",
+"mujde",
+"sahiplerine",
+"sarj",
+"yeni"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-12T04:30:00+00:00",
-"Sonsöz (Ankara)": "2026-12-12T07:00:00+00:00",
+"Sonsöz (Ankara)": "2026-12-12T08:59:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
 "Sözcü Son Dakika": "2026-12-12T07:58:02+00:00",
-"Yeni Şafak Yerel": "2026-12-12T07:56:00+00:00",
+"Yeni Şafak Yerel": "2026-12-12T09:00:41+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-12T08:02:33+00:00",
 "@islamasalya": "2026-12-11T21:49:05+00:00",
-"Yeni Asır (İzmir)": "2026-12-12T05:46:42+00:00",
+"Yeni Asır (İzmir)": "2026-12-12T08:58:23+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
 }
