@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"90f12e242742ae52",
-"dbede811f7d59561",
-"39fac37cf9bcbc15",
 "a54a2fbf358c2746",
 "6fcc66c0cf7027c2",
 "82a10f10ccbb7d77",
@@ -2999,43 +2996,12 @@
 "499ee3fbbf1edd7c",
 "e64ae5ff935dbe42",
 "6d3068a1b742e7ea",
-"39a6b49d1139ddce"
+"39a6b49d1139ddce",
+"c1bec10a0368e147",
+"80e7cf7a6ad9c9f9",
+"c2d13dbf6bfbec67"
 ],
 "imzalar": [
-[
-"200",
-"acildi",
-"asti",
-"bin",
-"esenlik",
-"getat",
-"merkezi",
-"turkiye",
-"ulasti",
-"uniteleri",
-"uygulama"
-],
-[
-"bocek",
-"hakkinda",
-"muhittin",
-"siyasi",
-"talebi",
-"yasak"
-],
-[
-"almak",
-"buyuk",
-"cikan",
-"galatasaray",
-"gurur",
-"listesinde",
-"lucas",
-"maca",
-"torreira",
-"yabancilar",
-"yer"
-],
 [
 "dusen",
 "hayatini",
@@ -8799,6 +8765,45 @@
 "hazir",
 "kocaelispor",
 "macina"
+],
+[
+"ceza",
+"cikti",
+"fabrikasi",
+"kesildigi",
+"lira",
+"lutfu",
+"milyon",
+"muhurlendi",
+"ortaya",
+"turkkan",
+"yag"
+],
+[
+"arabistan",
+"cumhurbaskani",
+"erdogan",
+"gorustu",
+"prensi",
+"selman",
+"suudi",
+"veliaht"
+],
+[
+"besleyen",
+"daki",
+"fabrikaydi",
+"facianin",
+"israil",
+"kargo",
+"muhimmat",
+"silah",
+"sirbistan",
+"tasimislardi",
+"ucusuyla",
+"yasandigi",
+"yer",
+"zincirini"
 ]
 ],
 "son_tarih": {
@@ -8806,10 +8811,10 @@
 "Sonsöz (Ankara)": "2026-12-12T09:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-12T11:55:11+00:00",
-"Sözcü Son Dakika": "2026-12-12T12:01:41+00:00",
-"Yeni Şafak Yerel": "2026-12-12T13:01:31+00:00",
+"Sözcü Son Dakika": "2026-12-12T14:53:35+00:00",
+"Yeni Şafak Yerel": "2026-12-12T15:00:40+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-12T13:01:17+00:00",
+"Olay (Bursa)": "2026-12-12T14:59:27+00:00",
 "@islamasalya": "2026-12-12T12:11:58+00:00",
 "Yeni Asır (İzmir)": "2026-12-12T09:50:56+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
