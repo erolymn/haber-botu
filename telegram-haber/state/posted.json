@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"6bf1074bae0b79a8",
-"ac538e925ba4b3d8",
-"43921a5f4021409c",
 "fd50b84446e91b20",
 "2bc927a997d04f0d",
 "fae31aa275fd6d0c",
@@ -2999,46 +2996,12 @@
 "28249e89564ca1f0",
 "a6f800e8a465717c",
 "97b578c0482eb285",
-"9eb78a9f9d5f38cb"
+"9eb78a9f9d5f38cb",
+"4d0fe1f01ff5e5cd",
+"60ea4efe363efb70",
+"1ca8767879dc680f"
 ],
 "imzalar": [
-[
-"cinayet",
-"cozuldu",
-"faili",
-"mechul",
-"yapay",
-"yillik",
-"zeka"
-],
-[
-"aciklama",
-"dezenformasyon",
-"gorusmesi",
-"iddiasi",
-"londra",
-"ortak",
-"paris",
-"telefon",
-"ten"
-],
-[
-"bein",
-"canli",
-"germain",
-"hangi",
-"izle",
-"izleme",
-"kanalda",
-"linki",
-"maci",
-"paris",
-"psg",
-"saint",
-"sifresiz",
-"sports",
-"toulouse"
-],
 [
 "galatasaray",
 "gollu",
@@ -8793,19 +8756,48 @@
 "surdurdugu",
 "yana",
 "yonelik"
+],
+[
+"arac",
+"degisiyor",
+"dikkat",
+"muayenesinde",
+"neler",
+"sahipleri"
+],
+[
+"belirti",
+"ediyor",
+"gun",
+"herkesi",
+"once",
+"tasimada",
+"tehdit",
+"toplu",
+"vermeden",
+"yayiliyor"
+],
+[
+"adeta",
+"bayilacak",
+"buraya",
+"cocuklar",
+"icinde",
+"izmir",
+"kaybolacaklar"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-12T04:30:00+00:00",
-"Sonsöz (Ankara)": "2026-12-12T08:59:00+00:00",
+"Sonsöz (Ankara)": "2026-12-12T09:45:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-12T07:58:02+00:00",
+"Sözcü Son Dakika": "2026-12-12T09:45:01+00:00",
 "Yeni Şafak Yerel": "2026-12-12T09:55:27+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-12T09:54:10+00:00",
 "@islamasalya": "2026-12-12T10:02:19+00:00",
-"Yeni Asır (İzmir)": "2026-12-12T08:58:23+00:00",
+"Yeni Asır (İzmir)": "2026-12-12T09:50:56+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
 }
