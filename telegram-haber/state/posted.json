@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"5f9d49fddfc9771f",
-"a9654b4f24055970",
-"c054ccd42b4e82a9",
 "6bf1074bae0b79a8",
 "ac538e925ba4b3d8",
 "43921a5f4021409c",
@@ -2999,40 +2996,12 @@
 "1b172d3277a229e5",
 "114d2f5b1c860286",
 "1bcabcb56baedebd",
-"28249e89564ca1f0"
+"28249e89564ca1f0",
+"a6f800e8a465717c",
+"97b578c0482eb285",
+"9eb78a9f9d5f38cb"
 ],
 "imzalar": [
-[
-"kapandi",
-"koy",
-"ulasima",
-"yolu"
-],
-[
-"bagajdan",
-"cikardi",
-"kazasi",
-"mudahale",
-"sonrasi",
-"trafik",
-"tufegi",
-"vatandaslar"
-],
-[
-"cetin",
-"dikkat",
-"dogal",
-"dusurecek",
-"faturalari",
-"faturasi",
-"gaz",
-"gececek",
-"gelenler",
-"kis",
-"oneriler",
-"uzmandan",
-"yuksek"
-],
 [
 "cinayet",
 "cozuldu",
@@ -8788,6 +8757,42 @@
 "sahiplerine",
 "sarj",
 "yeni"
+],
+[
+"2026",
+"belli",
+"dinlenen",
+"nin",
+"sarkilari"
+],
+[
+"bosanma",
+"bunu",
+"dusunun",
+"hem",
+"kez",
+"nedeni",
+"odeyecek",
+"sayildi",
+"tazminat",
+"yaparken"
+],
+[
+"araliksiz",
+"bombardiman",
+"bugun",
+"gazze",
+"israil",
+"kisi",
+"saatlerinden",
+"sabah",
+"sehit",
+"seridi",
+"siyonist",
+"sonucunda",
+"surdurdugu",
+"yana",
+"yonelik"
 ]
 ],
 "son_tarih": {
@@ -8796,10 +8801,10 @@
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
 "Sözcü Son Dakika": "2026-12-12T07:58:02+00:00",
-"Yeni Şafak Yerel": "2026-12-12T09:00:41+00:00",
+"Yeni Şafak Yerel": "2026-12-12T09:55:27+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
-"Olay (Bursa)": "2026-12-12T08:02:33+00:00",
-"@islamasalya": "2026-12-11T21:49:05+00:00",
+"Olay (Bursa)": "2026-12-12T09:54:10+00:00",
+"@islamasalya": "2026-12-12T10:02:19+00:00",
 "Yeni Asır (İzmir)": "2026-12-12T08:58:23+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
