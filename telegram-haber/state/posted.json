@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"41f18c2dca5dd345",
-"277146547ec70609",
-"a21cc06c93dd9074",
 "4f4870311f446052",
 "888133f2c99cac41",
 "a30bc975f3bdcb38",
@@ -2999,25 +2996,12 @@
 "c2d13dbf6bfbec67",
 "6999bd9d09a32301",
 "fa9e0c3a005307f6",
-"7a555d6cda54aa38"
+"7a555d6cda54aa38",
+"62f86e189b897349",
+"f496284ede0b5098",
+"c86de9d4082bb337"
 ],
 "imzalar": [
-[
-"aldi",
-"can",
-"facia",
-"gece",
-"manisa",
-"yangin",
-"yarisi"
-],
-[
-"guvenlik",
-"korfez",
-"kurulmali",
-"mimarisi",
-"yeni"
-],
 [
 "asansor",
 "bosluguna",
@@ -8807,18 +8791,42 @@
 "galatasaray",
 "konuk",
 "oluyor"
+],
+[
+"belcika",
+"dustu",
+"hukumet",
+"istifayi",
+"kabul",
+"kral",
+"philippe"
+],
+[
+"affi",
+"bakanligi",
+"cevre",
+"degisikligi",
+"gelecek",
+"iddialara",
+"iklim",
+"imar",
+"medyadaki",
+"sehircilik",
+"sosyal",
+"verdi",
+"yanit"
 ]
 ],
 "son_tarih": {
 "Haber Global": "2026-12-12T14:58:00+00:00",
 "Sonsöz (Ankara)": "2026-12-12T14:37:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
-"Mynet Son Dakika": "2026-12-12T11:55:11+00:00",
-"Sözcü Son Dakika": "2026-12-12T14:53:35+00:00",
+"Mynet Son Dakika": "2026-12-12T15:57:32+00:00",
+"Sözcü Son Dakika": "2026-12-12T15:31:51+00:00",
 "Yeni Şafak Yerel": "2026-12-12T15:00:40+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-12T14:59:27+00:00",
-"@islamasalya": "2026-12-12T12:11:58+00:00",
+"@islamasalya": "2026-12-12T15:12:39+00:00",
 "Yeni Asır (İzmir)": "2026-12-12T14:52:49+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
