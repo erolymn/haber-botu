@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"8cff49bdd713a530",
-"d3053363bbb6293f",
-"1e67f2f2ceebc7f1",
 "3b71b367e3e7af5e",
 "00401ff8def86fd4",
 "4d55a10ff27c6ae6",
@@ -2999,37 +2996,12 @@
 "5656b8bd1c572bf1",
 "dac82c7aef3a13ad",
 "d326acd96d7d196d",
-"1700404e783fbe43"
+"1700404e783fbe43",
+"a3872bc5874d9975",
+"b5485958a3d2de6e",
+"172e2cf8a6733de1"
 ],
 "imzalar": [
-[
-"adimdir",
-"celik",
-"izleme",
-"komisyonu",
-"mesaji",
-"parti",
-"sozcusu",
-"stratejik",
-"sureci",
-"ten",
-"terorsuz",
-"turkiye"
-],
-[
-"geliyor",
-"hatti",
-"hizli",
-"istanbul",
-"tren",
-"yeni"
-],
-[
-"amasya",
-"basladi",
-"goreve",
-"valisi"
-],
 [
 "cetin",
 "derece",
@@ -8780,6 +8752,42 @@
 "turizmde",
 "turizmi",
 "yatirimi"
+],
+[
+"degisikligi",
+"dikkat",
+"eshot",
+"guzergah",
+"hatlar",
+"hattinda",
+"izmir",
+"izmirlilere",
+"kullanacaklar",
+"otobus",
+"tan",
+"uyari"
+],
+[
+"2027",
+"altinda",
+"bankacilik",
+"beklentileri",
+"ceken",
+"degisti",
+"devinden",
+"dikkat",
+"ingiliz",
+"tahmin"
+],
+[
+"belgrad",
+"binalar",
+"buyuklugunde",
+"dev",
+"patlama",
+"sarsinti",
+"yasandi",
+"yikildi"
 ]
 ],
 "son_tarih": {
@@ -8787,12 +8795,12 @@
 "Sonsöz (Ankara)": "2026-12-12T04:17:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-12T04:48:43+00:00",
-"Yeni Şafak Yerel": "2026-12-12T04:49:15+00:00",
+"Sözcü Son Dakika": "2026-12-12T05:59:25+00:00",
+"Yeni Şafak Yerel": "2026-12-12T05:51:09+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-12T02:10:41+00:00",
 "@islamasalya": "2026-12-11T21:49:05+00:00",
-"Yeni Asır (İzmir)": "2026-12-12T03:50:19+00:00",
+"Yeni Asır (İzmir)": "2026-12-12T05:46:42+00:00",
 "İstanbul Gazetesi": "2026-12-11T18:23:00+00:00",
 "Kandilli Rasathanesi": "2026-12-11T15:13:29+00:00"
 }
