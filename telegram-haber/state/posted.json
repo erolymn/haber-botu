@@ -1,8 +1,5 @@
 {
 "gonderilen": [
-"22c660220e304c2e",
-"3c6ef489dd42afb6",
-"837c1d120b739ac4",
 "dc015c928f6b59aa",
 "8cff49bdd713a530",
 "d3053363bbb6293f",
@@ -2999,36 +2996,12 @@
 "54789450b6dc90aa",
 "19c29210dfb4aba2",
 "fe26db8429ffc003",
-"7b42b6e1d1877f68"
+"7b42b6e1d1877f68",
+"5656b8bd1c572bf1",
+"dac82c7aef3a13ad",
+"d326acd96d7d196d"
 ],
 "imzalar": [
-[
-"kurumu",
-"ndan",
-"rekabet",
-"sorusturma",
-"vfs"
-],
-[
-"arac",
-"bitiyor",
-"borcu",
-"guzel",
-"sahiplerine",
-"subat"
-],
-[
-"bakmiyor",
-"dustu",
-"fiyati",
-"hirsiz",
-"komandolar",
-"koruyordu",
-"liraya",
-"simdi",
-"ydi",
-"yuzune"
-],
 [
 "gazze",
 "insanlik"
@@ -8768,15 +8741,46 @@
 "koruma",
 "kritik",
 "mudurune"
+],
+[
+"2027",
+"bill",
+"gates",
+"saldiri",
+"siber",
+"ten",
+"uyarisi"
+],
+[
+"alacaklilara",
+"cagri",
+"devi",
+"esiginde",
+"gida",
+"iflasin",
+"kritik",
+"turk",
+"yapildi",
+"yillik"
+],
+[
+"cengelkoy",
+"ediliyor",
+"kiz",
+"ogrenci",
+"ogrenciler",
+"tahliye",
+"yangin",
+"yurdunda"
 ]
 ],
 "son_tarih": {
-"Haber Global": "2026-12-12T03:39:00+00:00",
+"Haber Global": "2026-12-12T04:30:00+00:00",
 "Sonsöz (Ankara)": "2026-12-12T02:21:00+00:00",
 "Google Trends": "2026-10-23T11:32:06.826920+00:00",
 "Mynet Son Dakika": "2026-12-11T08:57:06+00:00",
-"Sözcü Son Dakika": "2026-12-11T23:55:16+00:00",
-"Yeni Şafak Yerel": "2026-12-12T01:00:00+00:00",
+"Sözcü Son Dakika": "2026-12-12T04:48:43+00:00",
+"Yeni Şafak Yerel": "2026-12-12T04:49:15+00:00",
 "X / Twitter Türkiye": "2026-11-10T06:01:09.316430+00:00",
 "Olay (Bursa)": "2026-12-12T02:10:41+00:00",
 "@islamasalya": "2026-12-11T21:49:05+00:00",
